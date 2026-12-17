@@ -1,0 +1,26 @@
+<View>
+  <!-- Kanglish transcription, STYLE_GUIDE v1.0. One clip = one side of one turn. -->
+  <Header value="$clip_id   |   conversation $conversation, turn $turn, $side_label   |   $split   |   start: $start $draft_model" size="5"/>
+  <Audio name="audio" value="$audio" hotkey="ctrl+space"/>
+
+  <Header value="Verbatim transcript (STYLE_GUIDE v1.0: Kannada words in Kannada script, English words in Latin, numbers in words, never digits)" size="6"/>
+  <TextArea name="text" toName="audio" rows="3" editable="true" maxSubmissions="1" required="true"
+            placeholder="e.g. gold loan ಬೇಕು sir   |   tags: [unclear] [noise] [overlap]"/>
+
+  <Header value="Hindi words in this clip (Latin letters, space-separated; leave empty if none). Tagged lang: hi" size="6"/>
+  <TextArea name="hindi_words" toName="audio" rows="1" maxSubmissions="1" editable="true"/>
+
+  <Header value="Flags (STYLE_GUIDE section 10)" size="6"/>
+  <Choices name="flags" toName="audio" choice="multiple" showInline="true">
+    <Choice value="unclear_majority" alias="unclear_majority" hint="More than half [unclear]"/>
+    <Choice value="multiple_speakers" alias="multiple_speakers" hint="More than one main speaker"/>
+    <Choice value="hindi" alias="hindi" hint="Contains Hindi words"/>
+    <Choice value="other_language" alias="other_language" hint="Tamil, Telugu, ... (write in its own script)"/>
+    <Choice value="personal_data" alias="personal_data" hint="Personal data that may need masking"/>
+    <Choice value="digits_code" alias="digits_code" hint="Code that can't be written in words"/>
+    <Choice value="wrong_side" alias="wrong_side" hint="Agent/customer label looks wrong"/>
+    <Choice value="no_speech" alias="no_speech" hint="No speech in the clip"/>
+    <Choice value="other" alias="other" hint="Anything else, explain in the comment"/>
+  </Choices>
+  <TextArea name="comment" toName="audio" rows="1" maxSubmissions="1" editable="true" placeholder="Comment (optional)"/>
+</View>

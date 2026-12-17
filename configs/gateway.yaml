@@ -1,0 +1,38 @@
+# Call gateway (src/runamarga_gateway). Ports and the rest: scripts/run/serve_gateway.py flags.
+#
+# refusal_silence_s: seconds without speech after a refusal or deletion confirmation has been played; then the call ends
+# as do-not-call (owner 2026-11-24: 6 s). Must be a number above 0.
+refusal_silence_s: 6.0
+
+# Acknowledgement clips (src/runamarga_gateway/clips.py).
+# ack_wait_ms: a clip plays this long after the candidate, and only if the reply is not being played by then.
+# ack_skip_prepared: true = also no clip when the reply is prepared; it still waits for the end of the turn (about 350 ms
+#   after the candidate), so the caller then hears nothing until that.
+# ack_clips: folder with clips.yaml and the WAV files (8 kHz mono 16-bit, 0.2-0.4 s, at least 6 neutral ones per
+#   language), relative to this repo; audio stays out of git (data/ is ignored). Empty: PLACEHOLDER tones.
+ack_wait_ms: 150
+ack_skip_prepared: false
+ack_clips:
+
+# brain_abort: type of the brain's message that stops a running turn (past the queue; Runamarga-LLM 66deca9, tag llm-v0.4).
+#   Empty: off (a brain without it).
+brain_abort: abort
+
+# actions_log: one JSON line per do-not-call, data deletion request or missing voice (call id, action; no words of the
+# call). Relative to this repo; logs/ is git-ignored. Empty: only in the timeline (memory).
+actions_log: logs/gateway_actions.jsonl
+
+# suppression: the suppression list in PostgreSQL (docs/DATABASE.md): do-not-call and deletion requests go into it, and no
+# outbound call is allowed without a check (POST /v1/outbound/check; also at the start of a call). Fails closed: no key or
+# no database = no outbound call. Key: scripts/ops/suppression.py init.
+suppression: true
+
+# Where the brain is imported from:
+#
+# brain_src: where the brain (runamarga_brain) is imported from. The brain lives in its own repo (Runamarga-LLM,
+# split 2026-11-21); this STT repo has no copy. The environment variable RUNAMARGA_BRAIN_SRC overrides this value.
+# If the folder is missing or the import fails, `--brain auto` falls back to EchoBrain (says the caller's words back)
+# and `--brain dialog` fails loudly.
+# Since 2026-11-25 a PINNED copy (git worktree of tag llm-v0.6), so that work in ../Runamarga-LLM never changes a running
+# gateway. Nothing is edited there; a new pin only on the owner's word.
+brain_src: ../Runamarga-LLM-pinned/src     # relative to this repo; an absolute path works too

@@ -1,0 +1,25 @@
+# Back-transliteration settings, tuned on train and confirmed on dev (scripts/archive/tune_backtranslit.py,
+# scripts/archive/tune_bt_strong.py). Never on test.
+min_sim: 0.75
+min_zipf: 3.0
+margin: 0.05
+n_english: 80000
+# Strong matches only (2026-11-04): a phonetic match converts only if close, clearly ahead of other-sounding
+# words, and a script or common word; otherwise the word stays in Kannada script (no guessing). Runs of
+# English words are converted (the 'isolated words only' / 'mostly English' guards are off).
+strong_sim: 0.0
+strong_margin: 0.1
+strong_zipf: 4.5
+max_english_share: 1.0
+max_run: 0
+# Protection (2026-11-13, owner: no hand-written word lists): "auto" = the data-driven Kannada lexicon
+# (scripts/data/build_kannada_lexicon.py; regenerate when data changes): a word is never converted when it has
+# >= min_kannada Kannada uses and the data marks it English (IndicVoices tags) < max_english_share of its uses;
+# a clipped form (final virama) inherits its full form's protection. No hand list is read; fixed_maps false = the
+# loanword / function-word conversion maps are off too (only the learned list + strong phonetic matches convert).
+# Tuned on dev (scripts/archive/tune_bt_lexicon.py, experiments/2026-11-13_bt_lexicon.json): dev wrong conversions 41 -> 30,
+# test unchanged for sv1_E2. neighbour: true cut dev wrong conversions to 6 but keeps lone loanwords between Kannada
+# words in Kannada script ("ನಂಗೆ ಲೋನ್ ಬೇಕು"), so it is off.
+# "hand" = the previous lists (kannada_lexicon.yaml, backconvert_never, script words, natural-Kannada list).
+protection: auto
+auto_lexicon: {min_kannada: 2, max_english_share: 0.5, neighbour: false, fixed_maps: false}

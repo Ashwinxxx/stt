@@ -1,0 +1,10 @@
+# Project database: PostgreSQL 18 (native Windows, binaries and data on D:, localhost only). docs/DATABASE.md.
+# Secrets and machine paths live only in .env (git-ignored): STT_PG_BIN, STT_PG_DATA, STT_PG_PASSWORD,
+# STT_PG_ADMIN_PASSWORD. Schema: numbered plain-SQL migrations in db/migrations/ (portable to any PostgreSQL,
+# e.g. the India server or self-hosted Supabase): scripts/ops/db.py migrate.
+host: localhost
+port: 5432
+database: stt
+test_database: stt_test        # integration tests only (synthetic data), dropped / recreated by the tests
+user: stt_app                  # owns the schema; its credential is the STT_PG_PASSWORD entry of .env
+admin_user: stt_admin          # cluster superuser (setup / backups only); credential: STT_PG_ADMIN_PASSWORD in .env

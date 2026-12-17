@@ -1,0 +1,63 @@
+# Kanglish STT service (scripts/run/serve_stt.py). The model is a setting: any sv1_<run> in models/finetuned/,
+# "sravaani1" (untouched), or "fake" (no model, CPU tests).
+# STT v1 (2026-11-13, owner decision after real-voice tests; docs/RELEASE_STT_v1.md): sv1_D in fp32 (CUDA-graph decoder
+# forced on at load). A candidate (e.g. sv1_F) can be tried by setting model: to it; nothing else is kept loadable.
+model: sv1_D
+dtype: float32            # fp16 pays ~650 ms on every new input length
+host: 127.0.0.1           # local only; put a reverse proxy with auth in front before exposing it
+port: 8091                # 8090 is the voice test tool
+partial_interval: 0.2     # 2026-11-13: partials every 0.2 s of speech (measured ~25% of the GPU per stream; 0.15 s ~33%,
+                          # 0.3 s ~16%; experiments/2026-11-13_turn_latency); 0 = finals only
+low_conf: 0.6
+postprocess: true         # place names + amount-unit safety net + back-translit (natural-Kannada guard for sv1_*)
+# Loan-word boosting was removed 2026-11-21 (it was off: test false loan words and 2x model latency; git tag
+# stt-pre-cleanup has it).
+warmup_seconds: [1.0, 2.0, 4.0, 8.0]
+# Turn end (2026-11-13, docs/TURN_LATENCY.md, scripts/bench/turn_study.py + turn_analyse.py on dev, reported on test):
+#   candidate: "final_candidate" (usable text) after candidate_silence_ms of silence (text decoded speculatively from
+#   candidate_silence_ms - decode_budget_ms on; STT p90 = 100 ms on test_new_speakers); the turn ends after
+#   eot_fallback_ms of silence ("end_of_turn" + "final"; 1.45% wrong early cuts on test, 0% on dev); speech in between
+#   -> "candidate_cancelled" (19.7% of test turns see one). The learned turn detector was removed 2026-11-21 (it was
+#   off: 4.3-4.7% wrong cuts on new speakers). turn_mode: silence = the old fixed endpointer.min_silence.
+turn_mode: candidate
+candidate_silence_ms: 100
+eot_fallback_ms: 450
+decode_budget_ms: 60
+endpointer:
+  min_rise_db: 10.0
+  start_frames: 3
+  min_silence: 0.4        # 2026-11-11: was 0.5; -100 ms; 1.3% of test_new_speakers turns split (joined finals cover it)
+  min_speech: 0.25
+  max_utterance: 8.0      # latency cap: ~10 ms of GPU per second of audio keeps finals under ~100 ms
+  pre_roll: 0.2
+  end_pad: 0.2
+  # End of speech (2026-11-18, phone call on loudspeaker: comfort noise dips pulled the energy floor down, the line
+  # noise read as speech, 18 of 24 live turns hit the 8 s max length). The start rule is unchanged (energy).
+  # end_vad silero: inside a turn Silero must also hear speech, trusted only when it has been hearing this speaker
+  #   or the "turn" is background-level; a pause only Silero hears needs end_vad_silence (soft words are not cut).
+  # long_pause_s: a turn ends after 0.7 s with nothing within 25 dB of the speaker's level.
+  # Bench run 44 vs 39: clean WER +0.12 pt, STT p90 125 ms, comfort noise: max length 6% -> 0%, turns never
+  # ended 86% -> 5%, cancellations 2.55 -> 0.41 per clip. Owner's 3 sessions: max length 18 -> 2, cancellations 96 -> 34.
+  end_vad: silero
+  end_vad_silence: 0.7
+  long_pause_s: 0.7
+# Noise front end (2026-11-16/17, docs/NOISE_FRONTEND.md; defaults in service/frontend.py, all off unless set here).
+#   resume_s: a connection that drops without "end" keeps its session (and the turn in progress) for resume_s
+#   seconds; reconnect with ?resume=<resume_token from "ready"> (bench: 30 / 30 lost -> 0 / 30; owner: ON 2026-11-17).
+#   echo: "aec" is the plan (needs the agent playback reference, docs/STT_API.md); "gate" is the fallback with only
+#   the agent_speaking flag. OFF until the orchestrator sends them.
+#   loudness_gate_db + loudness_gate_mode adaptive: drop a turn more than 10 dB quieter than the caller's level (median
+#   of the last 5 accepted turns; +6 dB until 3 are known). The first-turn gate dropped the owner's own live sentences
+#   after a loud first turn; adaptive kept them. Bench 2026-11-17: clean caller turns dropped 0.07%, text on
+#   background-speech clips 73% -> 38%, fake turns 3.9 -> 2.3 per min (owner: ON 2026-11-17). Voice lock stays off.
+#   barge_gate + aec_when_measured (2026-11-25, docs/ECHO_OPTIONS.md; OFF until tested on a real phone line): while the agent
+#   plays, the caller counts only when 6 dB above the measured echo; the canceller only on a call where echo is heard.
+#   Needs the playback reference (ref=1; the gateway sends it). Finals then carry `echo` {echo_db, aec}.
+frontend:
+  resume_s: 5
+  barge_gate: false
+  aec_when_measured: false
+  echo: none
+  loudness_gate_db: 10
+  loudness_gate_mode: adaptive   # owner 2026-11-17: caller level = median of recent accepted turns (docs/NOISE_FRONTEND.md)
+  gate_keep_conf: 0               # confidence zone off (lets background speech through)

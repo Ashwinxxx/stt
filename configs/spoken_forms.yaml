@@ -1,0 +1,9 @@
+# Decisions on the learned formal -> spoken table (kanglish_stt.spoken, scripts/data/recover_labels.py).
+# Rejected pairs are never learned or applied. Decided 2026-11-03: these are model spelling habits, not speech.
+rejected:
+  - [ಹಾಗೂ, ಹಾಗು]
+  - [ತುಂಬಾ, ತುಂಬ]
+
+# Learned English back-conversion (scripts/archive/learn_backconvert.py): Kannada-script spellings that are never converted,
+# because they are also ordinary Kannada words (ಆ = "that", ಕಾಲ್ = call / leg, ನಾಮ = name/title) or fragments.
+backconvert_never: [ಆ, ಅ, ಕಾಲ್, ನಾಮ, ಇದ್ಯಾ, ಇದ್ಯ, ಬೈ]   # also never back-transliterated (ಇದ್ಯಾ: colloquial "is it there?"; ಬೈ: buy/by/bye)

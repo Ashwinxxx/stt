@@ -1,0 +1,16 @@
+# Curated Kannada lexicon guard for back-transliteration (src/kanglish_stt/backtranslit.py): these are Kannada and
+# are NEVER turned into English, whatever the phonetic match says.
+#
+# Why this exists (2026-11-04): the guard was built only from words in the role-play script + draft words that align
+# with Kannada labels. Customers in the script always WANT a loan, so "don't want" forms never occurred there, and
+# IndicConformer's ಬೇಡಿ ("don't") became "beady". Checked: ಬೇಡಾ -> bidar, ಬೇಡ್ರಿ -> berry, ಬೇಡ್ -> bed, ಬೇಕೂ -> bike,
+# ಬೇಕ್ -> bike, ಬೇಕಾದರೆ -> secondary. A word list always misses a form, so whole stems are guarded.
+
+# any word STARTING with one of these is Kannada (all inflections: ಬೇಕು ಬೇಕಾ ಬೇಕಿತ್ತು ಬೇಕಾದ್ರೆ ಬೇಕಿಲ್ಲ ... ಬೇಡ ಬೇಡಿ
+# ಬೇಡಾ ಬೇಡವಾ ಬೇಡ್ರಿ ಬೇಡವಿತ್ತು ...). Cost: English words spelled with the same start stay in Kannada script
+# (ಬೇಕರಿ "bakery"); for a loan agent that is the safe side.
+stems: [ಬೇಕ, ಬೇಡ]
+
+# whole words, for Kannada words that share no stem above (add as found)
+# ನಾನ್ (colloquial ನಾನು, "I"): became "non" on a natural test clip, 2026-11-04
+words: [ಬೇಕು, ಬೇಡ, ಬೇಡಿ, ಬೇಡಾ, ಬೇಕಿತ್ತು, ಬೇಕಾಗಿತ್ತು, ಬೇಕಿಲ್ಲ, ಬೇಕಾಗಿಲ್ಲ, ಇಲ್ಲ, ಹೌದು, ಸರಿ, ನಾನ್]

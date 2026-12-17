@@ -1,0 +1,16 @@
+# Real-call test (docs/REAL_CALL_TEST.md). Storage only on D: under data/ (git-ignored), only for calls with consent.
+enabled: false                 # the service records nothing until this is true
+root: data/real_calls          # per call: call.json, turns.jsonl, audio_<side>.wav (D:, never in git)
+storage: files                 # files (call.json / turns.jsonl) | postgres (configs/database.yaml); audio is
+                               # always a file under root on D:, the database stores its path only
+retention_days: 90             # scripts/ops/real_calls.py purge deletes calls older than this
+holdout_share: 0.2             # share of CUSTOMERS (or calls without a customer ref) in the locked real_calls test set
+flags:
+  low_confidence: 0.6          # mean word confidence of a turn below this (and any low-confidence word) -> review
+  repeat_similarity: 0.8       # customer turn this similar to the customer's previous turn -> "repeated"
+  negation_window: 4           # a negation word within this many words of an amount -> "negation_near_amount"
+require_bitlocker: true        # store nothing unless the drive of `root` is BitLocker-protected (encrypted at rest)
+backup_dir: null               # weekly mirror target on a SECOND drive (BitLocker-protected; never E:, never the source
+                               # drive); scripts/ops/backup_real_calls.py refuses to run until this is set; the nightly
+                               # database dump (scripts/ops/db.py backup) goes to <backup_dir>\pg\ with the same rules
+backup_keep_dumps: 0           # 0 = keep every database dump; N > 0 keeps the newest N (older ones deleted)

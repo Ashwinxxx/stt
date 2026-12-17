@@ -1,0 +1,54 @@
+# SraVaani-1.0 fine-tune, run D (2026-11-10): the sv1_A recipe on sv1_A-verified Q4 Kanglish + script labels +
+# IndicVoices (~25% of hours) + empty-label noise / hold-music clips (~2.5%) + noise augmentation on 30% of the Kanglish
+# clips (scripts/data/build_sv1_D_data.py). Checkpoint chosen on the MEAN of two dev WERs (scripted dev + dev_natural_kn).
+# Data: existing script labels (auto_v2, 1,183 train clips) + Q4 recordings auto-labelled from the script PDFs
+# (spk01, spk02, spk05, spk06, spk07; conversations in NO test set;
+# never spk03 / spk04 = test_new_speakers) + optional small IndicVoices share. Manifests built after the Q4 labelling.
+#   .venv\Scripts\python.exe scripts\train\train_and_gate.py --config configs/finetune/sv1_D.yaml   (train, then full gate)
+# It replaces sv1_A only with a PASS row in experiments/eval_history.csv (scripts/bench/eval_gate.py --promote sv1_D).
+
+name: sv1_D
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v3/train_tel.jsonl          # built after Q4 labelling (script + Q4)
+  extra_train_manifests: []       # IndicVoices share is inside train_tel.jsonl (build_sv1_D_data.py)
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl       # same scripted dev as every sv1 run
+  dev2_manifest: data/work/manifests/external/dev_natural_kn_tel.jsonl # natural Kannada, unseen speakers (selection too)
+  out_dir: data/work/manifests/auto_v3/nemo_sv1_D
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 3          # the script repeats lines; Q4 speakers read the same script
+  train_max_duration: 8.0         # 2026-11-10 memory fix
+  label_sources: null
+
+train:
+  mode: top_encoder               # the sv1_A recipe: top 2 encoder layers + decoder + joint
+  unfreeze_top_layers: 2
+  batch_size: 2
+  accumulate_grad_batches: 16     # effective batch 32 (as sv1_A)
+  max_peak_gpu_mib: 5632
+  gpu_memory_fraction: 0.88       # 2026-11-10 memory fix (no spill into system RAM)
+  precision: 16-mixed
+  max_epochs: 25                  # ~2 h of audio after the cap (2026-11-10): as sv1_A2
+  lr: 5.0e-5                      # as sv1_A
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0         # once per epoch (~2 h of audio per epoch)
+  early_stopping_patience: 4      # epochs without improvement on the two-dev mean; best checkpoint kept
+  gradient_clip_val: 1.0
+  seed: 20261110
+  no_cuda_graph_decoder: true     # validation decoding crashed (CUDA illegal address) with the CUDA-graph decoder
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

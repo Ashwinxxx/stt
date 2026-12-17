@@ -1,0 +1,16 @@
+# Place names for the post-correction (kanglish_stt.placefix) and the training-data check. Canonical spelling as the
+# references write it (Latin, Title Case). General knowledge of Bengaluru / Karnataka; never taken from test references.
+# A Latin output word (or two words written apart) whose phonetic key matches a place is replaced by the canonical
+# spelling ("hasur" -> Hosur); common English words and Kannada script are never touched.
+
+bengaluru_areas: [Bengaluru, Bangalore, Hosur, Electronic City, Koramangala, Whitefield, Indiranagar, Jayanagar,
+  JP Nagar, BTM Layout, HSR Layout, Marathahalli, Bellandur, Sarjapur, Hebbal, Yelahanka, Malleshwaram, Rajajinagar,
+  Basavanagudi, Banashankari, Yeshwanthpur, Peenya, Kengeri, KR Puram, Hennur, Bannerghatta, Devanahalli, Hoskote,
+  Anekal, Attibele, Kanakapura, Magadi, Vijayanagar, RR Nagar, Nagarbhavi, Ramamurthy Nagar, Domlur, Ulsoor,
+  Frazer Town, Shivajinagar, Majestic, Chickpet, Sadashivanagar, Vidyaranyapura, Mahadevapura, Bommanahalli,
+  Begur, Hulimavu, Kadugodi, Varthur, Thanisandra, Hegde Nagar, Kammanahalli, Banaswadi, Horamavu, Nagawara]
+
+karnataka_cities: [Mysuru, Mysore, Mangaluru, Mangalore, Udupi, Shivamogga, Hubballi, Dharwad, Belagavi, Kalaburagi,
+  Ballari, Vijayapura, Davanagere, Tumakuru, Hassan, Mandya, Chikkamagaluru, Chitradurga, Raichur, Bidar, Kolar,
+  Chikkaballapura, Ramanagara, Kodagu, Madikeri, Karwar, Sirsi, Bhatkal, Kundapura, Manipal, Puttur, Gadag, Haveri,
+  Bagalkot, Koppal, Yadgir, Chamarajanagar, Hospet, Ankola, Gokarna, Sagara]

@@ -1,0 +1,248 @@
+# Loan-domain vocabulary: the single source for
+#   - docs/STYLE_GUIDE.md §12 (canonical spellings)
+#   - Phase 4 test-set coverage check (match patterns, minimum counts)
+#   - Phase 8 normaliser (normalised forms)
+#   - later: hotword / boosting lists
+# Source: docs/LOAN_QUESTIONNAIRES.md (agent script, 26 Oct 2026).
+# Status: DRAFT. Spellings marked `decision:` wait on STYLE_GUIDE §11.
+#
+# Fields
+#   canonical:   spelling in the verbatim `text` field
+#   variants:    other ways it may show up in drafts or model output (for matching, never for references)
+#   lang:        kn | en, for per-word language tags
+#   normalised:  form in the `normalised` field (omit = unchanged)
+#   min_test:    minimum number of locked-test clips that must contain the term (Phase 4)
+
+version: 0.1
+
+terms:
+  # ---- Property (home loan) ----
+  khata:
+    canonical: ಖಾತಾ          # decision: Q9 (ಖಾತಾ vs khata)
+    variants: [khata, katha, khaata, ಖಾತೆ, ಕಾತಾ]
+    lang: kn
+    min_test: 10
+  e_khata:
+    canonical: E ಖಾತಾ
+    variants: [e khata, e-khata, ಇ ಖಾತಾ]
+    lang: en+kn
+    min_test: 3
+  a_khata:
+    canonical: A ಖಾತಾ
+    variants: [a khata, ಎ ಖಾತಾ]
+    lang: en+kn
+    min_test: 3
+  b_khata:
+    canonical: B ಖಾತಾ
+    variants: [b khata, ಬಿ ಖಾತಾ]
+    lang: en+kn
+    min_test: 3
+  e_swathu:
+    canonical: E ಸ್ವತ್ತು
+    variants: [e swathu, e-swathu, e swattu, ಇ ಸ್ವತ್ತು]
+    lang: en+kn
+    min_test: 2
+  form_11a:
+    # spoken as "eleven A" or "ಹನ್ನೊಂದು A"; verbatim keeps the spoken words
+    canonical: [eleven A, ಹನ್ನೊಂದು A]
+    variants: [11A, 11 A, eleven a, ಹನ್ನೊಂದು ಎ]
+    lang: en
+    normalised: 11A
+    min_test: 3
+  form_11b:
+    canonical: [eleven B, ಹನ್ನೊಂದು B]
+    variants: [11B, 11 B, eleven b, ಹನ್ನೊಂದು ಬಿ]
+    lang: en
+    normalised: 11B
+    min_test: 3
+  bbmp:
+    canonical: BBMP
+    variants: [b b m p, ಬಿಬಿಎಂಪಿ]
+    lang: en
+    min_test: 3
+
+  # ---- Finance ----
+  emi:
+    canonical: EMI
+    variants: [e m i, emi, ಇಎಂಐ]
+    lang: en
+    min_test: 10
+  cibil:
+    canonical: CIBIL
+    variants: [cibil, sibil, civil, ಸಿಬಿಲ್]
+    lang: en
+    min_test: 5
+  credit_score:
+    canonical: credit score
+    variants: [ಕ್ರೆಡಿಟ್ ಸ್ಕೋರ್]
+    lang: en
+    min_test: 3
+  turnover:
+    canonical: turnover       # spoken letters "T O" -> TO
+    variants: [TO, turn over]
+    lang: en
+    min_test: 2
+
+  # ---- Amounts ----
+  laksha:
+    canonical: ಲಕ್ಷ           # Kannada "laksha"; English "lakh" is a separate term
+    variants: [laksha, ಲಕ್ಷಾ]
+    lang: kn
+    normalised: "×1,00,000"
+    min_test: 10
+  lakh:
+    canonical: lakh
+    variants: [lac, lack, lakhs]
+    lang: en
+    normalised: "×1,00,000"
+    min_test: 3
+  koti:
+    canonical: ಕೋಟಿ
+    variants: [koti]
+    lang: kn
+    normalised: "×1,00,00,000"
+    min_test: 5
+  crore:
+    canonical: crore
+    variants: [crores, karod]
+    lang: en
+    normalised: "×1,00,00,000"
+    min_test: 2
+  savira:
+    canonical: ಸಾವಿರ
+    variants: [savira, saavira]
+    lang: kn
+    normalised: "×1,000"
+    min_test: 5
+  varsha:
+    canonical: ವರ್ಷ
+    variants: [varsha, varsh]
+    lang: kn
+    min_test: 2
+
+  # ---- Business documents ----
+  gst:
+    canonical: GST
+    variants: [g s t, gst, ಜಿಎಸ್ಟಿ]
+    lang: en
+    min_test: 5
+  form_c:
+    canonical: form C
+    variants: [form-c, formc]
+    lang: en
+    normalised: Form-C
+    min_test: 1
+  trade_licence:
+    canonical: trade licence
+    variants: [trade license]
+    lang: en
+    min_test: 2
+  fssai:
+    canonical: FSSAI
+    variants: [f s s a i, fssai, ಎಫ್ಎಸ್ಎಸ್ಎಐ]
+    lang: en
+    min_test: 3
+  udyam:
+    canonical: Udyam
+    variants: [udyam, udyog, udhyam, ಉದ್ಯಮ್]
+    lang: en
+    min_test: 3
+  bank_statement:
+    canonical: bank statement
+    lang: en
+    min_test: 2
+  aadhaar:
+    canonical: Aadhaar
+    variants: [aadhar, adhar, ಆಧಾರ್]
+    lang: en
+    min_test: 3
+  pan:
+    canonical: PAN
+    variants: [pan card, ಪ್ಯಾನ್]
+    lang: en
+    min_test: 3
+  whatsapp:
+    canonical: WhatsApp
+    variants: [whatsapp, whats app, ವಾಟ್ಸಾಪ್]
+    lang: en
+    min_test: 2
+
+  # ---- Brand ----
+  runamarga:
+    canonical: Runamarga      # decision: Q8 (Latin vs ಋಣಮಾರ್ಗ)
+    variants: [runa marga, rinamarga, ರುಣಮಾರ್ಗ, ಋಣಮಾರ್ಗ]
+    lang: en
+    min_test: 5
+
+# ---- Everyday English loanwords written in Kannada script by models (STYLE_GUIDE §4.2: these stay English) ----
+# Used ONLY by the automatic clean-up of model drafts (kanglish_stt.cleanup), never typed into references.
+# Converting script is not changing words (verbatim principle, §5). A Kannada suffix after the stem is kept: ಲೋನ್ಗೆ -> loanಗೆ.
+# Left out on purpose: spellings that are also ordinary Kannada words (e.g. ಕಾಲ್ = call / leg).
+# Spellings are mine, from common usage: needs the same native-speaker check as STYLE_GUIDE §12.
+kannada_script_loanwords:
+  loan: [ಲೋನ್, ಲೋನು]
+  sir: [ಸರ್, ಸಾರ್]
+  madam: [ಮೇಡಂ, ಮೇಡಮ್, ಮ್ಯಾಡಮ್]
+  bank: [ಬ್ಯಾಂಕ್, ಬ್ಯಾಂಕು]
+  account: [ಅಕೌಂಟ್, ಅಕೌಂಟು, ಅಕೌಂಟ]
+  salary: [ಸ್ಯಾಲರಿ, ಸಾಲರಿ, ಸಾಲ್ರಿ]
+  documents: [ಡಾಕ್ಯುಮೆಂಟ್ಸ್, ಡಾಕ್ಯುಮೆಂಟ್ಸು, ಡಾಕುಮೆಂಟ್ಸ್]
+  details: [ಡೀಟೇಲ್ಸ್, ಡಿಟೇಲ್ಸ್, ಡೀಟೈಲ್ಸ್, ಡಿಟೈಲ್ಸ್]
+  business: [ಬಿಸಿನೆಸ್, ಬಿಜಿನೆಸ್, ಬಿಸಿನೆಸ್ಸ್, ಬಿಜಿನೆಸ್ಸು]
+  property: [ಪ್ರಾಪರ್ಟಿ, ಪ್ರಾಪರ್ಟಿನ]
+  amount: [ಅಮೌಂಟ್, ಅಮೌಂಟು]
+  manager: [ಮ್ಯಾನೇಜರ್, ಮ್ಯಾನೇಜರ]
+  number: [ನಂಬರ್, ನಂಬರು]
+  ok: [ಓಕೆ, ಓಕೇ]
+  hello: [ಹಲೋ, ಹೆಲೋ]
+  thank: [ಥ್ಯಾಂಕ್, ಥ್ಯಾಂಕ್ಸ್]
+  you: [ಯೂ, ಯು]
+  information: [ಇನ್ಫರ್ಮೇಷನ್, ಇನ್ಫಾರ್ಮೇಷನ್, ಇನ್ಫಾರ್ಮೇಶನ್]
+  support: [ಸಪೋರ್ಟ್]
+  construction: [ಕನ್ಸ್ಟ್ರಕ್ಷನ್]
+  purchase: [ಪರ್ಚೇಸ್]
+  present: [ಪ್ರೆಸೆಂಟ್, ಪ್ರೆಸೆಂಟು]
+  monthly: [ಮಂತ್ಲಿ]
+  sales: [ಸೇಲ್ಸ್]
+  credit: [ಕ್ರೆಡಿಟ್]
+  score: [ಸ್ಕೋರ್]
+  statement: [ಸ್ಟೇಟ್ಮೆಂಟ್, ಸ್ಟೇಟ್‌ಮೆಂಟ್]
+  executive: [ಎಕ್ಸಿಕ್ಯೂಟಿವ್]
+  process: [ಪ್ರೋಸೆಸ್, ಪ್ರೊಸೆಸ್]
+  free: [ಫ್ರೀ]
+  save: [ಸೇವ್]
+  list: [ಲಿಸ್ಟ್]
+  interest: [ಇಂಟರೆಸ್ಟ್]
+  office: [ಆಫೀಸ್]
+  phone: [ಫೋನ್]
+  lakh: [ಲಾಕ್, ಲ್ಯಾಕ್]          # "lakh" as said in English (ಲಕ್ಷ is the Kannada word and stays Kannada)
+  lakhs: [ಲಾಕ್ಸ್, ಲ್ಯಾಕ್ಸ್]
+
+# ---- Short English function words written in Kannada script (SraVaani-1.0 / IndicConformer output) ----
+# Too short to match safely by sound, so listed explicitly. Used only by kanglish_stt.backtranslit.
+# Left out on purpose: ಎ (a / Kannada "hey"), ಬೈ (buy / by / bye), ದ (the / Kannada suffix), ಇನ್ (in / ಇನ್ನು).
+kannada_script_function_words:
+  to: [ಟು, ಟೂ]
+  is: [ಈಸ್, ಇಸ್, ಇಸ್]
+  am: [ಆಮ್, ಅಮ್, ಆಂ]
+  of: [ಆಫ್, ಆಪ್]
+  for: [ಫಾರ್, ಫೋರ್]
+  can: [ಕೆನ್, ಕ್ಯಾನ್, ಕೇನ್]
+  with: [ವಿಥ್, ವಿತ್]
+  my: [ಮೈ]
+  so: [ಸೋ, ಸೊ]
+  i: [ಐ]
+  me: [ಮೀ]
+  the: [ದಿ]
+  and: [ಅಂಡ್, ಆಂಡ್, ಏಂಡ್]
+  are: [ಆರ್]
+  was: [ವಾಸ್, ವಾಜ್]
+  will: [ವಿಲ್]
+  what: [ವಾಟ್]
+  which: [ವಿಚ್, ವಚ್]
+  this: [ದಿಸ್]
+  that: [ದಟ್, ದ್ಯಾಟ್]
+  new: [ನ್ಯೂ]
+
+# Terms you named for Phase 4 coverage (hard requirement: each needs >= min_test test clips)
+required_test_coverage: [khata, form_11a, form_11b, emi, cibil, laksha, koti, gst, bbmp, fssai, udyam]

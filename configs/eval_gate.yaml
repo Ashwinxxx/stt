@@ -1,0 +1,70 @@
+# Permanent evaluation gate (scripts/bench/eval_gate.py). Every model, every time, the whole STT pipeline
+# (streaming endpointer -> model -> place names -> back-translit). A model may replace main_model only with a PASS row
+# in experiments/eval_history.csv (scripts/bench/eval_gate.py --promote <model>). Changing a rule = a new gate_version.
+gate_version: 3                     # v3 (2026-12-01, owner): a candidate replaces main_model if it is >= main_model on our
+                                    # locked sets (clean, noisy, slots, latency) AND <= main_model + 1.0 WER on every
+                                    # clean public benchmark (pipeline); the untouched SraVaani-1.0 and the launch
+                                    # targets are reported only.
+                                    # v2 (2026-11-10): benchmarks pipeline-vs-pipeline; Vaani info-only; cer_natural
+                                    # on a locked held-out set or pending; per-speaker ids; slot extractor fixes
+main_model: sv1_D                  # 2026-11-13: STT v1 = sv1_D (owner decision after real-voice tests, WITHOUT a gate PASS:
+                                   # amount target + Kathbath/FLEURS; docs/RELEASE_STT_v1.md).
+                                   # 2026-11-11: sv1_D first promoted the same way (sv1_D and sv1_A both failed).
+reference_model: sravaani1          # untouched SraVaani-1.0: reported only since gate v3
+
+replace_main:                       # gate v3: the candidate against main_model (scripts/bench/eval_gate.py main_checks)
+  max_worse_than_main: 1.0          # candidate PIPELINE WER - main PIPELINE WER (WER points), per clean benchmark and rate
+  # noisy speech (section C, 80 clips x 4 conditions, aggregates only): mean over the conditions, not worse than
+  # main_model beyond the tolerance (the measurement's own noise: one clip of the sample moves a rate ~1 point)
+  noisy:
+    cer_names_either: [lower, 0.005]
+    english_latin: [higher, 0.01]
+    kannada_kept: [higher, 0.01]
+    slot_amount: [higher, 0.0]
+    slot_want: [higher, 0.0]
+  latency_p90_ms_tolerance: 5      # model p90 per turn; run-to-run timing noise
+  # our clean locked sets and slots: our_sets.compare_with_main below (paired bootstrap, fail if worse with 95%)
+
+benchmarks:
+  # SraVaani-1.0 model card, Kannada WER (MIT licence model; paper arXiv 2608.08235)
+  # all WER values are PERCENT (16.6 = 16.6 %); eval_gate / gate_report convert any fraction (0.166) to percent
+  official_wer: {kathbath: 16.6, indictts: 17.4, fleurs: 21.4, respin: 27.4, vaani: 54.1, vaani_english: 14.8}
+  pending: {respin: "pending - source offline"}
+  scorer_validation_tolerance: 2.0  # untouched model's raw WER within this of the card = scorer validated
+  max_worse_than_reference: 2.0     # candidate - untouched PIPELINE WER: reported only since gate v3
+  not_clean:                        # reported, excluded from pass/fail until the official test split is used
+    vaani: "our subset is not the official Vaani test split; SraVaani-1.0 trained on Vaani (overlap not excludable)"
+  rates: [16000, 8000]
+  max_clips: {vaani_kannada: 2000, vaani_english: 1000}  # seeded fixed subsets (time); all others in full
+  sample_seed: 20261110
+
+our_sets:
+  test_sets: [test_v2_meta, test_v2_script, real_speech, negation, test_new_speakers]   # missing: "not locked yet"
+  bootstrap: 2000                   # paired, by conversation, candidate minus main model
+  # metric -> direction; fail if the 95% interval of (candidate - main) lies entirely on the bad side
+  compare_with_main:
+    cer_names_either: lower
+    english_latin: higher
+    kannada_kept: higher
+    kannada_word_accuracy: higher
+    slot_amount: higher
+    slot_want: higher
+    slot_loan_type: higher
+    slot_loan_purpose: higher
+    slot_yes_no: higher
+    mer: lower
+
+launch_targets:                     # PRD launch targets: reported only since gate v3 (product readiness)
+  slot_amount: {min: 0.98, note: "PRD: after confirmation; the gate measures STT alone (before confirmation)"}
+  slot_want: {min: 0.99}
+  english_latin: {min: 0.95}
+  cer_natural: {max: 0.10, note: "real-speech set when locked, else dev_natural_kn"}
+  kannada_kept: {min: 0.97}
+  latency_p90_ms: {max: 100}
+  hallucination_rate: {max: 0.01}
+
+robustness:
+  snr_db: [10, 5]
+  hallucination_clips_per_kind: 20  # silence, noise, hold music; 5 s each, 8 kHz
+  latency_streams: [1, 2]
+  latency_seconds_per_stream: 120
