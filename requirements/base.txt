@@ -1,0 +1,21 @@
+# Top-level pins. torch is installed first in the Dockerfile from the CPU or cu128 index.
+# The fully resolved set is written to /app/requirements.lock at build time;
+# copy it to requirements/lock-<variant>.txt after a successful build.
+nemo_toolkit[asr]==3.0.0
+soundfile==0.13.1
+librosa==0.11.0
+# Decodes the .m4a (AAC) clips; wheel bundles its own ffmpeg. Added 2026-11-03, torch unchanged.
+av==18.1.0
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pytest==8.3.5
+# PostgreSQL driver (project database, docs/DATABASE.md). Added 2026-11-13, torch unchanged.
+psycopg[binary]==3.2.13
+# Reads the existing transcript PDFs (data/raw/transcripts_raw). Added 2026-11-03, torch unchanged.
+pypdf==6.21.4
+# RNNT/TDT loss GPU kernels for fine-tuning (approved 2026-11-03). CUDA parts pinned to 12.8 to match torch cu128:
+# torch ships nvJitLink 12.8 and loads it first; a 12.9 NVVM then fails to link (nvJitLinkError ERROR_INTERNAL).
+numba-cuda[cu12]==0.30.4
+cuda-toolkit==12.8.2.0
+# Offline English word list for back-transliteration (Kannada-script English -> Latin). Added 2026-11-03, torch unchanged.
+wordfreq==3.1.1

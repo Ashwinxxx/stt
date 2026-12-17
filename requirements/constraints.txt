@@ -1,0 +1,2 @@
+# Stops NeMo's dependencies from replacing the torch build chosen in the Dockerfile.
+torch==2.9.1
