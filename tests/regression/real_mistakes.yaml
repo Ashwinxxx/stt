@@ -1,0 +1,48 @@
+# Real mistakes reported by the owner: every one stays here, and every model must get it right.
+# Run: .venv\Scripts\python.exe -X utf8 scripts\bench\run_regression.py <model>   (also inside the gate)
+#
+# Per case:
+#   audio          the owner's own test clip (data/my_tests/, git-ignored; never used for training)
+#   phone          true: fed as an 8 kHz telephone copy (as the voice tool's "Phone quality"), else 16 kHz
+#   said           what was said, in the STYLE_GUIDE form
+#   must_contain   phrases that must be in the final text (lowercase compare, punctuation ignored)
+#   must_not       phrases that must not be in it
+#   wrong          the wrong word(s) reported and the models that gave them (not the full output text)
+# No phone numbers or personal names here: this file is committed.
+
+cases:
+  - id: rm001
+    reported: 2026-11-13
+    audio: data/my_tests/20261113_112009_230_phone8k_16k.wav
+    phone: true
+    said: "ಎರಡು ಕೋಟಿ two crores"
+    must_contain: ["two crores"]
+    must_not: ["crows"]
+    wrong: {heard: "crows (for crores)", models: [sv1_D, sv1_E2]}   # wrong words only, never full model output (scan rule)
+
+  - id: rm002
+    reported: 2026-11-13
+    audio: data/my_tests/20261113_164719_822_original_16k.wav
+    phone: false
+    said: "turnover around ಒಂದು crore"          # part of the clip (the owner's words); the rest is not checked here
+    must_contain: ["turnover around ಒಂದು crore"]
+    must_not: []
+    wrong: {heard: "turnoor around ... (no crore)", models: [sv1_D, sv1_E2]}
+
+  - id: rm003
+    reported: 2026-11-13
+    audio: data/my_tests/20261113_164719_822_original_16k.wav   # same clip as rm002
+    phone: false
+    said: "ನಂಗೆ ... ನಂದು"                       # Kannada words that must stay Kannada (never "name")
+    must_contain: ["ನಂಗೆ", "ನಂದು"]
+    must_not: ["name", "nameಗೆ", "nameದು"]
+    wrong: {heard: "risk: back-translit ನಂಗೆ -> nameಗೆ (seen with the open lexicon, 2026-11-12)", models: []}
+
+  - id: rm004
+    reported: 2026-11-13
+    audio: data/work/audio/q4/tel8k16k/q4_spk04_c861_t4_A.wav   # locked test_new_speakers clip (test only, never trained)
+    phone: true
+    said: "(test reference; contains ಹೇಳಿದ್ದೀರಿ)"
+    must_contain: []
+    must_not: ["delivery"]
+    wrong: {heard: "back-translit ಹೇಳಿದ್ದೀರಿ -> delivery (auto lexicon, 2026-11-13)", models: [sv1_E2]}
