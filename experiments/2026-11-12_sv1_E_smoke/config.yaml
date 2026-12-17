@@ -1,0 +1,54 @@
+# SraVaani-1.0 fine-tune, run E (2026-11-12): the sv1_D recipe on auto_v5 (scripts/build_sv1_E_data.py, 8.2 h):
+# Q4 verified (amount-cleaned) 1.11 h + Q4 unlocked by script matching 2.29 h + pseudo labels 2.0 h (sv1_D text with
+# IndicConformer's spoken endings / ಳ, checked by ear 5/5) + Q1-Q3 script labels 0.59 h + IndicVoices Kannada 2.0 h
+# (conversation first) + empty-label clips 2.5%; 30% noisy copies. spk03 / spk04 and locked-test conversations never.
+# Changes vs sv1_D (owner, 2026-11-12): fp32 training (sv1_D: 16-mixed), max 15 epochs, repeat cap already applied in
+# the manifest (10 per speaker / 25 per sentence), so the trainer's own cap is 25 (it would otherwise re-cap to 3).
+#   .venv\Scripts\python.exe scripts\run_sv1_E_chain.py   (detached: dry run, smoke, train, gate, pipeline gap, latency)
+# Not promoted automatically.
+
+name: sv1_E
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v5/train_tel.jsonl
+  extra_train_manifests: []
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl       # same scripted dev as every sv1 run
+  dev2_manifest: data/work/manifests/external/dev_natural_kn_tel.jsonl # natural Kannada, unseen speakers (selection too)
+  out_dir: data/work/manifests/auto_v5/nemo_sv1_E
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 25         # = the manifest's per-sentence cap (10 per speaker applied in build_sv1_E_data.py)
+  train_max_duration: 8.0         # 8 s clip cap
+  label_sources: null
+
+train:
+  mode: top_encoder               # top 2 encoder layers + decoder + joint
+  unfreeze_top_layers: 2
+  batch_size: 2
+  accumulate_grad_batches: 16     # effective batch 32
+  max_peak_gpu_mib: 5632
+  gpu_memory_fraction: 0.88       # PyTorch limited to 88% of the 6 GB card
+  precision: 32-true              # fp32 (owner, 2026-11-12)
+  max_epochs: 15
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0         # once per epoch (~8 h of audio per epoch)
+  early_stopping_patience: 4      # epochs without improvement on the two-dev mean WER; best checkpoint kept
+  gradient_clip_val: 1.0
+  seed: 20261112
+  no_cuda_graph_decoder: true     # training-time validation only (batched decoding crashed); inference forces it on
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

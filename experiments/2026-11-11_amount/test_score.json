@@ -1,0 +1,86 @@
+{
+ "test_v2_meta/sv1_D": {
+  "before": "23/26 = 0.885",
+  "after": "23/26 = 0.885",
+  "misses_after": {
+   "no amount in output": 1,
+   "wrong amount": 2
+  },
+  "groups_after": {
+   "lakh": "22/25",
+   "digits": "23/26",
+   "mixed script": "22/25",
+   "decimal / half": "0/2"
+  }
+ },
+ "test_v2_meta/sv1_A": {
+  "before": "22/26 = 0.846",
+  "after": "22/26 = 0.846",
+  "misses_after": {
+   "no amount in output": 1,
+   "wrong amount": 3
+  },
+  "groups_after": {
+   "lakh": "21/25",
+   "digits": "22/26",
+   "mixed script": "21/25",
+   "decimal / half": "0/2"
+  }
+ },
+ "test_v2_script/sv1_D": {
+  "before": "9/9 = 1.000",
+  "after": "9/9 = 1.000",
+  "misses_after": {
+   "no amount in output": 0,
+   "wrong amount": 0
+  },
+  "groups_after": {
+   "lakh": "8/8",
+   "digits": "9/9",
+   "mixed script": "8/8"
+  }
+ },
+ "test_v2_script/sv1_A": {
+  "before": "9/9 = 1.000",
+  "after": "9/9 = 1.000",
+  "misses_after": {
+   "no amount in output": 0,
+   "wrong amount": 0
+  },
+  "groups_after": {
+   "lakh": "8/8",
+   "digits": "9/9",
+   "mixed script": "8/8"
+  }
+ },
+ "test_new_speakers/sv1_D": {
+  "before": "69/74 = 0.932",
+  "after": "68/74 = 0.919",
+  "misses_after": {
+   "no amount in output": 1,
+   "wrong amount": 5
+  },
+  "groups_after": {
+   "lakh": "68/74",
+   "digits": "68/74",
+   "mixed script": "68/74",
+   "decimal / half": "0/1",
+   "range": "1/1"
+  }
+ },
+ "test_new_speakers/sv1_A": {
+  "before": "57/74 = 0.770",
+  "after": "57/74 = 0.770",
+  "misses_after": {
+   "no amount in output": 13,
+   "wrong amount": 4
+  },
+  "groups_after": {
+   "lakh": "57/74",
+   "digits": "57/74",
+   "mixed script": "57/74",
+   "decimal / half": "0/1",
+   "range": "0/1"
+  }
+ }
+}

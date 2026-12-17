@@ -1,0 +1,187 @@
+{
+ "after": "auto(min_kannada=2, max_english_share=0.5, neighbour=False, fixed_maps=False)",
+ "dev": {
+  "dev_script/sv1_A": {
+   "before": {
+    "english_latin": 0.981,
+    "kannada_kept": 0.9928,
+    "cer_names_either": 0.0198,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   },
+   "after": {
+    "english_latin": 0.981,
+    "kannada_kept": 0.9928,
+    "cer_names_either": 0.0198,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   }
+  },
+  "dev_natural_kn/sv1_E2": {
+   "before": {
+    "english_latin": null,
+    "kannada_kept": 0.9412,
+    "cer_names_either": 0.1349,
+    "right_conversions": 0,
+    "wrong_conversions": 22,
+    "wrong_but_english_by_data": 4,
+    "wrong_real": 18
+   },
+   "after": {
+    "english_latin": null,
+    "kannada_kept": 0.942,
+    "cer_names_either": 0.1349,
+    "right_conversions": 0,
+    "wrong_conversions": 17,
+    "wrong_but_english_by_data": 8,
+    "wrong_real": 9
+   }
+  },
+  "dev_natural_kn/sv1_D": {
+   "before": {
+    "english_latin": null,
+    "kannada_kept": 0.9398,
+    "cer_names_either": 0.1542,
+    "right_conversions": 0,
+    "wrong_conversions": 21,
+    "wrong_but_english_by_data": 3,
+    "wrong_real": 18
+   },
+   "after": {
+    "english_latin": null,
+    "kannada_kept": 0.9388,
+    "cer_names_either": 0.1551,
+    "right_conversions": 0,
+    "wrong_conversions": 25,
+    "wrong_but_english_by_data": 15,
+    "wrong_real": 10
+   }
+  }
+ },
+ "test": {
+  "test_v2_meta/sv1_E2": {
+   "before": {
+    "english_latin": 0.9712,
+    "kannada_kept": 0.9836,
+    "cer_names_either": 0.0392,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   },
+   "after": {
+    "english_latin": 0.9712,
+    "kannada_kept": 0.9836,
+    "cer_names_either": 0.0392,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   }
+  },
+  "test_v2_meta/sv1_D": {
+   "before": {
+    "english_latin": 0.9798,
+    "kannada_kept": 0.9857,
+    "cer_names_either": 0.0397,
+    "right_conversions": 8,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   },
+   "after": {
+    "english_latin": 0.9798,
+    "kannada_kept": 0.9857,
+    "cer_names_either": 0.0397,
+    "right_conversions": 6,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   }
+  },
+  "test_v2_script/sv1_E2": {
+   "before": {
+    "english_latin": 0.9752,
+    "kannada_kept": 0.9834,
+    "cer_names_either": 0.0249,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   },
+   "after": {
+    "english_latin": 0.9752,
+    "kannada_kept": 0.9834,
+    "cer_names_either": 0.0249,
+    "right_conversions": 1,
+    "wrong_conversions": 0,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 0
+   }
+  },
+  "test_v2_script/sv1_D": {
+   "before": {
+    "english_latin": 0.9814,
+    "kannada_kept": 0.9861,
+    "cer_names_either": 0.0268,
+    "right_conversions": 6,
+    "wrong_conversions": 1,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 1
+   },
+   "after": {
+    "english_latin": 0.9814,
+    "kannada_kept": 0.9861,
+    "cer_names_either": 0.0268,
+    "right_conversions": 5,
+    "wrong_conversions": 1,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 1
+   }
+  },
+  "test_new_speakers/sv1_E2": {
+   "before": {
+    "english_latin": 0.9633,
+    "kannada_kept": 0.9704,
+    "cer_names_either": 0.0406,
+    "right_conversions": 8,
+    "wrong_conversions": 2,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 2
+   },
+   "after": {
+    "english_latin": 0.9636,
+    "kannada_kept": 0.9704,
+    "cer_names_either": 0.0406,
+    "right_conversions": 8,
+    "wrong_conversions": 2,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 2
+   }
+  },
+  "test_new_speakers/sv1_D": {
+   "before": {
+    "english_latin": 0.9699,
+    "kannada_kept": 0.974,
+    "cer_names_either": 0.0404,
+    "right_conversions": 9,
+    "wrong_conversions": 3,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 3
+   },
+   "after": {
+    "english_latin": 0.9696,
+    "kannada_kept": 0.9751,
+    "cer_names_either": 0.0403,
+    "right_conversions": 4,
+    "wrong_conversions": 1,
+    "wrong_but_english_by_data": 0,
+    "wrong_real": 1
+   }
+  }
+ }
+}

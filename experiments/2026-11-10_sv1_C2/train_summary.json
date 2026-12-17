@@ -1,0 +1,89 @@
+{
+ "config": "configs/finetune/sv1_C2.yaml",
+ "mode": "top_encoder",
+ "parameters": {
+  "trainable_m": 61.17,
+  "frozen_m": 382.45
+ },
+ "data": {
+  "dropped_over_max": {
+   "max_seconds": 8.0,
+   "by_source": {
+    "script+draft": {
+     "clips": 3,
+     "hours": 0.006
+    },
+    "indicvoices_kn": {
+     "clips": 678,
+     "hours": 1.963
+    }
+   }
+  },
+  "capped_repeats": {
+   "cap": 3,
+   "clips_before": 4327,
+   "clips_after": 3553
+  },
+  "train": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_C2/train.jsonl",
+   "clips": 3553,
+   "dropped": 1455,
+   "hours": 3.437,
+   "sources": {
+    "matched_transcript": 275,
+    "script+draft": 250,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.137
+  },
+  "dev": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_C2/dev.jsonl",
+   "clips": 156,
+   "dropped": 0,
+   "hours": 0.123,
+   "sources": {
+    "matched_transcript": 116,
+    "script+draft": 40,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.987
+  },
+  "optimizer_steps_per_epoch": 112,
+  "max_steps_estimate": 1344
+ },
+ "environment": {
+  "torch": "2.9.1+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "gpu_gib": 6.0,
+  "nemo": "3.0.0",
+  "numba_cuda": true
+ },
+ "tokenizer": {
+  "labels": 3553,
+  "not_representable": 7,
+  "share": 0.002,
+  "labels_with_unk": 7,
+  "unk_pieces": 11
+ },
+ "init_from": "models/sravaani1_nemo/sravaani1_fp32.nemo",
+ "init_sha256": "d271e858cc3f1033d3495d64d9092c41e735a1f595acd85916985714c98cfa3d",
+ "init_untouched_after_run": true,
+ "minutes": 62.3,
+ "peak_gpu_mib": 4014,
+ "peak_gpu_reserved_mib": 5400,
+ "max_peak_gpu_mib": 5632,
+ "network_attempts": 0,
+ "model": "models/finetuned/sv1_C2.nemo",
+ "model_sha256": "ddf75e58e1b061bbb6148878b3fb1600f3d0550b6bd6f4e7ddeadf1d3551a2b9",
+ "best_checkpoint": "experiments/2026-11-10_sv1_C2/checkpoints/epoch=7-step=896.ckpt",
+ "best_val_wer": 0.11930585652589798,
+ "val_before": {
+  "global_step": 0.0,
+  "val_loss": 129.1172332763672,
+  "val_wer": 0.7819956541061401
+ },
+ "epochs_run": 12
+}

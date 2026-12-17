@@ -1,0 +1,54 @@
+# SraVaani-1.0 "gentle retrain", variant C1: DECODER ONLY (the whole encoder frozen, so its Kannada acoustics stay the
+# base model's), low LR, few epochs, at most 3 copies of any script sentence. Prepared 2026-11-05; NOT RUN yet: waits
+# for the real-speech test set (the judge) and, optionally, an approved Kannada corpus (extra_train_manifests).
+#   .venv\Scripts\python.exe scripts\finetune_nemo.py --config configs/finetune/sv1_C1.yaml --dry-run
+# Why: sv1_A/A2 learnt a script prior (frequent script words and numbers, agent "we" forms where the speaker said "I")
+# and do not fix the base model's misses on natural pure-Kannada phrases. The script repeats some lines 120 times.
+# Compared with sv1_A: lr 5e-5 -> 2e-5, encoder top 2 layers -> frozen, max epochs 40 -> 12, patience 6 -> 3,
+# repeats capped (1183 -> ~526 clips). Judge on the real-speech set and the Kannada-only rows of
+# scripts/report_by_sentence_type.py, not on dev WER alone (dev is scripted speech).
+# External corpus (after approval): add its manifest to extra_train_manifests, Kannada-only utterances (no English
+# written in Kannada script), and give the leakage guard its audio hashes first (it refuses entries without one).
+
+name: sv1_C1
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v2/train_script_tel.jsonl
+  extra_train_manifests: [data/work/manifests/external/iv_kn_sample5h_tel.jsonl]  # 5 h IndicVoices Kannada (2026-11-06)
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl
+  out_dir: data/work/manifests/auto_v2/nemo_sv1_C1
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 3
+  train_max_duration: 8.0        # 2026-11-10: long clips + a growing cache spilled GPU memory into system RAM
+  label_sources: null
+
+train:
+  mode: decoder_only          # encoder frozen: TDT prediction net + joint train (~11 M parameters)
+  batch_size: 2
+  accumulate_grad_batches: 16  # effective batch 32 (2 x 16)
+  max_peak_gpu_mib: 5632       # smoke test fails above this (reserved memory; no spill on the 6 GB RTX 3050)
+  gpu_memory_fraction: 0.88    # PyTorch may reserve at most 5.4 GB: frees its cache instead of spilling
+  precision: 16-mixed
+  max_epochs: 12
+  lr: 2.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 20
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0
+  early_stopping_patience: 3
+  gradient_clip_val: 1.0
+  seed: 20261105
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

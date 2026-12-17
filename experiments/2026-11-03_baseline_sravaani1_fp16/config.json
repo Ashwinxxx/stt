@@ -1,0 +1,12 @@
+{
+ "model": "sravaani1",
+ "tag": "baseline_sravaani1_fp16",
+ "checkpoint": null,
+ "dtype": "float16",
+ "variants": [
+  "tel",
+  "clean"
+ ],
+ "test_set": "test_v2_script",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

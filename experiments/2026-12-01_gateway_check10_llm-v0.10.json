@@ -1,0 +1,486 @@
+{
+ "clips": 10,
+ "clips_with_a_turn": 9,
+ "calls": 3,
+ "calls_restarted": 0,
+ "health": {
+  "brain": "dialog",
+  "ack_clips": {
+   "placeholder": true,
+   "kn": 12,
+   "en": 12
+  }
+ },
+ "vram_mib_max": 5742,
+ "stages_ms_all": {
+  "candidate": {
+   "n": 9,
+   "p50": 147.7,
+   "p90": 188.0
+  },
+  "ack_ok": {
+   "n": 9,
+   "p50": 154.0,
+   "p90": 190.1
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 297.6,
+   "p90": 342.5
+  },
+  "first_sound": {
+   "n": 9,
+   "p50": 297.6,
+   "p90": 383.5
+  },
+  "reply_ready": {
+   "n": 9,
+   "p50": 185.9,
+   "p90": 545.0
+  },
+  "final": {
+   "n": 9,
+   "p50": 467.8,
+   "p90": 772.6
+  },
+  "commit": {
+   "n": 9,
+   "p50": 540.7,
+   "p90": 772.8
+  },
+  "reply_audio": {
+   "n": 9,
+   "p50": 573.4,
+   "p90": 810.8
+  }
+ },
+ "stages_ms_early_commit": {
+  "candidate": {
+   "n": 0
+  },
+  "reply_ready": {
+   "n": 0
+  },
+  "commit": {
+   "n": 0
+  },
+  "reply_audio": {
+   "n": 0
+  }
+ },
+ "stages_ms_normal": {
+  "candidate": {
+   "n": 9,
+   "p50": 147.7,
+   "p90": 188.0
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 297.6,
+   "p90": 342.5
+  },
+  "reply_ready": {
+   "n": 9,
+   "p50": 185.9,
+   "p90": 545.0
+  },
+  "final": {
+   "n": 9,
+   "p50": 467.8,
+   "p90": 772.6
+  },
+  "reply_audio": {
+   "n": 9,
+   "p50": 573.4,
+   "p90": 810.8
+  }
+ },
+ "brain_turn_ms": {
+  "n": 9,
+  "p50": 6.4,
+  "p90": 423.3
+ },
+ "brain_ack_check_ms": {
+  "n": 9,
+  "p50": 2.6,
+  "p90": 4.9
+ },
+ "brain_commit_ms": {
+  "n": 9,
+  "p50": 0.2,
+  "p90": 0.2
+ },
+ "turn_wait_ms": {
+  "n": 9,
+  "p50": 0.0,
+  "p90": 0.0
+ },
+ "acks": {
+  "played": 7,
+  "not_allowed": 4
+ },
+ "early": {},
+ "speculative": {
+  "replies": 11,
+  "used": 9,
+  "cancelled": 2
+ },
+ "spoken": {
+  "all": 12
+ },
+ "aborts": 0,
+ "refusal_timeouts": 0,
+ "barge_ins": 0,
+ "ack_reasons": {
+  "office": 1,
+  "rate": 1
+ },
+ "ack_ok_yes": 7,
+ "clips_cut": 0,
+ "clip_words": {
+  "ಹ್ಞೂ": 4,
+  "Okay sir": 1,
+  "ಸರಿ madam": 1,
+  "ಸರಿ": 1
+ },
+ "clips_with_a_wrong_honorific": 0,
+ "clip_although_ack_ok_said_no": 0,
+ "actions": {},
+ "turns": 9,
+ "turns_with_a_reply": 9,
+ "per_clip": [
+  {
+   "clip": 1,
+   "id": "q4_spk04_c1103_t7_C",
+   "call_no": 1,
+   "seconds": 2.39,
+   "turns_matched": 0,
+   "turn": null,
+   "candidate_cancels": 0,
+   "nearby_turns": [
+    {
+     "utterance": 0,
+     "part": 0,
+     "cancelled": 1,
+     "early_commit": false,
+     "interrupted": false,
+     "spec_used": true,
+     "ack_ok": true,
+     "ack_skipped": null,
+     "spoken": "all",
+     "cand_stt_latency_ms": 100,
+     "stt_latency_ms": 498.8,
+     "eot_latency_ms": 498.8,
+     "turn_ms": 4.1,
+     "commit_ms": 13073.9,
+     "speech_start_ms": 9875.5,
+     "candidate_ms": 12376.2,
+     "ack_ok_ms": 12376.2,
+     "ack_audio_ms": 12509.0,
+     "speculative_reply_ms": 12376.2,
+     "end_of_turn_ms": 13072.4,
+     "final_ms": 13072.4,
+     "first_audio_ms": 13108.9,
+     "has_reply": true
+    }
+   ]
+  },
+  {
+   "clip": 2,
+   "id": "q4_spk04_c1103_t8_C",
+   "call_no": 1,
+   "seconds": 2.65,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 498.8,
+    "eot_latency_ms": 498.8,
+    "turn_ms": 4.1,
+    "commit_ms": 896.2,
+    "speech_start_ms": -2302.2,
+    "candidate_ms": 198.5,
+    "ack_ok_ms": 198.5,
+    "ack_audio_ms": 331.3,
+    "speculative_reply_ms": 198.5,
+    "end_of_turn_ms": 894.7,
+    "final_ms": 894.7,
+    "first_audio_ms": 931.2,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  },
+  {
+   "clip": 3,
+   "id": "q4_spk04_c1103_t9_C",
+   "call_no": 1,
+   "seconds": 1.54,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 747.7,
+    "eot_latency_ms": 747.7,
+    "turn_ms": 396.0,
+    "commit_ms": 659.3,
+    "speech_start_ms": -1156.3,
+    "candidate_ms": 176.8,
+    "ack_ok_ms": 176.8,
+    "ack_audio_ms": 359.4,
+    "speculative_reply_ms": 562.1,
+    "end_of_turn_ms": 659.3,
+    "final_ms": 659.3,
+    "first_audio_ms": 692.9,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 4,
+   "id": "q4_spk04_c1102_t1_C",
+   "call_no": 2,
+   "seconds": 5.76,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": false,
+    "ack_skipped": "not_allowed",
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 100,
+    "eot_latency_ms": 450,
+    "turn_ms": 6.4,
+    "commit_ms": 467.8,
+    "speech_start_ms": -5570.0,
+    "candidate_ms": 179.8,
+    "ack_ok_ms": 188.0,
+    "ack_audio_ms": null,
+    "speculative_reply_ms": 188.0,
+    "end_of_turn_ms": 467.8,
+    "final_ms": 467.8,
+    "first_audio_ms": 479.9,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  },
+  {
+   "clip": 5,
+   "id": "q4_spk04_c1102_t5_C",
+   "call_no": 2,
+   "seconds": 5.63,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 107.4,
+    "stt_latency_ms": 107.4,
+    "eot_latency_ms": 450,
+    "turn_ms": 532.4,
+    "commit_ms": 540.7,
+    "speech_start_ms": -5509.2,
+    "candidate_ms": 7.4,
+    "ack_ok_ms": 11.9,
+    "ack_audio_ms": 156.8,
+    "speculative_reply_ms": 540.7,
+    "end_of_turn_ms": 366.0,
+    "final_ms": 366.0,
+    "first_audio_ms": 573.4,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 6,
+   "id": "q4_spk04_c1102_t8_C",
+   "call_no": 2,
+   "seconds": 2.43,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 2,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 493.4,
+    "eot_latency_ms": 493.4,
+    "turn_ms": 5.7,
+    "commit_ms": 742.0,
+    "speech_start_ms": -2135.3,
+    "candidate_ms": 147.7,
+    "ack_ok_ms": 154.0,
+    "ack_audio_ms": 296.9,
+    "speculative_reply_ms": 155.0,
+    "end_of_turn_ms": 742.0,
+    "final_ms": 742.0,
+    "first_audio_ms": 780.7,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 7,
+   "id": "q4_spk04_c1102_t9_C",
+   "call_no": 2,
+   "seconds": 1.49,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 3,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 497.0,
+    "eot_latency_ms": 497.0,
+    "turn_ms": 3.0,
+    "commit_ms": 669.8,
+    "speech_start_ms": -1280.6,
+    "candidate_ms": 185.4,
+    "ack_ok_ms": 185.9,
+    "ack_audio_ms": 317.6,
+    "speculative_reply_ms": 185.9,
+    "end_of_turn_ms": 669.8,
+    "final_ms": 669.8,
+    "first_audio_ms": 702.2,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 8,
+   "id": "q4_spk04_c1101_t1_C",
+   "call_no": 3,
+   "seconds": 6.74,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 101.6,
+    "stt_latency_ms": 101.6,
+    "eot_latency_ms": 450,
+    "turn_ms": 10.7,
+    "commit_ms": 334.8,
+    "speech_start_ms": -6531.5,
+    "candidate_ms": 0.8,
+    "ack_ok_ms": 11.5,
+    "ack_audio_ms": 134.8,
+    "speculative_reply_ms": 11.5,
+    "end_of_turn_ms": 334.8,
+    "final_ms": 334.8,
+    "first_audio_ms": 450.5,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 9,
+   "id": "q4_spk04_c1101_t5_C",
+   "call_no": 3,
+   "seconds": 6.1,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": false,
+    "ack_skipped": "not_allowed",
+    "spoken": "all",
+    "cand_stt_latency_ms": 103.8,
+    "stt_latency_ms": 103.8,
+    "eot_latency_ms": 450,
+    "turn_ms": 3.4,
+    "commit_ms": 237.8,
+    "speech_start_ms": -5914.9,
+    "candidate_ms": -98.3,
+    "ack_ok_ms": -94.0,
+    "ack_audio_ms": null,
+    "speculative_reply_ms": -94.0,
+    "end_of_turn_ms": 237.8,
+    "final_ms": 237.8,
+    "first_audio_ms": 267.5,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  },
+  {
+   "clip": 10,
+   "id": "q4_spk04_c1101_t7_C",
+   "call_no": 3,
+   "seconds": 6.1,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 2,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 100,
+    "eot_latency_ms": 450,
+    "turn_ms": 8.6,
+    "commit_ms": 388.1,
+    "speech_start_ms": -5630.7,
+    "candidate_ms": 21.1,
+    "ack_ok_ms": 34.9,
+    "ack_audio_ms": 184.1,
+    "speculative_reply_ms": 39.2,
+    "end_of_turn_ms": 388.1,
+    "final_ms": 388.1,
+    "first_audio_ms": 501.6,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  }
+ ]
+}

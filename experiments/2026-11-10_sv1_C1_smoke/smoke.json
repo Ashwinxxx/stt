@@ -1,0 +1,86 @@
+{
+ "config": "configs/finetune/sv1_C1.yaml",
+ "mode": "decoder_only",
+ "parameters": {
+  "trainable_m": 10.76,
+  "frozen_m": 432.87
+ },
+ "data": {
+  "dropped_over_max": {
+   "max_seconds": 8.0,
+   "by_source": {
+    "script+draft": {
+     "clips": 3,
+     "hours": 0.006
+    },
+    "indicvoices_kn": {
+     "clips": 678,
+     "hours": 1.963
+    }
+   }
+  },
+  "capped_repeats": {
+   "cap": 3,
+   "clips_before": 4327,
+   "clips_after": 3553
+  },
+  "train": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_C1/train.jsonl",
+   "clips": 3553,
+   "dropped": 1455,
+   "hours": 3.437,
+   "sources": {
+    "matched_transcript": 275,
+    "script+draft": 250,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.137
+  },
+  "dev": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_C1/dev.jsonl",
+   "clips": 156,
+   "dropped": 0,
+   "hours": 0.123,
+   "sources": {
+    "matched_transcript": 116,
+    "script+draft": 40,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.987
+  },
+  "optimizer_steps_per_epoch": 112,
+  "max_steps_estimate": 1344
+ },
+ "environment": {
+  "torch": "2.9.1+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "gpu_gib": 6.0,
+  "nemo": "3.0.0",
+  "numba_cuda": true
+ },
+ "tokenizer": {
+  "labels": 3553,
+  "not_representable": 7,
+  "share": 0.002,
+  "labels_with_unk": 7,
+  "unk_pieces": 11
+ },
+ "init_from": "models/sravaani1_nemo/sravaani1_fp32.nemo",
+ "init_sha256": "d271e858cc3f1033d3495d64d9092c41e735a1f595acd85916985714c98cfa3d",
+ "init_untouched_after_run": true,
+ "minutes": 4.7,
+ "peak_gpu_mib": 2790,
+ "peak_gpu_reserved_mib": 4882,
+ "max_peak_gpu_mib": 5632,
+ "network_attempts": 0,
+ "smoke_steps": 50,
+ "batches": 800,
+ "loss_first10_mean": 2.9668,
+ "loss_last10_mean": 2.0786,
+ "memory_ok": true,
+ "seconds_per_step": 5.6,
+ "passed": true
+}

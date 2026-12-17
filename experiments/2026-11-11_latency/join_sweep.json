@@ -1,0 +1,36 @@
+{
+ "min_silence": 0.4,
+ "join_window": 1.0,
+ "sets": {
+  "test_new_speakers": {
+   "clips": 1051,
+   "bad_cut_pct": 1.9,
+   "bad_cuts": 20,
+   "fixed_by_join": 20,
+   "fixed_pct_of_bad": 100.0,
+   "bad_cut_pct_after_join": 0.0,
+   "extra_delay_ms_max": 0.0,
+   "wrong_join_pct_by_gap_s": {
+    "1.0": 75.8,
+    "1.5": 34.1,
+    "2.0": 17.5,
+    "3.0": 21.7
+   }
+  },
+  "dev_conversations": {
+   "clips": 156,
+   "bad_cut_pct": 1.28,
+   "bad_cuts": 2,
+   "fixed_by_join": 2,
+   "fixed_pct_of_bad": 100.0,
+   "bad_cut_pct_after_join": 0.0,
+   "extra_delay_ms_max": 0.0,
+   "wrong_join_pct_by_gap_s": {
+    "1.0": 65.4,
+    "1.5": 15.4,
+    "2.0": 14.1,
+    "3.0": 16.7
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "model": "sravaani",
+ "tag": "meta_sravaani",
+ "checkpoint": null,
+ "dtype": "float32",
+ "variants": [
+  "tel",
+  "clean"
+ ],
+ "test_set": "test_v2_meta",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

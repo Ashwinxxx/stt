@@ -1,0 +1,52 @@
+{
+ "rule": {
+  "base": "auto_v3 (sv1_D)",
+  "bg_share": 0.5,
+  "bg_snr_db": [
+   0,
+   15
+  ],
+  "high_f0_hz": 220.0,
+  "iv_female_share_hours": 0.4,
+  "seed": 20261117
+ },
+ "hours": {
+  "kanglish_sv1D": 1.39,
+  "background_copies": 0.691,
+  "high_voice_copies": 0.24,
+  "indicvoices_kn": 0.482,
+  "noise_empty": 0.049,
+  "total": 2.852
+ },
+ "clips": {
+  "kanglish_sv1D": 1505,
+  "background_copies": 752,
+  "high_voice_copies": 292,
+  "indicvoices_kn": 641,
+  "noise_empty": 33,
+  "total": 3223
+ },
+ "background_by_kind": {
+  "tv_broadcast": 122,
+  "chatter_iv3": 154,
+  "cafe_presto": 131,
+  "tv_iv": 129,
+  "cafe_pstation": 119,
+  "chatter_omeeting": 97
+ },
+ "sv1D_babble_copies_remixed": 226,
+ "indicvoices": {
+  "female_hours": 0.193,
+  "male_hours": 0.289,
+  "speakers": 636,
+  "bench_clips_excluded": 2441,
+  "bench_speakers_excluded": 1139
+ },
+ "kanglish_f0": {
+  "clips_with_f0": 1505,
+  "median_hz": 205.1,
+  "share_high_ge_200": 0.194
+ },
+ "noise_sources": "15 files, data/train_noise/sources.json",
+ "dry_run": false
+}

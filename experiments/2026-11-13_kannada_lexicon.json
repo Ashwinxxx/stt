@@ -1,0 +1,21 @@
+{
+ "words": 458589,
+ "word_tokens_by_source": {
+  "iv": 4075344,
+  "iv_english_tags": 348809,
+  "labels": 31044,
+  "script": 86131
+ },
+ "script_lines_dropped_as_dev_or_test": 10253,
+ "words_with_english_tags": 30215,
+ "words_by_min_kannada_uses": {
+  "1": 437248,
+  "2": 145551,
+  "3": 90700,
+  "5": 54340,
+  "10": 28912,
+  "20": 15891,
+  "50": 7134
+ },
+ "gloss_sim": 0.5
+}

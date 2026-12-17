@@ -1,0 +1,178 @@
+{
+ "clips": 50,
+ "clips_with_a_turn": 50,
+ "calls": 14,
+ "calls_restarted": 4,
+ "health": {
+  "brain": "dialog",
+  "ack_clips": {
+   "placeholder": true,
+   "kn": 12,
+   "en": 12
+  }
+ },
+ "vram_mib_max": 5910,
+ "stages_ms_all": {
+  "candidate": {
+   "n": 50,
+   "p50": 158.2,
+   "p90": 204.1
+  },
+  "ack_ok": {
+   "n": 50,
+   "p50": 167.9,
+   "p90": 210.1
+  },
+  "clip_audio": {
+   "n": 31,
+   "p50": 317.4,
+   "p90": 369.5
+  },
+  "first_sound": {
+   "n": 50,
+   "p50": 342.8,
+   "p90": 752.0
+  },
+  "reply_ready": {
+   "n": 50,
+   "p50": 194.6,
+   "p90": 612.2
+  },
+  "final": {
+   "n": 49,
+   "p50": 617.4,
+   "p90": 767.2
+  },
+  "commit": {
+   "n": 50,
+   "p50": 661.8,
+   "p90": 850.2
+  },
+  "reply_audio": {
+   "n": 50,
+   "p50": 685.4,
+   "p90": 943.7
+  }
+ },
+ "stages_ms_early_commit": {
+  "candidate": {
+   "n": 1,
+   "p50": 180.3,
+   "p90": 180.3
+  },
+  "reply_ready": {
+   "n": 1,
+   "p50": 184.0,
+   "p90": 184.0
+  },
+  "commit": {
+   "n": 1,
+   "p50": 184.0,
+   "p90": 184.0
+  },
+  "reply_audio": {
+   "n": 1,
+   "p50": 229.4,
+   "p90": 229.4
+  }
+ },
+ "stages_ms_normal": {
+  "candidate": {
+   "n": 49,
+   "p50": 157.9,
+   "p90": 204.3
+  },
+  "clip_audio": {
+   "n": 31,
+   "p50": 317.4,
+   "p90": 369.5
+  },
+  "reply_ready": {
+   "n": 49,
+   "p50": 196.4,
+   "p90": 640.5
+  },
+  "final": {
+   "n": 49,
+   "p50": 617.4,
+   "p90": 767.2
+  },
+  "reply_audio": {
+   "n": 49,
+   "p50": 690.6,
+   "p90": 944.1
+  }
+ },
+ "brain_turn_ms": {
+  "n": 52,
+  "p50": 8.3,
+  "p90": 369.1
+ },
+ "brain_ack_check_ms": {
+  "n": 52,
+  "p50": 2.3,
+  "p90": 3.0
+ },
+ "brain_commit_ms": {
+  "n": 52,
+  "p50": 0.5,
+  "p90": 0.8
+ },
+ "turn_wait_ms": {
+  "n": 52,
+  "p50": 0.0,
+  "p90": 0.0
+ },
+ "acks": {
+  "played": 31,
+  "ready": 1,
+  "cancelled": 14,
+  "not_allowed": 24,
+  "stopped": 1,
+  "twice": 1
+ },
+ "early": {
+  "committed": 2,
+  "resumed": 1
+ },
+ "speculative": {
+  "replies": 62,
+  "cancelled": 20,
+  "used": 49,
+  "ignored": 9,
+  "unplayed": 1,
+  "replaced": 2
+ },
+ "spoken": {
+  "all": 64,
+  "nothing": 2
+ },
+ "aborts": 9,
+ "refusal_timeouts": 0,
+ "barge_ins": 2,
+ "ack_reasons": {
+  "office": 1,
+  "rate": 1,
+  "maybe_handoff": 14,
+  "fee": 2,
+  "early_commit": 2
+ },
+ "ack_ok_yes": 32,
+ "clips_cut": 1,
+ "clip_words": {
+  "ಹ್ಞೂ": 18,
+  "Okay sir": 5,
+  "ಸರಿ madam": 3,
+  "ಸರಿ": 2,
+  "ಸರಿ sir": 1,
+  "Okay madam": 1,
+  "Okay": 1
+ },
+ "clips_with_a_wrong_honorific": 0,
+ "clip_although_ack_ok_said_no": 0,
+ "actions": {
+  "handoff": 5
+ },
+ "turns": 52,
+ "turns_with_a_reply": 52
+}

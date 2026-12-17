@@ -1,0 +1,128 @@
+{
+ "indicvoices_kn": {
+  "clips": 3047,
+  "hours": 1.74,
+  "words": 13959,
+  "latin_words": 0,
+  "kannada_script_words": 13959,
+  "strict": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  },
+  "open": {
+   "english_in_kannada_script": 2035,
+   "share_of_all_words": 0.1458,
+   "share_of_english_words": 1.0,
+   "clips_with_any": 1489,
+   "clips_with_any_share": 0.4887
+  }
+ },
+ "noise_empty": {
+  "clips": 136,
+  "hours": 0.2,
+  "words": 0,
+  "latin_words": 0,
+  "kannada_script_words": 0,
+  "strict": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  },
+  "open": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  }
+ },
+ "pseudo": {
+  "clips": 1800,
+  "hours": 2.04,
+  "words": 13918,
+  "latin_words": 7840,
+  "kannada_script_words": 6078,
+  "strict": {
+   "english_in_kannada_script": 34,
+   "share_of_all_words": 0.0024,
+   "share_of_english_words": 0.0043,
+   "clips_with_any": 34,
+   "clips_with_any_share": 0.0189
+  },
+  "open": {
+   "english_in_kannada_script": 99,
+   "share_of_all_words": 0.0071,
+   "share_of_english_words": 0.0125,
+   "clips_with_any": 83,
+   "clips_with_any_share": 0.0461
+  }
+ },
+ "q4_unlocked": {
+  "clips": 2446,
+  "hours": 2.47,
+  "words": 16079,
+  "latin_words": 9797,
+  "kannada_script_words": 6281,
+  "strict": {
+   "english_in_kannada_script": 14,
+   "share_of_all_words": 0.0009,
+   "share_of_english_words": 0.0014,
+   "clips_with_any": 14,
+   "clips_with_any_share": 0.0057
+  },
+  "open": {
+   "english_in_kannada_script": 14,
+   "share_of_all_words": 0.0009,
+   "share_of_english_words": 0.0014,
+   "clips_with_any": 14,
+   "clips_with_any_share": 0.0057
+  }
+ },
+ "q4_verified": {
+  "clips": 1215,
+  "hours": 1.27,
+  "words": 8111,
+  "latin_words": 5190,
+  "kannada_script_words": 2921,
+  "strict": {
+   "english_in_kannada_script": 2,
+   "share_of_all_words": 0.0002,
+   "share_of_english_words": 0.0004,
+   "clips_with_any": 2,
+   "clips_with_any_share": 0.0016
+  },
+  "open": {
+   "english_in_kannada_script": 2,
+   "share_of_all_words": 0.0002,
+   "share_of_english_words": 0.0004,
+   "clips_with_any": 2,
+   "clips_with_any_share": 0.0016
+  }
+ },
+ "script_q1q3": {
+  "clips": 706,
+  "hours": 0.65,
+  "words": 4803,
+  "latin_words": 2919,
+  "kannada_script_words": 1884,
+  "strict": {
+   "english_in_kannada_script": 17,
+   "share_of_all_words": 0.0035,
+   "share_of_english_words": 0.0058,
+   "clips_with_any": 17,
+   "clips_with_any_share": 0.0241
+  },
+  "open": {
+   "english_in_kannada_script": 138,
+   "share_of_all_words": 0.0287,
+   "share_of_english_words": 0.0451,
+   "clips_with_any": 72,
+   "clips_with_any_share": 0.102
+  }
+ }
+}

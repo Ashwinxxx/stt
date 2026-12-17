@@ -1,0 +1,86 @@
+{
+ "data": {
+  "dropped_over_max": {
+   "max_seconds": 8.0,
+   "by_source": {}
+  },
+  "capped_repeats": {
+   "cap": 3,
+   "clips_before": 3223,
+   "clips_after": 3125,
+   "copies_kept": 1044,
+   "copies_dropped": 0
+  },
+  "train": {
+   "manifest": "data/work/manifests/auto_v8/nemo_sv1_F/train.jsonl",
+   "clips": 3125,
+   "dropped": 98,
+   "hours": 2.837,
+   "sources": {
+    "matched_transcript": 454,
+    "script+draft": 468,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "hours_by_source": {
+    "indicvoices_kn": 0.467,
+    "matched_transcript": 0.384,
+    "noise_empty": 0.049,
+    "q4_verified": 1.496,
+    "script+draft": 0.441
+   },
+   "latin_share": 0.795
+  },
+  "dev": {
+   "manifest": "data/work/manifests/auto_v8/nemo_sv1_F/dev.jsonl",
+   "clips": 156,
+   "dropped": 0,
+   "hours": 0.123,
+   "sources": {
+    "matched_transcript": 116,
+    "script+draft": 40,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "hours_by_source": {
+    "matched_transcript": 0.084,
+    "script+draft": 0.04
+   },
+   "latin_share": 0.987
+  },
+  "dev2": {
+   "manifest": "data/work/manifests/auto_v8/nemo_sv1_F/dev2.jsonl",
+   "clips": 584,
+   "dropped": 0,
+   "hours": 0.606,
+   "sources": {
+    "matched_transcript": 0,
+    "script+draft": 0,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "hours_by_source": {
+    "indicvoices_kn": 0.606
+   },
+   "latin_share": 0.0
+  },
+  "optimizer_steps_per_epoch": 98,
+  "max_steps_estimate": 2450
+ },
+ "environment": {
+  "torch": "2.9.1+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "gpu_gib": 6.0,
+  "nemo": "3.0.0",
+  "numba_cuda": true
+ },
+ "tokenizer": {
+  "labels": 3125,
+  "not_representable": 33,
+  "share": 0.011,
+  "labels_with_unk": 33,
+  "unk_pieces": 44
+ },
+ "problems": []
+}

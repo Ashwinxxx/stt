@@ -1,0 +1,44 @@
+# SraVaani-1.0 fine-tune, run A: the NeMo model rebuilt from the TorchScript export (scripts/rebuild_sravaani1_nemo.py,
+# verified identical on golden + 50 dev clips: scripts/verify_sravaani1_nemo.py). RTX 3050 (6 GB), main .venv (NeMo 3.0).
+#   .venv\Scripts\python.exe scripts\finetune_nemo.py --config configs/finetune/sv1_A.yaml --smoke-steps 50
+# Labels: the script-based ones only (matched_transcript, script+draft), English kept in Latin as written: SraVaani's
+# tokenizer writes both scripts, so no conversion. Most of the encoder frozen (top 2 of 17 layers train), low LR.
+
+name: sv1_A
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true               # the export's subsampling (no masks between convs): kanglish_stt/models/sravaani1_nemo.py
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v1/train_tel.jsonl
+  dev_manifest: data/work/manifests/auto_v1/dev_tel.jsonl
+  out_dir: data/work/manifests/auto_v1/nemo_sv1_script
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  label_sources: [matched_transcript, script+draft]
+
+train:
+  mode: top_encoder
+  unfreeze_top_layers: 2      # of 17 (~50 M of 430 M encoder parameters)
+  batch_size: 4
+  accumulate_grad_batches: 8  # effective batch 32
+  precision: 16-mixed
+  max_epochs: 40
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 50
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0        # no CTC head in the export
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0
+  early_stopping_patience: 6
+  gradient_clip_val: 1.0
+  seed: 20261104
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

@@ -1,0 +1,107 @@
+{
+ "indicvoices_kn": {
+  "clips": 580,
+  "hours": 0.43,
+  "words": 3097,
+  "latin_words": 0,
+  "kannada_script_words": 3097,
+  "strict": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  },
+  "open": {
+   "english_in_kannada_script": 324,
+   "share_of_all_words": 0.1046,
+   "share_of_english_words": 1.0,
+   "clips_with_any": 233,
+   "clips_with_any_share": 0.4017
+  }
+ },
+ "matched_transcript": {
+  "clips": 228,
+  "hours": 0.22,
+  "words": 1558,
+  "latin_words": 1054,
+  "kannada_script_words": 504,
+  "strict": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  },
+  "open": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  }
+ },
+ "noise_empty": {
+  "clips": 33,
+  "hours": 0.05,
+  "words": 0,
+  "latin_words": 0,
+  "kannada_script_words": 0,
+  "strict": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  },
+  "open": {
+   "english_in_kannada_script": 0,
+   "share_of_all_words": 0.0,
+   "share_of_english_words": 0.0,
+   "clips_with_any": 0,
+   "clips_with_any_share": 0.0
+  }
+ },
+ "q4_verified": {
+  "clips": 1030,
+  "hours": 1.1,
+  "words": 6930,
+  "latin_words": 4419,
+  "kannada_script_words": 2511,
+  "strict": {
+   "english_in_kannada_script": 2,
+   "share_of_all_words": 0.0003,
+   "share_of_english_words": 0.0005,
+   "clips_with_any": 2,
+   "clips_with_any_share": 0.0019
+  },
+  "open": {
+   "english_in_kannada_script": 2,
+   "share_of_all_words": 0.0003,
+   "share_of_english_words": 0.0005,
+   "clips_with_any": 2,
+   "clips_with_any_share": 0.0019
+  }
+ },
+ "script+draft": {
+  "clips": 247,
+  "hours": 0.24,
+  "words": 1944,
+  "latin_words": 902,
+  "kannada_script_words": 1042,
+  "strict": {
+   "english_in_kannada_script": 17,
+   "share_of_all_words": 0.0087,
+   "share_of_english_words": 0.0185,
+   "clips_with_any": 17,
+   "clips_with_any_share": 0.0688
+  },
+  "open": {
+   "english_in_kannada_script": 138,
+   "share_of_all_words": 0.071,
+   "share_of_english_words": 0.1327,
+   "clips_with_any": 72,
+   "clips_with_any_share": 0.2915
+  }
+ }
+}

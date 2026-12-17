@@ -1,0 +1,12 @@
+{
+ "model": "sravaani1_nemo",
+ "tag": "script_sv1_C1",
+ "checkpoint": "models/finetuned/sv1_C1.nemo",
+ "dtype": "float32",
+ "variants": [
+  "tel",
+  "clean"
+ ],
+ "test_set": "test_v2_script",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

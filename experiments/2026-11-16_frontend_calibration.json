@@ -1,0 +1,56 @@
+{
+ "turns": 300,
+ "speakers": 5,
+ "level_gap_db": {
+  "p50": 0.103,
+  "p95": 1.477,
+  "p99": 3.864,
+  "p99.5": 3.925,
+  "max": 4.51
+ },
+ "cos_same_clean": {
+  "p0.5": 0.143,
+  "p1": 0.164,
+  "p5": 0.236,
+  "p50": 0.633
+ },
+ "cos_other_speaker": {
+  "p50": 0.451,
+  "p95": 0.781,
+  "p99": 0.781,
+  "max": 0.781
+ },
+ "cos_same_with_background": {
+  "tv@10": {
+   "p1": 0.036,
+   "p5": 0.118,
+   "p50": 0.491
+  },
+  "tv@5": {
+   "p1": 0.033,
+   "p5": 0.092,
+   "p50": 0.414
+  },
+  "babble_kn@10": {
+   "p1": 0.121,
+   "p5": 0.205,
+   "p50": 0.572
+  },
+  "babble_kn@5": {
+   "p1": 0.1,
+   "p5": 0.184,
+   "p50": 0.535
+  }
+ },
+ "suggested": {
+  "loudness_gate_db": 6.0,
+  "voice_lock": 0.143,
+  "other_speaker_accepted_at_lock": 0.95,
+  "same_with_background_dropped_at_lock": {
+   "tv@10": 0.07,
+   "tv@5": 0.0833,
+   "babble_kn@10": 0.0267,
+   "babble_kn@5": 0.0333
+  }
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "clips": 10,
+ "clips_with_a_turn": 10,
+ "calls": 3,
+ "calls_restarted": 0,
+ "health": {
+  "brain": "dialog",
+  "ack_clips": {
+   "placeholder": true,
+   "kn": 12,
+   "en": 12
+  }
+ },
+ "vram_mib_max": 5753,
+ "stages_ms_all": {
+  "candidate": {
+   "n": 10,
+   "p50": 217.1,
+   "p90": 374.9
+  },
+  "ack_ok": {
+   "n": 10,
+   "p50": 225.7,
+   "p90": 387.3
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 360.8,
+   "p90": 441.9
+  },
+  "first_sound": {
+   "n": 10,
+   "p50": 395.2,
+   "p90": 627.1
+  },
+  "reply_ready": {
+   "n": 10,
+   "p50": 263.6,
+   "p90": 625.1
+  },
+  "final": {
+   "n": 10,
+   "p50": 640.0,
+   "p90": 794.1
+  },
+  "commit": {
+   "n": 10,
+   "p50": 695.2,
+   "p90": 794.2
+  },
+  "reply_audio": {
+   "n": 10,
+   "p50": 722.8,
+   "p90": 820.7
+  }
+ },
+ "stages_ms_early_commit": {
+  "candidate": {
+   "n": 0
+  },
+  "reply_ready": {
+   "n": 0
+  },
+  "commit": {
+   "n": 0
+  },
+  "reply_audio": {
+   "n": 0
+  }
+ },
+ "stages_ms_normal": {
+  "candidate": {
+   "n": 10,
+   "p50": 217.1,
+   "p90": 374.9
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 360.8,
+   "p90": 441.9
+  },
+  "reply_ready": {
+   "n": 10,
+   "p50": 263.6,
+   "p90": 625.1
+  },
+  "final": {
+   "n": 10,
+   "p50": 640.0,
+   "p90": 794.1
+  },
+  "reply_audio": {
+   "n": 10,
+   "p50": 722.8,
+   "p90": 820.7
+  }
+ },
+ "brain_turn_ms": {
+  "n": 10,
+  "p50": 5.4,
+  "p90": 260.5
+ },
+ "brain_ack_check_ms": {
+  "n": 10,
+  "p50": 5.5,
+  "p90": 8.2
+ },
+ "brain_commit_ms": {
+  "n": 10,
+  "p50": 0.2,
+  "p90": 0.3
+ },
+ "turn_wait_ms": {
+  "n": 10,
+  "p50": 0.0,
+  "p90": 0.0
+ },
+ "acks": {
+  "played": 7,
+  "ready": 1,
+  "not_allowed": 3,
+  "cancelled": 2
+ },
+ "early": {},
+ "speculative": {
+  "replies": 12,
+  "used": 10,
+  "cancelled": 3,
+  "ignored": 1
+ },
+ "spoken": {
+  "all": 13
+ },
+ "aborts": 1,
+ "refusal_timeouts": 0,
+ "barge_ins": 0,
+ "ack_reasons": {
+  "office": 1,
+  "rate": 1
+ },
+ "ack_ok_yes": 8,
+ "clips_cut": 0,
+ "clip_words": {
+  "ಹ್ಞೂ": 4,
+  "Okay sir": 1,
+  "ಸರಿ madam": 1,
+  "ಸರಿ": 1
+ },
+ "clips_with_a_wrong_honorific": 0,
+ "clip_although_ack_ok_said_no": 0,
+ "actions": {},
+ "turns": 10,
+ "turns_with_a_reply": 10,
+ "clips_with_a_harness_stall": 0,
+ "per_clip": [
+  {
+   "clip": 1,
+   "id": "q4_spk04_c1103_t7_C",
+   "call_no": 1,
+   "seconds": 2.39,
+   "sender_lag_ms": 18.6,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": "ready",
+    "spoken": "all",
+    "cand_stt_latency_ms": 391.7,
+    "stt_latency_ms": 391.7,
+    "eot_latency_ms": 450,
+    "turn_ms": 5.1,
+    "commit_ms": 678.1,
+    "speech_start_ms": -2114.4,
+    "candidate_ms": 604.6,
+    "ack_ok_ms": 615.4,
+    "ack_audio_ms": null,
+    "speculative_reply_ms": 615.4,
+    "end_of_turn_ms": 678.1,
+    "final_ms": 678.1,
+    "first_audio_ms": 704.5,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 2,
+   "id": "q4_spk04_c1103_t8_C",
+   "call_no": 1,
+   "seconds": 2.65,
+   "sender_lag_ms": 21.7,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 568.7,
+    "eot_latency_ms": 568.7,
+    "turn_ms": 4.4,
+    "commit_ms": 950.4,
+    "speech_start_ms": -2205.6,
+    "candidate_ms": 226.6,
+    "ack_ok_ms": 237.8,
+    "ack_audio_ms": 360.8,
+    "speculative_reply_ms": 237.8,
+    "end_of_turn_ms": 949.4,
+    "final_ms": 949.4,
+    "first_audio_ms": 969.4,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 3,
+   "id": "q4_spk04_c1103_t9_C",
+   "call_no": 1,
+   "seconds": 1.54,
+   "sender_lag_ms": 18.2,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 2,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 200.4,
+    "stt_latency_ms": 755.3,
+    "eot_latency_ms": 755.3,
+    "turn_ms": 233.4,
+    "commit_ms": 769.4,
+    "speech_start_ms": -1037.1,
+    "candidate_ms": 349.3,
+    "ack_ok_ms": 362.0,
+    "ack_audio_ms": 477.6,
+    "speculative_reply_ms": 583.0,
+    "end_of_turn_ms": 769.4,
+    "final_ms": 769.4,
+    "first_audio_ms": 795.3,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 4,
+   "id": "q4_spk04_c1102_t1_C",
+   "call_no": 2,
+   "seconds": 5.76,
+   "sender_lag_ms": 27.9,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": false,
+    "ack_skipped": "not_allowed",
+    "spoken": "all",
+    "cand_stt_latency_ms": 155.5,
+    "stt_latency_ms": 155.5,
+    "eot_latency_ms": 450,
+    "turn_ms": 6.1,
+    "commit_ms": 601.9,
+    "speech_start_ms": -5464.6,
+    "candidate_ms": 289.3,
+    "ack_ok_ms": 289.3,
+    "ack_audio_ms": null,
+    "speculative_reply_ms": 289.3,
+    "end_of_turn_ms": 601.9,
+    "final_ms": 601.9,
+    "first_audio_ms": 618.5,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  },
+  {
+   "clip": 5,
+   "id": "q4_spk04_c1102_t5_C",
+   "call_no": 2,
+   "seconds": 5.63,
+   "sender_lag_ms": 18.1,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 149.8,
+    "stt_latency_ms": 149.8,
+    "eot_latency_ms": 450,
+    "turn_ms": 504.3,
+    "commit_ms": 712.4,
+    "speech_start_ms": -5376.0,
+    "candidate_ms": 207.6,
+    "ack_ok_ms": 213.7,
+    "ack_audio_ms": 372.9,
+    "speculative_reply_ms": 712.4,
+    "end_of_turn_ms": 513.4,
+    "final_ms": 513.4,
+    "first_audio_ms": 740.5,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 6,
+   "id": "q4_spk04_c1102_t8_C",
+   "call_no": 2,
+   "seconds": 2.43,
+   "sender_lag_ms": 29.1,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 2,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 505.0,
+    "eot_latency_ms": 505.0,
+    "turn_ms": 3.7,
+    "commit_ms": 776.9,
+    "speech_start_ms": -2022.8,
+    "candidate_ms": 116.9,
+    "ack_ok_ms": 124.7,
+    "ack_audio_ms": 282.5,
+    "speculative_reply_ms": 124.7,
+    "end_of_turn_ms": 776.9,
+    "final_ms": 776.9,
+    "first_audio_ms": 803.8,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 7,
+   "id": "q4_spk04_c1102_t9_C",
+   "call_no": 2,
+   "seconds": 1.49,
+   "sender_lag_ms": 15.3,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 3,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 100,
+    "stt_latency_ms": 498.7,
+    "eot_latency_ms": 498.7,
+    "turn_ms": 2.8,
+    "commit_ms": 763.1,
+    "speech_start_ms": -1215.5,
+    "candidate_ms": 285.5,
+    "ack_ok_ms": 291.1,
+    "ack_audio_ms": 417.4,
+    "speculative_reply_ms": 291.1,
+    "end_of_turn_ms": 763.1,
+    "final_ms": 763.1,
+    "first_audio_ms": 784.1,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 8,
+   "id": "q4_spk04_c1101_t1_C",
+   "call_no": 3,
+   "seconds": 6.74,
+   "sender_lag_ms": 19.1,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 0,
+    "part": 0,
+    "cancelled": 0,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 124.6,
+    "stt_latency_ms": 124.6,
+    "eot_latency_ms": 450,
+    "turn_ms": 11.4,
+    "commit_ms": 446.5,
+    "speech_start_ms": -6456.7,
+    "candidate_ms": 98.2,
+    "ack_ok_ms": 114.6,
+    "ack_audio_ms": 259.8,
+    "speculative_reply_ms": 115.4,
+    "end_of_turn_ms": 446.5,
+    "final_ms": 446.5,
+    "first_audio_ms": 547.8,
+    "has_reply": true
+   },
+   "candidate_cancels": 0
+  },
+  {
+   "clip": 9,
+   "id": "q4_spk04_c1101_t5_C",
+   "call_no": 3,
+   "seconds": 6.1,
+   "sender_lag_ms": 19.0,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 1,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": false,
+    "ack_skipped": "not_allowed",
+    "spoken": "all",
+    "cand_stt_latency_ms": 104.2,
+    "stt_latency_ms": 104.2,
+    "eot_latency_ms": 450,
+    "turn_ms": 3.2,
+    "commit_ms": 480.8,
+    "speech_start_ms": -5823.1,
+    "candidate_ms": 171.2,
+    "ack_ok_ms": 171.2,
+    "ack_audio_ms": null,
+    "speculative_reply_ms": 171.2,
+    "end_of_turn_ms": 480.8,
+    "final_ms": 480.8,
+    "first_audio_ms": 515.2,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  },
+  {
+   "clip": 10,
+   "id": "q4_spk04_c1101_t7_C",
+   "call_no": 3,
+   "seconds": 6.1,
+   "sender_lag_ms": 23.3,
+   "turns_matched": 1,
+   "turn": {
+    "utterance": 2,
+    "part": 0,
+    "cancelled": 1,
+    "early_commit": false,
+    "interrupted": false,
+    "spec_used": true,
+    "ack_ok": true,
+    "ack_skipped": null,
+    "spoken": "all",
+    "cand_stt_latency_ms": 104.0,
+    "stt_latency_ms": 104.0,
+    "eot_latency_ms": 450,
+    "turn_ms": 5.8,
+    "commit_ms": 510.1,
+    "speech_start_ms": -5529.7,
+    "candidate_ms": 170.2,
+    "ack_ok_ms": 186.9,
+    "ack_audio_ms": 319.0,
+    "speculative_reply_ms": 186.9,
+    "end_of_turn_ms": 510.1,
+    "final_ms": 510.1,
+    "first_audio_ms": 619.9,
+    "has_reply": true
+   },
+   "candidate_cancels": 1
+  }
+ ]
+}

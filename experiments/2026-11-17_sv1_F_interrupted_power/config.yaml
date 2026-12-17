@@ -1,0 +1,51 @@
+# DRAFT, NOT STARTED (2026-11-17, docs/plans/sv1_F.md). SraVaani-1.0 fine-tune, run F: sv1_D's recipe unchanged;
+# data = sv1_D's training data + background-voice copies (TV / Kannada chatter / cafe at 0-15 dB SNR, sources
+# separate from bench_noisy_v1) + more weight on high / female voices. Pass: Vaani English <= 18%, clean WER not
+# worse than sv1_D. Waits for the owner's OK on the noise downloads and the data build.
+
+name: sv1_F
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v8/train_tel.jsonl          # scripts/build_sv1_F_data.py (not written yet)
+  extra_train_manifests: []       # IndicVoices share is inside train_tel.jsonl (build_sv1_D_data.py)
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl       # same scripted dev as every sv1 run
+  dev2_manifest: data/work/manifests/external/dev_natural_kn_tel.jsonl # natural Kannada, unseen speakers (selection too)
+  out_dir: data/work/manifests/auto_v8/nemo_sv1_F
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 3          # the script repeats lines; Q4 speakers read the same script
+  train_max_duration: 8.0         # 2026-11-10 memory fix
+  label_sources: null
+
+train:
+  mode: top_encoder               # the sv1_A recipe: top 2 encoder layers + decoder + joint
+  unfreeze_top_layers: 2
+  batch_size: 2
+  accumulate_grad_batches: 16     # effective batch 32 (as sv1_A)
+  max_peak_gpu_mib: 5632
+  gpu_memory_fraction: 0.88       # 2026-11-10 memory fix (no spill into system RAM)
+  precision: 16-mixed
+  max_epochs: 25                  # ~2 h of audio after the cap (2026-11-10): as sv1_A2
+  lr: 5.0e-5                      # as sv1_A
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0         # once per epoch (~2 h of audio per epoch)
+  early_stopping_patience: 4      # epochs without improvement on the two-dev mean; best checkpoint kept
+  gradient_clip_val: 1.0
+  seed: 20261117
+  save_every_epoch: true          # Vaani English per epoch: an epoch above 18% cannot be chosen
+  no_cuda_graph_decoder: true     # validation decoding crashed (CUDA illegal address) with the CUDA-graph decoder
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

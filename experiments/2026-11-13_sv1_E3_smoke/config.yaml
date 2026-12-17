@@ -1,0 +1,55 @@
+# SraVaani-1.0 fine-tune, run E3 (2026-11-13, owner): sv1_E2's recipe with three changes.
+# 1. LR 2e-5 (sv1_E / E2: 5e-5). sv1_E2's Vaani English went 14.0% -> 27.9% in its 2nd epoch, at the high LR.
+# 2. Max 6 epochs (about 1,640 steps); every epoch's weights kept for a Vaani English check per epoch (diagnostic).
+# 3. auto_v7 = auto_v6 + speed perturbation (0.9 / 1.1 / 1.2 / 1.3) on 30% of the Kanglish rows (fast speakers):
+#    scripts/build_auto_v7.py. Same labels, 8.03 h.
+# Selection unchanged: mean WER of the scripted dev and dev_natural_kn.
+#   .venv\Scripts\python.exe scripts/run_sv1_E3_chain.py   (detached)
+# Not promoted automatically.
+
+name: sv1_E3
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v7/train_tel.jsonl
+  extra_train_manifests: []
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl       # same scripted dev as every sv1 run
+  dev2_manifest: data/work/manifests/external/dev_natural_kn_tel.jsonl # natural Kannada, unseen speakers (selection too)
+  out_dir: data/work/manifests/auto_v7/nemo_sv1_E3
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 25         # = the manifest's per-sentence cap (10 per speaker applied in build_sv1_E_data.py)
+  train_max_duration: 8.0         # 8 s clip cap
+  label_sources: null
+
+train:
+  mode: top_encoder               # top 2 encoder layers + decoder + joint
+  unfreeze_top_layers: 2
+  batch_size: 2
+  accumulate_grad_batches: 16     # effective batch 32
+  max_peak_gpu_mib: 5632
+  gpu_memory_fraction: 0.88       # PyTorch limited to 88% of the 6 GB card
+  precision: 32-true              # fp32 (owner, 2026-11-12)
+  max_epochs: 6                   # 6 x 273 = 1638 steps at the lower LR
+  save_every_epoch: true          # Vaani English per epoch (diagnostic only)
+  lr: 2.0e-5                      # owner 2026-11-13: lower peak LR (sv1_E2 lost English in epoch 2 at 5e-5)
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0         # once per epoch (~8 h of audio per epoch)
+  early_stopping_patience: 4      # epochs without improvement on the two-dev mean WER; best checkpoint kept
+  gradient_clip_val: 1.0
+  seed: 20261112
+  no_cuda_graph_decoder: true     # training-time validation only (batched decoding crashed); inference forces it on
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

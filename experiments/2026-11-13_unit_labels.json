@@ -1,0 +1,39 @@
+{
+ "indicvoices_kn:lakh": {
+  "labels_with_kannada_unit": 9,
+  "with_any_model_transcript": 0
+ },
+ "pseudo:lakh": {
+  "labels_with_latin_unit": 248,
+  "with_any_model_transcript": 307,
+  "latin_label_models_heard_english": 248,
+  "labels_with_kannada_unit": 59,
+  "kannada_label_models_heard_kannada": 59
+ },
+ "q4_unlocked:lakh": {
+  "labels_with_latin_unit": 179,
+  "with_any_model_transcript": 194,
+  "latin_label_models_heard_english": 179,
+  "labels_with_kannada_unit": 15,
+  "kannada_label_models_heard_kannada": 15
+ },
+ "q4_verified:lakh": {
+  "labels_with_latin_unit": 73,
+  "with_any_model_transcript": 73,
+  "latin_label_models_heard_english": 73
+ },
+ "script_q1q3:lakh": {
+  "labels_with_latin_unit": 12,
+  "with_any_model_transcript": 75,
+  "latin_label_models_heard_english": 12,
+  "labels_with_kannada_unit": 63,
+  "kannada_label_models_heard_kannada": 63
+ },
+ "total": {
+  "labels_with_latin_unit": 512,
+  "with_any_model_transcript": 649,
+  "latin_label_models_heard_english": 512,
+  "labels_with_kannada_unit": 146,
+  "kannada_label_models_heard_kannada": 137
+ }
+}

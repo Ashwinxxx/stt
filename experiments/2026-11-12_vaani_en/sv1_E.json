@@ -1,0 +1,10 @@
+{
+ "model": "sv1_E",
+ "clips": 150,
+ "wer": 43.89,
+ "tokens": 1327,
+ "ref_tokens": 1664,
+ "kannada_script_tokens": 258,
+ "clips_mostly_kannada_script": 25,
+ "empty": 0
+}

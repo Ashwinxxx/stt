@@ -1,0 +1,30 @@
+{
+ "locked_clips_transcribed": 17541,
+ "unlocked_clips": 4905,
+ "unlocked_hours": 4.36,
+ "not_unlocked": {
+  "group_block_not_consistent": 3738,
+  "no_line_at_turn": 140,
+  "group_block_not_clear": 20,
+  "verify_below_threshold": 6246,
+  "verify_margin": 1810,
+  "implausible_length": 450,
+  "damaged_or_glitch": 218,
+  "amount_differs_from_draft": 14
+ },
+ "by_how": {
+  "repeated": 4905
+ },
+ "per_speaker_hours": {
+  "spk01": 0.0,
+  "spk02": 2.85,
+  "spk05": 1.5
+ },
+ "locked_hours_per_speaker": {
+  "spk01": 1.5,
+  "spk02": 11.03,
+  "spk05": 2.26,
+  "spk06": 2.87,
+  "spk07": 1.61
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "model": "sv1_A",
+ "graph": "off",
+ "dtype": "float32",
+ "decoder": {
+  "use_cuda_graph_decoder": false,
+  "decoding_class": "GreedyBatchedTDTInfer",
+  "computer": "GreedyBatchedTDTLabelLoopingComputer",
+  "cuda_graphs_mode": "None"
+ },
+ "clips": 1051,
+ "gpu": "NVIDIA GeForce RTX 3050",
+ "1_stream_cold": {
+  "n": 1051,
+  "p50_ms": 74.5,
+  "p90_ms": 103.1,
+  "max_ms": 240.5,
+  "decode": {
+   "n": 1051,
+   "p50_ms": 38.0,
+   "p90_ms": 62.8,
+   "max_ms": 136.8
+  }
+ },
+ "1_stream_warm": {
+  "n": 1051,
+  "p50_ms": 73.8,
+  "p90_ms": 100.1,
+  "max_ms": 219.5,
+  "decode": {
+   "n": 1051,
+   "p50_ms": 38.1,
+   "p90_ms": 62.6,
+   "max_ms": 138.5
+  }
+ },
+ "2_stream_warm": {
+  "n": 1051,
+  "p50_ms": 75.0,
+  "p90_ms": 103.5,
+  "max_ms": 22401.9
+ }
+}

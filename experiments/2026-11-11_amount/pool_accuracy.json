@@ -1,0 +1,160 @@
+{
+ "pool_clips": 801,
+ "models": {
+  "sv1_D": {
+   "kinds": {
+    "label: clip has no number at all (script line misaligned)": 272,
+    "label (both models agree on another amount)": 59,
+    "model: different amount": 22,
+    "right before and after": 432,
+    "model: no amount in output": 13,
+    "fixed by extractor": 3,
+    "broken by extractor change": 1
+   },
+   "groups": {
+    "ALL": {
+     "clips": 801,
+     "before": 0.541,
+     "after": 0.543
+    },
+    "English number words": {
+     "clips": 14,
+     "before": 0.929,
+     "after": 0.929
+    },
+    "Kannada number words": {
+     "clips": 57,
+     "before": 0.947,
+     "after": 0.947
+    },
+    "compound (lakh + thousand ...)": {
+     "clips": 1,
+     "before": 1.0,
+     "after": 1.0
+    },
+    "decimal / half": {
+     "clips": 14,
+     "before": 0.857,
+     "after": 0.857
+    },
+    "digits": {
+     "clips": 715,
+     "before": 0.492,
+     "after": 0.497
+    },
+    "lakh": {
+     "clips": 789,
+     "before": 0.536,
+     "after": 0.539
+    },
+    "mixed script": {
+     "clips": 784,
+     "before": 0.534,
+     "after": 0.537
+    },
+    "no number word": {
+     "clips": 15,
+     "before": 0.933,
+     "after": 0.867
+    },
+    "range": {
+     "clips": 2,
+     "before": 0.5,
+     "after": 0.5
+    },
+    "split:dev": {
+     "clips": 14,
+     "before": 0.929,
+     "after": 0.857
+    },
+    "split:train": {
+     "clips": 787,
+     "before": 0.534,
+     "after": 0.537
+    },
+    "thousand": {
+     "clips": 3,
+     "before": 1.0,
+     "after": 1.0
+    }
+   }
+  },
+  "sv1_A": {
+   "kinds": {
+    "label: clip has no number at all (script line misaligned)": 272,
+    "label (both models agree on another amount)": 59,
+    "model: different amount": 41,
+    "right before and after": 346,
+    "model: no amount in output": 78,
+    "fixed by extractor": 5
+   },
+   "groups": {
+    "ALL": {
+     "clips": 801,
+     "before": 0.432,
+     "after": 0.438
+    },
+    "English number words": {
+     "clips": 14,
+     "before": 0.857,
+     "after": 0.857
+    },
+    "Kannada number words": {
+     "clips": 57,
+     "before": 0.877,
+     "after": 0.877
+    },
+    "compound (lakh + thousand ...)": {
+     "clips": 1,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "decimal / half": {
+     "clips": 14,
+     "before": 0.714,
+     "after": 0.714
+    },
+    "digits": {
+     "clips": 715,
+     "before": 0.379,
+     "after": 0.385
+    },
+    "lakh": {
+     "clips": 789,
+     "before": 0.432,
+     "after": 0.439
+    },
+    "mixed script": {
+     "clips": 784,
+     "before": 0.431,
+     "after": 0.438
+    },
+    "no number word": {
+     "clips": 15,
+     "before": 0.867,
+     "after": 0.933
+    },
+    "range": {
+     "clips": 2,
+     "before": 0.5,
+     "after": 0.5
+    },
+    "split:dev": {
+     "clips": 14,
+     "before": 0.857,
+     "after": 0.929
+    },
+    "split:train": {
+     "clips": 787,
+     "before": 0.424,
+     "after": 0.429
+    },
+    "thousand": {
+     "clips": 3,
+     "before": 0.333,
+     "after": 0.333
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "runs": [
+  "sv1_A",
+  "sv1_C1",
+  "sv1_C2"
+ ],
+ "dev": {
+  "sv1_A": {
+   "clips": 156,
+   "cer_names_either": 0.023,
+   "english_latin": 0.9775,
+   "kannada_kept": 0.9928,
+   "kannada_word_accuracy": 0.9567,
+   "kannada_words": 277,
+   "kannada_latinised_words": 2
+  },
+  "sv1_C1": {
+   "clips": 156,
+   "cer_names_either": 0.1509,
+   "english_latin": 0.8131,
+   "kannada_kept": 0.9639,
+   "kannada_word_accuracy": 0.8448,
+   "kannada_words": 277,
+   "kannada_latinised_words": 3
+  },
+  "sv1_C2": {
+   "clips": 156,
+   "cer_names_either": 0.0585,
+   "english_latin": 0.9308,
+   "kannada_kept": 0.9639,
+   "kannada_word_accuracy": 0.9025,
+   "kannada_words": 277,
+   "kannada_latinised_words": 8
+  }
+ },
+ "dev_natural_kn": {
+  "sv1_A": {
+   "clips": 584,
+   "cer_names_either": 0.2375,
+   "english_latin": null,
+   "kannada_kept": 0.8602,
+   "kannada_word_accuracy": 0.3795,
+   "kannada_words": 4119,
+   "kannada_latinised_words": 221
+  },
+  "sv1_C1": {
+   "clips": 584,
+   "cer_names_either": 0.1356,
+   "english_latin": null,
+   "kannada_kept": 0.9565,
+   "kannada_word_accuracy": 0.5606,
+   "kannada_words": 4119,
+   "kannada_latinised_words": 19
+  },
+  "sv1_C2": {
+   "clips": 584,
+   "cer_names_either": 0.1193,
+   "english_latin": null,
+   "kannada_kept": 0.9604,
+   "kannada_word_accuracy": 0.615,
+   "kannada_words": 4119,
+   "kannada_latinised_words": 16
+  }
+ },
+ "test_v2_meta": {
+  "sv1_A": {
+   "never_seen_customer": {
+    "clips": 47,
+    "cer_names_either": 0.0683,
+    "english_latin": 0.947,
+    "kannada_kept": 0.9689,
+    "kannada_word_accuracy": 0.7888,
+    "kannada_words": 161,
+    "kannada_latinised_words": 2
+   },
+   "kannada": {
+    "clips": 17,
+    "cer_names_either": 0.1173,
+    "english_latin": null,
+    "kannada_kept": 1.0,
+    "kannada_word_accuracy": 0.5,
+    "kannada_words": 34,
+    "kannada_latinised_words": 0
+   },
+   "english": {
+    "clips": 36,
+    "cer_names_either": 0.0907,
+    "english_latin": 0.9397,
+    "kannada_kept": null,
+    "kannada_word_accuracy": null,
+    "kannada_words": 0,
+    "kannada_latinised_words": 0
+   },
+   "mixed": {
+    "clips": 150,
+    "cer_names_either": 0.041,
+    "english_latin": 0.981,
+    "kannada_kept": 0.9846,
+    "kannada_word_accuracy": 0.8593,
+    "kannada_words": 455,
+    "kannada_latinised_words": 3
+   }
+  },
+  "sv1_C1": {
+   "never_seen_customer": {
+    "clips": 47,
+    "cer_names_either": 0.1951,
+    "english_latin": 0.7955,
+    "kannada_kept": 0.9379,
+    "kannada_word_accuracy": 0.7391,
+    "kannada_words": 161,
+    "kannada_latinised_words": 2
+   },
+   "kannada": {
+    "clips": 17,
+    "cer_names_either": 0.2842,
+    "english_latin": null,
+    "kannada_kept": 0.8824,
+    "kannada_word_accuracy": 0.4412,
+    "kannada_words": 34,
+    "kannada_latinised_words": 0
+   },
+   "english": {
+    "clips": 36,
+    "cer_names_either": 0.3224,
+    "english_latin": 0.7069,
+    "kannada_kept": null,
+    "kannada_word_accuracy": null,
+    "kannada_words": 0,
+    "kannada_latinised_words": 0
+   },
+   "mixed": {
+    "clips": 150,
+    "cer_names_either": 0.1497,
+    "english_latin": 0.8945,
+    "kannada_kept": 0.9626,
+    "kannada_word_accuracy": 0.7868,
+    "kannada_words": 455,
+    "kannada_latinised_words": 6
+   }
+  },
+  "sv1_C2": {
+   "never_seen_customer": {
+    "clips": 47,
+    "cer_names_either": 0.103,
+    "english_latin": 0.9242,
+    "kannada_kept": 0.9379,
+    "kannada_word_accuracy": 0.7702,
+    "kannada_words": 161,
+    "kannada_latinised_words": 3
+   },
+   "kannada": {
+    "clips": 17,
+    "cer_names_either": 0.2229,
+    "english_latin": null,
+    "kannada_kept": 0.8824,
+    "kannada_word_accuracy": 0.4412,
+    "kannada_words": 34,
+    "kannada_latinised_words": 0
+   },
+   "english": {
+    "clips": 36,
+    "cer_names_either": 0.0888,
+    "english_latin": 0.931,
+    "kannada_kept": null,
+    "kannada_word_accuracy": null,
+    "kannada_words": 0,
+    "kannada_latinised_words": 0
+   },
+   "mixed": {
+    "clips": 150,
+    "cer_names_either": 0.067,
+    "english_latin": 0.9585,
+    "kannada_kept": 0.9758,
+    "kannada_word_accuracy": 0.8418,
+    "kannada_words": 455,
+    "kannada_latinised_words": 6
+   }
+  }
+ },
+ "verdict": {
+  "sv1_C1": {
+   "dev_not_worse": false,
+   "natural_not_worse": true,
+   "never_seen_english_latin_held": false,
+   "eligible": false,
+   "relative_score": 3.5659
+  },
+  "sv1_C2": {
+   "dev_not_worse": false,
+   "natural_not_worse": true,
+   "never_seen_english_latin_held": false,
+   "eligible": false,
+   "relative_score": 1.5229
+  }
+ },
+ "chosen": "sv1_A"
+}

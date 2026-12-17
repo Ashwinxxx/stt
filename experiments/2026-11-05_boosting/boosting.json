@@ -1,0 +1,243 @@
+{
+ "model": "sv1_A e24208a195b6-fp32",
+ "phrases": 96,
+ "alphas": [
+  0.0,
+  0.5,
+  1.0,
+  1.5
+ ],
+ "dev": {
+  "0.0": {
+   "clips": 132,
+   "english_word_accuracy_latin": 0.9833,
+   "cer_names_either_script": 0.017,
+   "loan_term_accuracy": 1.0,
+   "number_accuracy": 0.8182,
+   "kannada_kept": 1.0,
+   "want_dont_accuracy": 1.0,
+   "boost_phrases_in_refs": 40,
+   "boost_phrase_recall": 1.0,
+   "false_boost_phrases": 0,
+   "latency": {
+    "median_ms": 46,
+    "p90_ms": 52,
+    "max_ms": 167
+   }
+  },
+  "0.5": {
+   "clips": 132,
+   "english_word_accuracy_latin": 0.9833,
+   "cer_names_either_script": 0.0182,
+   "loan_term_accuracy": 1.0,
+   "number_accuracy": 0.8182,
+   "kannada_kept": 0.9959,
+   "want_dont_accuracy": 1.0,
+   "boost_phrases_in_refs": 40,
+   "boost_phrase_recall": 1.0,
+   "false_boost_phrases": 0,
+   "latency": {
+    "median_ms": 100,
+    "p90_ms": 127,
+    "max_ms": 169
+   }
+  },
+  "1.0": {
+   "clips": 132,
+   "english_word_accuracy_latin": 0.9833,
+   "cer_names_either_script": 0.0194,
+   "loan_term_accuracy": 1.0,
+   "number_accuracy": 0.8182,
+   "kannada_kept": 0.9918,
+   "want_dont_accuracy": 1.0,
+   "boost_phrases_in_refs": 40,
+   "boost_phrase_recall": 1.0,
+   "false_boost_phrases": 0,
+   "latency": {
+    "median_ms": 102,
+    "p90_ms": 131,
+    "max_ms": 176
+   }
+  },
+  "1.5": {
+   "clips": 132,
+   "english_word_accuracy_latin": 0.9792,
+   "cer_names_either_script": 0.0216,
+   "loan_term_accuracy": 1.0,
+   "number_accuracy": 0.8182,
+   "kannada_kept": 0.9877,
+   "want_dont_accuracy": 1.0,
+   "boost_phrases_in_refs": 40,
+   "boost_phrase_recall": 0.975,
+   "false_boost_phrases": 0,
+   "latency": {
+    "median_ms": 100,
+    "p90_ms": 127,
+    "max_ms": 167
+   }
+  }
+ },
+ "test": {
+  "0.0": {
+   "latency": {
+    "median_ms": 46,
+    "p90_ms": 56,
+    "max_ms": 106
+   },
+   "all/C": {
+    "clips": 137,
+    "english_word_accuracy_latin": 0.9804,
+    "cer_names_either_script": 0.0494,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8571,
+    "kannada_kept": 0.981,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 100,
+    "boost_phrase_recall": 0.65,
+    "false_boost_phrases": 2
+   },
+   "all/C + back-translit": {
+    "clips": 137,
+    "english_word_accuracy_latin": 0.9804,
+    "cer_names_either_script": 0.0495,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.7619,
+    "kannada_kept": 0.981,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 100,
+    "boost_phrase_recall": 0.65,
+    "false_boost_phrases": 2
+   },
+   "unseen/C": {
+    "clips": 45,
+    "english_word_accuracy_latin": 0.9593,
+    "cer_names_either_script": 0.0737,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.5,
+    "kannada_kept": 0.9635,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 51,
+    "boost_phrase_recall": 0.6667,
+    "false_boost_phrases": 1
+   },
+   "unseen/C + back-translit": {
+    "clips": 45,
+    "english_word_accuracy_latin": 0.9593,
+    "cer_names_either_script": 0.0655,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.5,
+    "kannada_kept": 0.9635,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 51,
+    "boost_phrase_recall": 0.6667,
+    "false_boost_phrases": 1
+   },
+   "all/A": {
+    "clips": 66,
+    "english_word_accuracy_latin": 0.965,
+    "cer_names_either_script": 0.0572,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8333,
+    "kannada_kept": 0.9942,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 26,
+    "boost_phrase_recall": 0.8077,
+    "false_boost_phrases": 2
+   },
+   "all/A + back-translit": {
+    "clips": 66,
+    "english_word_accuracy_latin": 0.965,
+    "cer_names_either_script": 0.0542,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8333,
+    "kannada_kept": 0.9942,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 26,
+    "boost_phrase_recall": 0.8077,
+    "false_boost_phrases": 2
+   },
+   "role": "chosen on dev"
+  },
+  "1.0": {
+   "latency": {
+    "median_ms": 107,
+    "p90_ms": 159,
+    "max_ms": 192
+   },
+   "all/C": {
+    "clips": 137,
+    "english_word_accuracy_latin": 0.9828,
+    "cer_names_either_script": 0.0538,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8571,
+    "kannada_kept": 0.9715,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 100,
+    "boost_phrase_recall": 0.65,
+    "false_boost_phrases": 4
+   },
+   "all/C + back-translit": {
+    "clips": 137,
+    "english_word_accuracy_latin": 0.9828,
+    "cer_names_either_script": 0.0538,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.7619,
+    "kannada_kept": 0.9715,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 100,
+    "boost_phrase_recall": 0.65,
+    "false_boost_phrases": 4
+   },
+   "unseen/C": {
+    "clips": 45,
+    "english_word_accuracy_latin": 0.9675,
+    "cer_names_either_script": 0.0725,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.5,
+    "kannada_kept": 0.9635,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 51,
+    "boost_phrase_recall": 0.6667,
+    "false_boost_phrases": 1
+   },
+   "unseen/C + back-translit": {
+    "clips": 45,
+    "english_word_accuracy_latin": 0.9675,
+    "cer_names_either_script": 0.0643,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.5,
+    "kannada_kept": 0.9635,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 51,
+    "boost_phrase_recall": 0.6667,
+    "false_boost_phrases": 1
+   },
+   "all/A": {
+    "clips": 66,
+    "english_word_accuracy_latin": 0.965,
+    "cer_names_either_script": 0.0542,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8333,
+    "kannada_kept": 0.9942,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 26,
+    "boost_phrase_recall": 0.8077,
+    "false_boost_phrases": 2
+   },
+   "all/A + back-translit": {
+    "clips": 66,
+    "english_word_accuracy_latin": 0.965,
+    "cer_names_either_script": 0.0542,
+    "loan_term_accuracy": 1.0,
+    "number_accuracy": 0.8333,
+    "kannada_kept": 0.9942,
+    "want_dont_accuracy": 1.0,
+    "boost_phrases_in_refs": 26,
+    "boost_phrase_recall": 0.8077,
+    "false_boost_phrases": 2
+   },
+   "role": "descriptive only"
+  }
+ },
+ "chosen_alpha": 0.0
+}

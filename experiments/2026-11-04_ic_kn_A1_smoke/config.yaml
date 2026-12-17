@@ -1,0 +1,44 @@
+# IndicConformer fine-tune, Run A1: decoder + joint + CTC only (encoder frozen, held in eval mode). RTX 3050 (6 GB).
+#   .venv-indic\Scripts\python.exe scripts\finetune_nemo.py --config configs/finetune/ic_kn_A1.yaml --dry-run
+#   .venv-indic\Scripts\python.exe scripts\finetune_nemo.py --config configs/finetune/ic_kn_A1.yaml --smoke-steps 50
+# Labels: the 937 script-based train labels (matched_transcript + script+draft) with English words written in Kannada
+# script the way IndicConformer spells them (scripts/make_kannada_labels.py), so its Kannada-only tokenizer can learn
+# them; back-transliteration turns them back into Latin at inference. Early stopping on the 132 script-based dev
+# labels (no model-agreement labels in the yardstick). 8 kHz telephone copies (the brief: train on 8 kHz).
+# A1 vs A2 differ ONLY in what trains; same data, LR, schedule, seed.
+
+name: ic_kn_A1
+init_from: models/indicconformer_kn          # the untouched .nemo: read only (sha256 checked before and after)
+language_id: kn
+requires_numba_cuda: true                    # RNNT loss GPU kernels (warprnnt_numba)
+
+data:
+  train_manifest: data/work/manifests/auto_v1_kn/train_script_tel.jsonl
+  dev_manifest: data/work/manifests/auto_v1_kn/dev_script_tel.jsonl
+  out_dir: data/work/manifests/auto_v1_kn/nemo_script   # training-text copies (punctuation removed, lang added)
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0                             # Windows: NeMo dataloader workers are unreliable
+  max_unrepresentable_share: 0.0             # every label must survive the tokenizer round trip (no <unk>)
+
+train:
+  mode: decoder_only          # decoder + joint + aux CTC train; encoder frozen
+  batch_size: 8
+  accumulate_grad_batches: 4  # effective batch 32 -> 30 optimizer steps per epoch on 937 clips
+  precision: 16-mixed
+  max_epochs: 40
+  lr: 5.0e-5                  # low: small data, start from a good model
+  weight_decay: 1.0e-3
+  warmup_steps: 50
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.3
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0
+  early_stopping_patience: 6
+  gradient_clip_val: 1.0
+  seed: 20261104
+
+output:
+  experiment_dir: experiments           # experiments/<date>_<name>/ : config, history, summary (checkpoints git-ignored)
+  model_dir: models/finetuned           # final .nemo (git-ignored)

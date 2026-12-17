@@ -1,0 +1,15 @@
+{
+ "clips": 3,
+ "turns": 3,
+ "cancelled_candidates": 1,
+ "stt_wall_ms": {
+  "p50": 122.0,
+  "p90": 185.9,
+  "max": 201.9
+ },
+ "end_of_turn_wall_ms": {
+  "p50": 472.0,
+  "p90": 1173.0
+ },
+ "turns_without_candidate": 0
+}

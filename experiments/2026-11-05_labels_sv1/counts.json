@@ -1,0 +1,77 @@
+{
+ "rule": {
+  "min_word_conf": 0.6,
+  "min_mean_conf": 0.9,
+  "agree_threshold": 0.9
+ },
+ "v2_train_clips": 3123,
+ "v2_train_hours": 2.86,
+ "train_script": {
+  "clips": 1183,
+  "hours": 0.918,
+  "original": 937,
+  "sv1_A_rematch": 246
+ },
+ "dev_script": {
+  "clips": 156,
+  "hours": 0.123,
+  "original": 132,
+  "sv1_A_rematch": 24
+ },
+ "sv1_pseudo": {
+  "clips": 242,
+  "hours": 0.23,
+  "side": {
+   "A": 41,
+   "C": 201
+  },
+  "batch": {
+   "Q1": 11,
+   "Q3": 204,
+   "Q2": 27
+  },
+  "not_pseudo_labelled": {
+   "disagrees_with_untouched": 1492,
+   "low_confidence": 106,
+   "rejected_by_cleanup": 100
+  },
+  "place_fixes": 0
+ },
+ "train_script_pseudo": {
+  "clips": 1425,
+  "hours": 1.148
+ },
+ "place_mentions_in_train_labels": {
+  "script": {
+   "JP Nagar": 6,
+   "Hassan": 6,
+   "Mysuru": 6,
+   "Mangalore": 5,
+   "Kolar": 5,
+   "Mangaluru": 4,
+   "Karwar": 4,
+   "Mandya": 4,
+   "Shivamogga": 4,
+   "Kalaburagi": 4,
+   "Belagavi": 3,
+   "Tumakuru": 3,
+   "Chikkamagaluru": 3,
+   "Davanagere": 3,
+   "Raichur": 3,
+   "Udupi": 3,
+   "Manipal": 2,
+   "Hubballi": 2,
+   "Kundapura": 2,
+   "Ballari": 2,
+   "Dharwad": 2,
+   "Rajajinagar": 2,
+   "Malleshwaram": 1,
+   "Chitradurga": 1,
+   "Madikeri": 1,
+   "Mysore": 1
+  },
+  "sv1_pseudo": {
+   "Dharwad": 1
+  }
+ }
+}

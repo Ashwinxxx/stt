@@ -1,0 +1,555 @@
+{
+ "model": "sravaani-0.5-live",
+ "model_version": "29a15303a556-la13",
+ "test_set": "test_v2_script",
+ "test_manifest_sha256": "bc093ac34b2b84dce1b285ead836ba8aa5839f813084f4d2f2ae60a1b9c3f1c6",
+ "label": "script references (formal role-play script, matched via SraVaani draft); WER approximate vs formal script; seen speakers, likely optimistic",
+ "variants": {
+  "tel": {
+   "seconds": 19.6,
+   "audio_minutes": 7.38,
+   "latency": {
+    "median_ms": 86,
+    "p90_ms": 140,
+    "max_ms": 3232,
+    "mean_ms": 142,
+    "ms_per_audio_second": 44.4,
+    "clip_seconds_median": 3.06,
+    "share_under_300ms": 0.978,
+    "peak_vram_mib": 1741,
+    "vram_after_load_mib": 0
+   },
+   "untouched/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.5382,
+    "cer_names_either_script": 0.224,
+    "cer_without_names": 0.1896,
+    "name_accuracy_either_script": 0.5522,
+    "names_in_refs": 67,
+    "number_accuracy": 0.8571,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 1.0,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.5382,
+    "english_word_accuracy_any_script": 0.5818,
+    "english_words_in_refs": 275,
+    "cer": 0.2976,
+    "cer_romanised": 0.1724,
+    "wer_approx_vs_formal_script": 0.5339,
+    "english_word_accuracy_latin_ci95": [
+     0.4624,
+     0.6136
+    ],
+    "cer_names_either_script_ci95": [
+     0.1866,
+     0.2663
+    ],
+    "cer_ci95": [
+     0.244,
+     0.3549
+    ],
+    "cer_romanised_ci95": [
+     0.1456,
+     0.2031
+    ]
+   },
+   "untouched/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.5933,
+    "cer_names_either_script": 0.2471,
+    "cer_without_names": 0.2458,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.5,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.5933,
+    "english_word_accuracy_any_script": 0.6268,
+    "english_words_in_refs": 209,
+    "cer": 0.2552,
+    "cer_romanised": 0.1975,
+    "wer_approx_vs_formal_script": 0.5612,
+    "english_word_accuracy_latin_ci95": [
+     0.495,
+     0.6912
+    ],
+    "cer_names_either_script_ci95": [
+     0.2013,
+     0.2997
+    ],
+    "cer_ci95": [
+     0.2081,
+     0.3079
+    ],
+    "cer_romanised_ci95": [
+     0.1611,
+     0.24
+    ]
+   },
+   "untouched/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.562,
+    "cer_names_either_script": 0.2337,
+    "cer_without_names": 0.2153,
+    "name_accuracy_either_script": 0.5493,
+    "names_in_refs": 71,
+    "number_accuracy": 0.9091,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.6471,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.562,
+    "english_word_accuracy_any_script": 0.6012,
+    "english_words_in_refs": 484,
+    "cer": 0.2798,
+    "cer_romanised": 0.1829,
+    "wer_approx_vs_formal_script": 0.5447,
+    "english_word_accuracy_latin_ci95": [
+     0.5036,
+     0.618
+    ],
+    "cer_names_either_script_ci95": [
+     0.2035,
+     0.2649
+    ],
+    "cer_ci95": [
+     0.2413,
+     0.3201
+    ],
+    "cer_romanised_ci95": [
+     0.1612,
+     0.2078
+    ]
+   },
+   "+cleanup/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.5818,
+    "cer_names_either_script": 0.2114,
+    "cer_without_names": 0.1748,
+    "name_accuracy_either_script": 0.5522,
+    "names_in_refs": 67,
+    "number_accuracy": 0.8571,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 1.0,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.5818,
+    "english_word_accuracy_any_script": 0.5818,
+    "english_words_in_refs": 275,
+    "cer": 0.285,
+    "cer_romanised": 0.1677,
+    "wer_approx_vs_formal_script": 0.513
+   },
+   "+cleanup/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.6268,
+    "cer_names_either_script": 0.2363,
+    "cer_without_names": 0.2348,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.5,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.6268,
+    "english_word_accuracy_any_script": 0.6268,
+    "english_words_in_refs": 209,
+    "cer": 0.2444,
+    "cer_romanised": 0.1935,
+    "wer_approx_vs_formal_script": 0.5426
+   },
+   "+cleanup/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.6012,
+    "cer_names_either_script": 0.2219,
+    "cer_without_names": 0.2022,
+    "name_accuracy_either_script": 0.5493,
+    "names_in_refs": 71,
+    "number_accuracy": 0.9091,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.6471,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.6012,
+    "english_word_accuracy_any_script": 0.6012,
+    "english_words_in_refs": 484,
+    "cer": 0.268,
+    "cer_romanised": 0.1785,
+    "wer_approx_vs_formal_script": 0.5247
+   },
+   "+backtranslit/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.6291,
+    "cer_names_either_script": 0.2103,
+    "cer_without_names": 0.1775,
+    "name_accuracy_either_script": 0.5522,
+    "names_in_refs": 67,
+    "number_accuracy": 0.5714,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 1.0,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.6291,
+    "english_word_accuracy_any_script": 0.6291,
+    "english_words_in_refs": 275,
+    "cer": 0.233,
+    "cer_romanised": 0.1714,
+    "wer_approx_vs_formal_script": 0.4591,
+    "english_word_accuracy_latin_ci95": [
+     0.5638,
+     0.6969
+    ],
+    "cer_names_either_script_ci95": [
+     0.173,
+     0.253
+    ],
+    "cer_ci95": [
+     0.1919,
+     0.2821
+    ],
+    "cer_romanised_ci95": [
+     0.1443,
+     0.2016
+    ]
+   },
+   "+backtranslit/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.6842,
+    "cer_names_either_script": 0.2031,
+    "cer_without_names": 0.2012,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.5,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.6842,
+    "english_word_accuracy_any_script": 0.6842,
+    "english_words_in_refs": 209,
+    "cer": 0.2113,
+    "cer_romanised": 0.1892,
+    "wer_approx_vs_formal_script": 0.5027,
+    "english_word_accuracy_latin_ci95": [
+     0.605,
+     0.765
+    ],
+    "cer_names_either_script_ci95": [
+     0.1641,
+     0.2446
+    ],
+    "cer_ci95": [
+     0.1739,
+     0.2527
+    ],
+    "cer_romanised_ci95": [
+     0.1478,
+     0.2351
+    ]
+   },
+   "+backtranslit/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.6529,
+    "cer_names_either_script": 0.2073,
+    "cer_without_names": 0.1883,
+    "name_accuracy_either_script": 0.5493,
+    "names_in_refs": 71,
+    "number_accuracy": 0.7273,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.6471,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.6529,
+    "english_word_accuracy_any_script": 0.6529,
+    "english_words_in_refs": 484,
+    "cer": 0.2239,
+    "cer_romanised": 0.1789,
+    "wer_approx_vs_formal_script": 0.4763,
+    "english_word_accuracy_latin_ci95": [
+     0.6005,
+     0.702
+    ],
+    "cer_names_either_script_ci95": [
+     0.1808,
+     0.2366
+    ],
+    "cer_ci95": [
+     0.196,
+     0.2553
+    ],
+    "cer_romanised_ci95": [
+     0.1558,
+     0.2027
+    ]
+   }
+  },
+  "clean": {
+   "seconds": 12.2,
+   "audio_minutes": 7.38,
+   "latency": {
+    "median_ms": 87,
+    "p90_ms": 123,
+    "max_ms": 194,
+    "mean_ms": 88,
+    "ms_per_audio_second": 27.6,
+    "clip_seconds_median": 3.06,
+    "share_under_300ms": 1.0,
+    "peak_vram_mib": 1741,
+    "vram_after_load_mib": 0
+   },
+   "untouched/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.4545,
+    "cer_names_either_script": 0.2396,
+    "cer_without_names": 0.2267,
+    "name_accuracy_either_script": 0.7015,
+    "names_in_refs": 67,
+    "number_accuracy": 0.8571,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 0.8,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.4545,
+    "english_word_accuracy_any_script": 0.5491,
+    "english_words_in_refs": 275,
+    "cer": 0.3298,
+    "cer_romanised": 0.1551,
+    "wer_approx_vs_formal_script": 0.5252,
+    "english_word_accuracy_latin_ci95": [
+     0.3594,
+     0.5423
+    ],
+    "cer_names_either_script_ci95": [
+     0.1994,
+     0.2859
+    ],
+    "cer_ci95": [
+     0.2742,
+     0.3847
+    ],
+    "cer_romanised_ci95": [
+     0.1308,
+     0.1796
+    ]
+   },
+   "untouched/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.4402,
+    "cer_names_either_script": 0.3073,
+    "cer_without_names": 0.3068,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.6667,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.4402,
+    "english_word_accuracy_any_script": 0.5407,
+    "english_words_in_refs": 209,
+    "cer": 0.3153,
+    "cer_romanised": 0.1726,
+    "wer_approx_vs_formal_script": 0.5745,
+    "english_word_accuracy_latin_ci95": [
+     0.3433,
+     0.5395
+    ],
+    "cer_names_either_script_ci95": [
+     0.2512,
+     0.3623
+    ],
+    "cer_ci95": [
+     0.2587,
+     0.3715
+    ],
+    "cer_romanised_ci95": [
+     0.1481,
+     0.1963
+    ]
+   },
+   "untouched/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.4483,
+    "cer_names_either_script": 0.2681,
+    "cer_without_names": 0.2633,
+    "name_accuracy_either_script": 0.6901,
+    "names_in_refs": 71,
+    "number_accuracy": 0.9091,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.7059,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.4483,
+    "english_word_accuracy_any_script": 0.5455,
+    "english_words_in_refs": 484,
+    "cer": 0.3237,
+    "cer_romanised": 0.1624,
+    "wer_approx_vs_formal_script": 0.5447,
+    "english_word_accuracy_latin_ci95": [
+     0.3822,
+     0.5182
+    ],
+    "cer_names_either_script_ci95": [
+     0.2336,
+     0.3042
+    ],
+    "cer_ci95": [
+     0.2841,
+     0.363
+    ],
+    "cer_romanised_ci95": [
+     0.1455,
+     0.1805
+    ]
+   },
+   "+cleanup/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.5491,
+    "cer_names_either_script": 0.2124,
+    "cer_without_names": 0.1949,
+    "name_accuracy_either_script": 0.7015,
+    "names_in_refs": 67,
+    "number_accuracy": 0.8571,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 0.8,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.5491,
+    "english_word_accuracy_any_script": 0.5491,
+    "english_words_in_refs": 275,
+    "cer": 0.3028,
+    "cer_romanised": 0.1444,
+    "wer_approx_vs_formal_script": 0.48
+   },
+   "+cleanup/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.5407,
+    "cer_names_either_script": 0.2653,
+    "cer_without_names": 0.2642,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.6667,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.5407,
+    "english_word_accuracy_any_script": 0.5407,
+    "english_words_in_refs": 209,
+    "cer": 0.2733,
+    "cer_romanised": 0.1587,
+    "wer_approx_vs_formal_script": 0.5133
+   },
+   "+cleanup/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.5455,
+    "cer_names_either_script": 0.2346,
+    "cer_without_names": 0.2265,
+    "name_accuracy_either_script": 0.6901,
+    "names_in_refs": 71,
+    "number_accuracy": 0.9091,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.7059,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.5455,
+    "english_word_accuracy_any_script": 0.5455,
+    "english_words_in_refs": 484,
+    "cer": 0.2905,
+    "cer_romanised": 0.1504,
+    "wer_approx_vs_formal_script": 0.4932
+   },
+   "+backtranslit/C": {
+    "clips": 91,
+    "english_word_accuracy_latin": 0.6364,
+    "cer_names_either_script": 0.1796,
+    "cer_without_names": 0.1742,
+    "name_accuracy_either_script": 0.7612,
+    "names_in_refs": 67,
+    "number_accuracy": 0.7143,
+    "numbers_in_refs": 7,
+    "loan_term_accuracy": 0.8,
+    "terms_in_refs": 5,
+    "english_word_accuracy_strict": 0.6364,
+    "english_word_accuracy_any_script": 0.6364,
+    "english_words_in_refs": 275,
+    "cer": 0.2166,
+    "cer_romanised": 0.1375,
+    "wer_approx_vs_formal_script": 0.3983,
+    "english_word_accuracy_latin_ci95": [
+     0.5745,
+     0.7033
+    ],
+    "cer_names_either_script_ci95": [
+     0.1473,
+     0.2148
+    ],
+    "cer_ci95": [
+     0.1796,
+     0.258
+    ],
+    "cer_romanised_ci95": [
+     0.1168,
+     0.1583
+    ]
+   },
+   "+backtranslit/A": {
+    "clips": 47,
+    "english_word_accuracy_latin": 0.6938,
+    "cer_names_either_script": 0.1745,
+    "cer_without_names": 0.1722,
+    "name_accuracy_either_script": 0.5,
+    "names_in_refs": 4,
+    "number_accuracy": 1.0,
+    "numbers_in_refs": 4,
+    "loan_term_accuracy": 0.75,
+    "terms_in_refs": 12,
+    "english_word_accuracy_strict": 0.6938,
+    "english_word_accuracy_any_script": 0.6938,
+    "english_words_in_refs": 209,
+    "cer": 0.1827,
+    "cer_romanised": 0.1343,
+    "wer_approx_vs_formal_script": 0.4176,
+    "english_word_accuracy_latin_ci95": [
+     0.6154,
+     0.7787
+    ],
+    "cer_names_either_script_ci95": [
+     0.1409,
+     0.2078
+    ],
+    "cer_ci95": [
+     0.1507,
+     0.214
+    ],
+    "cer_romanised_ci95": [
+     0.1113,
+     0.1561
+    ]
+   },
+   "+backtranslit/all": {
+    "clips": 138,
+    "english_word_accuracy_latin": 0.6612,
+    "cer_names_either_script": 0.1775,
+    "cer_without_names": 0.1733,
+    "name_accuracy_either_script": 0.7465,
+    "names_in_refs": 71,
+    "number_accuracy": 0.8182,
+    "numbers_in_refs": 11,
+    "loan_term_accuracy": 0.7647,
+    "terms_in_refs": 17,
+    "english_word_accuracy_strict": 0.6612,
+    "english_word_accuracy_any_script": 0.6612,
+    "english_words_in_refs": 484,
+    "cer": 0.2024,
+    "cer_romanised": 0.1362,
+    "wer_approx_vs_formal_script": 0.4059,
+    "english_word_accuracy_latin_ci95": [
+     0.6099,
+     0.7151
+    ],
+    "cer_names_either_script_ci95": [
+     0.1539,
+     0.2063
+    ],
+    "cer_ci95": [
+     0.1774,
+     0.2327
+    ],
+    "cer_romanised_ci95": [
+     0.1194,
+     0.1535
+    ]
+   }
+  }
+ }
+}

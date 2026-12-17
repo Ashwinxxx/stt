@@ -1,0 +1,164 @@
+{
+ "test_set": "test_v2_meta (locked)",
+ "choice_of_B": {
+  "best": "ic_kn_A2",
+  "dev_val_wer": {
+   "ic_kn_A1": 0.08622908592224121,
+   "ic_kn_A2": 0.045045044273138046
+  },
+  "rule": "lower best dev val_wer (Kannada-script WER); test not used"
+ },
+ "runs": {
+  "untouched": {
+   "train": null,
+   "tel": {
+    "English-in-Latin (C)": 0.7598,
+    "CER names-either (C)": 0.1839,
+    "names (C)": 0.7295,
+    "numbers (C)": 0.619,
+    "loan terms (C)": 0.95,
+    "CER names-either (A, agent)": 0.188,
+    "CER strict (A, agent)": 0.1928,
+    "CER raw output (A, agent)": 0.633,
+    "latency_median_ms": 165,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.7917,
+    "CER names-either (C)": 0.1397,
+    "names (C)": 0.7705,
+    "numbers (C)": 0.619,
+    "loan terms (C)": 1.0,
+    "CER names-either (A, agent)": 0.1712,
+    "CER strict (A, agent)": 0.176,
+    "CER raw output (A, agent)": 0.6327,
+    "latency_median_ms": 159,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   }
+  },
+  "ic_kn_A1": {
+   "train": {
+    "best_val_wer": 0.08622908592224121,
+    "epochs_run": 20,
+    "minutes": 12.1,
+    "peak_gpu_mib": 1367,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 14.14,
+     "frozen_m": 115.11
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.9069,
+    "CER names-either (C)": 0.0957,
+    "names (C)": 0.7541,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "CER names-either (A, agent)": 0.122,
+    "CER strict (A, agent)": 0.1269,
+    "CER raw output (A, agent)": 0.6194,
+    "latency_median_ms": 166,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1098
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.8946,
+    "CER names-either (C)": 0.0986,
+    "names (C)": 0.7377,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "CER names-either (A, agent)": 0.1172,
+    "CER strict (A, agent)": 0.1223,
+    "CER raw output (A, agent)": 0.6229,
+    "latency_median_ms": 167,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1098
+   }
+  },
+  "ic_kn_A2": {
+   "train": {
+    "best_val_wer": 0.045045044273138046,
+    "epochs_run": 33,
+    "minutes": 21.7,
+    "peak_gpu_mib": 1763,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 26.79,
+     "frozen_m": 102.46
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.9167,
+    "CER names-either (C)": 0.0882,
+    "names (C)": 0.7623,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 0.95,
+    "CER names-either (A, agent)": 0.1142,
+    "CER strict (A, agent)": 0.1191,
+    "CER raw output (A, agent)": 0.6213,
+    "latency_median_ms": 155,
+    "golden English-in-Latin": 0.6923,
+    "golden CER names-either": 0.1503
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.9142,
+    "CER names-either (C)": 0.0865,
+    "names (C)": 0.7951,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 0.95,
+    "CER names-either (A, agent)": 0.1065,
+    "CER strict (A, agent)": 0.1135,
+    "CER raw output (A, agent)": 0.6199,
+    "latency_median_ms": 146,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1214
+   }
+  },
+  "ic_kn_B": {
+   "train": {
+    "best_val_wer": 0.05662805587053299,
+    "epochs_run": 29,
+    "minutes": 25.2,
+    "peak_gpu_mib": 1826,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 26.79,
+     "frozen_m": 102.46
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.9216,
+    "CER names-either (C)": 0.0848,
+    "names (C)": 0.7787,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 0.9,
+    "CER names-either (A, agent)": 0.1097,
+    "CER strict (A, agent)": 0.1167,
+    "CER raw output (A, agent)": 0.6221,
+    "latency_median_ms": 151,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.9191,
+    "CER names-either (C)": 0.0862,
+    "names (C)": 0.7869,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 0.95,
+    "CER names-either (A, agent)": 0.1122,
+    "CER strict (A, agent)": 0.1191,
+    "CER raw output (A, agent)": 0.6255,
+    "latency_median_ms": 148,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   }
+  }
+ },
+ "gate_agent_cer": {
+  "ic_kn_A1": "PASS",
+  "ic_kn_A2": "PASS",
+  "ic_kn_B": "PASS"
+ }
+}

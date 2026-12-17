@@ -1,0 +1,196 @@
+{
+ "test_set": "test_v2_script (locked)",
+ "choice_of_B": {
+  "best": "ic_kn_A2",
+  "dev_val_wer": {
+   "ic_kn_A1": 0.08622908592224121,
+   "ic_kn_A2": 0.045045044273138046
+  },
+  "rule": "lower best dev val_wer (Kannada-script WER); test not used"
+ },
+ "runs": {
+  "untouched": {
+   "train": null,
+   "tel": {
+    "English-in-Latin (C)": 0.7164,
+    "CER names-either (C)": 0.1541,
+    "names (C)": 0.8657,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.1178,
+    "CER strict (A, agent)": 0.1261,
+    "CER raw output (A, agent)": 0.5906,
+    "latency_median_ms": 158,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.7491,
+    "CER names-either (C)": 0.1203,
+    "names (C)": 0.8657,
+    "numbers (C)": 0.5714,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.1124,
+    "CER strict (A, agent)": 0.1207,
+    "CER raw output (A, agent)": 0.5879,
+    "latency_median_ms": 148,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   }
+  },
+  "ic_kn_A1": {
+   "train": {
+    "best_val_wer": 0.08622908592224121,
+    "epochs_run": 20,
+    "minutes": 12.1,
+    "peak_gpu_mib": 1367,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 14.14,
+     "frozen_m": 115.11
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.8945,
+    "CER names-either (C)": 0.0761,
+    "names (C)": 0.8358,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0784,
+    "CER strict (A, agent)": 0.0867,
+    "CER raw output (A, agent)": 0.5786,
+    "latency_median_ms": 176,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1098
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.8764,
+    "CER names-either (C)": 0.0799,
+    "names (C)": 0.8358,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0764,
+    "CER strict (A, agent)": 0.0848,
+    "CER raw output (A, agent)": 0.5802,
+    "latency_median_ms": 165,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1098
+   }
+  },
+  "ic_kn_A2": {
+   "train": {
+    "best_val_wer": 0.045045044273138046,
+    "epochs_run": 33,
+    "minutes": 21.7,
+    "peak_gpu_mib": 1763,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 26.79,
+     "frozen_m": 102.46
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.9018,
+    "CER names-either (C)": 0.0679,
+    "names (C)": 0.8507,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0641,
+    "CER strict (A, agent)": 0.0729,
+    "CER raw output (A, agent)": 0.579,
+    "latency_median_ms": 164,
+    "golden English-in-Latin": 0.6923,
+    "golden CER names-either": 0.1503
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.8945,
+    "CER names-either (C)": 0.0697,
+    "names (C)": 0.8657,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0699,
+    "CER strict (A, agent)": 0.0783,
+    "CER raw output (A, agent)": 0.5798,
+    "latency_median_ms": 157,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.1214
+   }
+  },
+  "ic_kn_B": {
+   "train": {
+    "best_val_wer": 0.05662805587053299,
+    "epochs_run": 29,
+    "minutes": 25.2,
+    "peak_gpu_mib": 1826,
+    "init_untouched_after_run": true,
+    "parameters": {
+     "trainable_m": 26.79,
+     "frozen_m": 102.46
+    }
+   },
+   "tel": {
+    "English-in-Latin (C)": 0.9127,
+    "CER names-either (C)": 0.0619,
+    "names (C)": 0.8955,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0664,
+    "CER strict (A, agent)": 0.0748,
+    "CER raw output (A, agent)": 0.5786,
+    "latency_median_ms": 162,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   },
+   "clean": {
+    "English-in-Latin (C)": 0.9127,
+    "CER names-either (C)": 0.0605,
+    "names (C)": 0.8955,
+    "numbers (C)": 0.7143,
+    "loan terms (C)": 1.0,
+    "want/don't-want accuracy (all)": 1.0,
+    "want/don't-want FLIPS (all)": 0,
+    "want/don't-want missed (all)": 0,
+    "clips with want/don't-want in ref": 29,
+    "CER names-either (A, agent)": 0.0691,
+    "CER strict (A, agent)": 0.0775,
+    "CER raw output (A, agent)": 0.5813,
+    "latency_median_ms": 158,
+    "golden English-in-Latin": 0.8462,
+    "golden CER names-either": 0.0867
+   }
+  }
+ },
+ "gate_agent_cer": {
+  "ic_kn_A1": "PASS",
+  "ic_kn_A2": "PASS",
+  "ic_kn_B": "PASS"
+ }
+}

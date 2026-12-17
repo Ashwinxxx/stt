@@ -1,0 +1,44 @@
+{
+ "label": "merge (see merge_spoken) + STYLE_GUIDE; kept if sv1_D agrees",
+ "pool_clips": 17251,
+ "pool_hours": 20.19,
+ "kept_clips": 5891,
+ "kept_hours": 6.9,
+ "not_kept": {
+  "models_disagree_cer_above_10pct": 9664,
+  "no_IC_draft (sv1_D side failed first)": 1682,
+  "IC_text_rejected_by_cleanup": 14
+ },
+ "kept_by_origin": {
+  "locked": 4367,
+  "b_series": 542,
+  "dropped": 982
+ },
+ "per_speaker_hours": {
+  "spk01": 0.73,
+  "spk02": 3.51,
+  "spk05": 0.58,
+  "spk06": 0.75,
+  "spk07": 1.33
+ },
+ "sv1_D_vs_ic": {
+  "word_pairs": {
+   "other word difference": 8514,
+   "formal (sv1_D) vs spoken (label): -\u0cc1\u0ca4\u0ccd\u0ca4\u0cc7\u0cb5\u0cc6 vs -\u0ccd\u0ca4\u0cc7\u0cb5\u0cc6 / -\u0ccd\u0ca4\u0cc0\u0cb5\u0cbf": 149,
+   "\u0cb2 / \u0cb3: sv1_D \u0cb2, label \u0cb3": 95,
+   "formal (sv1_D) vs spoken (label): -\u0cc1\u0ca4\u0ccd\u0ca4\u0ca6\u0cc6 vs -\u0ccd\u0ca4\u0ca6\u0cc6 / -\u0ccd\u0ca4\u0cc6": 1,
+   "\u0cb2 / \u0cb3: sv1_D \u0cb3, label \u0cb2": 1
+  },
+  "clips_with_at_least_one": {
+   "other word difference": 4583,
+   "identical words": 1202,
+   "formal (sv1_D) vs spoken (label): -\u0cc1\u0ca4\u0ccd\u0ca4\u0cc7\u0cb5\u0cc6 vs -\u0ccd\u0ca4\u0cc7\u0cb5\u0cc6 / -\u0ccd\u0ca4\u0cc0\u0cb5\u0cbf": 149,
+   "\u0cb2 / \u0cb3: sv1_D \u0cb2, label \u0cb3": 95,
+   "formal (sv1_D) vs spoken (label): -\u0cc1\u0ca4\u0ccd\u0ca4\u0ca6\u0cc6 vs -\u0ccd\u0ca4\u0ca6\u0cc6 / -\u0ccd\u0ca4\u0cc6": 1,
+   "\u0cb2 / \u0cb3: sv1_D \u0cb3, label \u0cb2": 1
+  },
+  "clips": 5891
+ },
+ "clips_with_words_taken_from_ic": 297,
+ "words_taken_from_ic": 297
+}

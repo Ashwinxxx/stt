@@ -1,0 +1,10 @@
+{
+ "model": "sv1_F_epoch2",
+ "clips": 150,
+ "wer": 13.55,
+ "tokens": 1589,
+ "ref_tokens": 1664,
+ "kannada_script_tokens": 6,
+ "clips_mostly_kannada_script": 0,
+ "empty": 0
+}

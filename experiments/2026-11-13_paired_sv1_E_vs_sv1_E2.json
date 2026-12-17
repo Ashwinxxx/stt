@@ -1,0 +1,310 @@
+{
+ "a": "sv1_E",
+ "b": "sv1_E2",
+ "checks": [
+  {
+   "check": "test_v2_meta cer_names_either sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0053,
+    0.0058
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta english_latin sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0164,
+    0.0061
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta kannada_kept sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0092,
+    0.0047
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta kannada_word_accuracy sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0083,
+    0.0483
+   ],
+   "result": "better"
+  },
+  {
+   "check": "test_v2_meta slot_amount sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.12
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta slot_want sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta slot_loan_type sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta slot_loan_purpose sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0667,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta slot_yes_no sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_meta mer sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0282,
+    0.0028
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script cer_names_either sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0073,
+    0.0042
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script english_latin sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.029,
+    0.0086
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script kannada_kept sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0103,
+    0.0114
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script kannada_word_accuracy sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0405
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script slot_amount sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script slot_want sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script slot_loan_type sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script slot_loan_purpose sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.1304
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script slot_yes_no sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_v2_script mer sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.038,
+    0.0077
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers cer_names_either sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0053,
+    0.0116
+   ],
+   "result": "worse"
+  },
+  {
+   "check": "test_new_speakers english_latin sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0129,
+    -0.0011
+   ],
+   "result": "worse"
+  },
+  {
+   "check": "test_new_speakers kannada_kept sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0216,
+    -0.008
+   ],
+   "result": "worse"
+  },
+  {
+   "check": "test_new_speakers kannada_word_accuracy sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0254,
+    0.0011
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers slot_amount sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0462,
+    0.001
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers slot_want sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers slot_loan_type sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers slot_loan_purpose sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0608,
+    -0.0071
+   ],
+   "result": "worse"
+  },
+  {
+   "check": "test_new_speakers slot_yes_no sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "test_new_speakers mer sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0045,
+    0.0186
+   ],
+   "result": "worse"
+  },
+  {
+   "check": "dev_natural_kn cer_names_either sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.006,
+    0.0026
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn kannada_kept sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.01,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn kannada_word_accuracy sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0083,
+    0.0123
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn slot_amount sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn slot_want sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn slot_loan_purpose sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    0.0,
+    0.0
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn slot_yes_no sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.1333,
+    0.1364
+   ],
+   "result": "no clear difference"
+  },
+  {
+   "check": "dev_natural_kn mer sv1_E2 vs sv1_E",
+   "ci95_diff": [
+    -0.0164,
+    0.0082
+   ],
+   "result": "no clear difference"
+  }
+ ]
+}

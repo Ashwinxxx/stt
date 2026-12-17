@@ -1,0 +1,69 @@
+{
+ "clips": 9350,
+ "hours": 8.2,
+ "clips_changed": {
+  "q4_verified": 2,
+  "q4_unlocked": 14,
+  "pseudo": 25
+ },
+ "words_changed": {
+  "q4_verified": 2,
+  "q4_unlocked": 14,
+  "pseudo": 25
+ },
+ "pairs": {
+  "q4_verified": {
+   "ಫೀಸ್ -> fees": 1,
+   "ಡೌನ್ -> down": 1
+  },
+  "q4_unlocked": {
+   "ಡೌನ್ -> down": 11,
+   "ಫೀಸ್ -> fees": 2,
+   "ಅಪ್ಡೇಟ್ -> update": 1
+  },
+  "pseudo": {
+   "ಜೋಬ್ -> job": 7,
+   "ಫೀಸ್ಗೆ -> feesಗೆ": 1,
+   "ಜಾಬ್ -> job": 3,
+   "ಅವೈಲಬಲ್ -> available": 2,
+   "ಡೌನ್ -> down": 11,
+   "ಕೋರ್ಸ್ -> course": 1
+  }
+ },
+ "allow": [
+  "available",
+  "course",
+  "down",
+  "fees",
+  "job",
+  "update"
+ ],
+ "guard": {
+  "train_entries": 9350,
+  "locks": {
+   "test_v2": {
+    "test_clips": 803,
+    "checked": "manifest, audio list, conversation, id, source_file, audio content"
+   },
+   "test_v2_core": {
+    "test_clips": 100,
+    "checked": "manifest, audio list, conversation, id, source_file, audio content"
+   },
+   "test_v2_script": {
+    "test_clips": 138,
+    "checked": "manifest, audio list, conversation, id, source_file, audio content"
+   },
+   "test_v2_meta": {
+    "test_clips": 203,
+    "checked": "manifest, audio list, conversation, id, source_file, audio content"
+   },
+   "test_new_speakers": {
+    "test_clips": 1051,
+    "checked": "manifest, audio list, conversation, id, source_file, audio content, speaker"
+   }
+  },
+  "benchmarks_audio_hashes": 24501,
+  "heldout_speakers_audio_hashes": 9307,
+  "benchmark_audio_hashes": 24501
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "decisions": {
+  "improvised -> excluded (not one amount phrase in label)": 6,
+  "misaligned -> excluded": 272,
+  "improvised -> relabelled (both models agree exactly)": 53
+ },
+ "kept": 5311,
+ "relabelled": 53,
+ "excluded": 276,
+ "hours_misaligned": 0.23,
+ "hours_improvised": 0.066
+}

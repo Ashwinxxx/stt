@@ -1,0 +1,135 @@
+{
+ "clips_per_benchmark": 300,
+ "rate": 16000,
+ "models": {
+  "sravaani1": {
+   "writes_latin_english": false,
+   "natural_kannada_guard": false,
+   "kathbath_test_known": {
+    "wer": {
+     "raw": 16.48,
+     "endpointer": 20.54,
+     "+place": 20.54,
+     "+backtranslit": 26.26
+    },
+    "steps": {
+     "raw -> endpointer": 4.06,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 5.72
+    }
+   },
+   "fleurs": {
+    "wer": {
+     "raw": 18.48,
+     "endpointer": 20.56,
+     "+place": 20.56,
+     "+backtranslit": 24.7
+    },
+    "steps": {
+     "raw -> endpointer": 2.08,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 4.14
+    }
+   },
+   "indictts_vistaar": {
+    "wer": {
+     "raw": 16.82,
+     "endpointer": 18.78,
+     "+place": 18.78,
+     "+backtranslit": 23.74
+    },
+    "steps": {
+     "raw -> endpointer": 1.96,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 4.96
+    }
+   }
+  },
+  "sv1_D": {
+   "writes_latin_english": true,
+   "natural_kannada_guard": true,
+   "kathbath_test_known": {
+    "wer": {
+     "raw": 23.67,
+     "endpointer": 27.25,
+     "+place": 27.25,
+     "+backtranslit": 28.54
+    },
+    "steps": {
+     "raw -> endpointer": 3.58,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.29
+    }
+   },
+   "fleurs": {
+    "wer": {
+     "raw": 23.7,
+     "endpointer": 27.83,
+     "+place": 27.83,
+     "+backtranslit": 29.24
+    },
+    "steps": {
+     "raw -> endpointer": 4.13,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.41
+    }
+   },
+   "indictts_vistaar": {
+    "wer": {
+     "raw": 18.58,
+     "endpointer": 20.43,
+     "+place": 20.43,
+     "+backtranslit": 21.47
+    },
+    "steps": {
+     "raw -> endpointer": 1.85,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.04
+    }
+   }
+  },
+  "sv1_E": {
+   "writes_latin_english": true,
+   "natural_kannada_guard": true,
+   "kathbath_test_known": {
+    "wer": {
+     "raw": 23.7,
+     "endpointer": 28.39,
+     "+place": 28.39,
+     "+backtranslit": 29.74
+    },
+    "steps": {
+     "raw -> endpointer": 4.69,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.35
+    }
+   },
+   "fleurs": {
+    "wer": {
+     "raw": 22.08,
+     "endpointer": 26.76,
+     "+place": 26.76,
+     "+backtranslit": 28.28
+    },
+    "steps": {
+     "raw -> endpointer": 4.68,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.52
+    }
+   },
+   "indictts_vistaar": {
+    "wer": {
+     "raw": 19.2,
+     "endpointer": 20.85,
+     "+place": 20.85,
+     "+backtranslit": 21.98
+    },
+    "steps": {
+     "raw -> endpointer": 1.65,
+     "endpointer -> +place": 0.0,
+     "+place -> +backtranslit": 1.13
+    }
+   }
+  }
+ }
+}

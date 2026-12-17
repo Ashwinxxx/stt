@@ -1,0 +1,12 @@
+{
+ "model": "indicconformer",
+ "tag": "script_ic_kn_A1",
+ "checkpoint": null,
+ "dtype": "float32",
+ "variants": [
+  "tel",
+  "clean"
+ ],
+ "test_set": "test_v2_script",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

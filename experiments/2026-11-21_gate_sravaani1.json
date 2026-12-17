@@ -1,0 +1,449 @@
+{
+ "model": "sravaani1",
+ "version": "d271e858cc3f-fp32",
+ "device": "cuda",
+ "gate_version": 2,
+ "date": "2026-11-21T20:59:18",
+ "data_mix_hours": {
+  "base model": 0.0
+ },
+ "A": {
+  "kathbath_test_known": {
+   "available": true,
+   "utterances": 2199,
+   "subset_of": null,
+   "wer_pipeline_16k": 23.44,
+   "wer_by_gender_16k": {
+    "female": 17.48,
+    "male": 30.2
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 20,
+    "median": 22.87,
+    "worst": 39.25
+   },
+   "wer_raw_16k": 17.5,
+   "wer_pipeline_8k": 23.52,
+   "wer_by_gender_8k": {
+    "female": 18.04,
+    "male": 29.72
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 20,
+    "median": 23.75,
+    "worst": 38.48
+   },
+   "wer_raw_8k": 17.95
+  },
+  "kathbath_test_unknown": {
+   "available": true,
+   "utterances": 1388,
+   "subset_of": null,
+   "wer_pipeline_16k": 22.48,
+   "wer_by_gender_16k": {
+    "female": 21.65,
+    "male": 23.3
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 20,
+    "median": 19.94,
+    "worst": 38.54
+   },
+   "wer_raw_16k": 16.29,
+   "wer_pipeline_8k": 23.27,
+   "wer_by_gender_8k": {
+    "female": 22.95,
+    "male": 23.58
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 20,
+    "median": 19.71,
+    "worst": 39.82
+   },
+   "wer_raw_8k": 17.04
+  },
+  "fleurs": {
+   "available": true,
+   "utterances": 838,
+   "subset_of": null,
+   "wer_pipeline_16k": 24.09,
+   "wer_by_gender_16k": {
+    "male": 24.74,
+    "female": 23.81
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_16k": 20.15,
+   "wer_pipeline_8k": 25.52,
+   "wer_by_gender_8k": {
+    "male": 25.92,
+    "female": 25.34
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_8k": 20.86
+  },
+  "indictts_vistaar": {
+   "available": true,
+   "utterances": 100,
+   "subset_of": null,
+   "wer_pipeline_16k": 19.71,
+   "wer_by_gender_16k": {
+    "female": 21.19,
+    "male": 18.86
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_16k": 16.82,
+   "wer_pipeline_8k": 19.61,
+   "wer_by_gender_8k": {
+    "female": 20.34,
+    "male": 19.19
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_8k": 16.72
+  },
+  "indictts_subset_1h": {
+   "available": true,
+   "utterances": 419,
+   "subset_of": null,
+   "wer_pipeline_16k": 21.21,
+   "wer_by_gender_16k": {
+    "female": 27.57,
+    "male": 16.07
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_16k": 18.79,
+   "wer_pipeline_8k": 20.29,
+   "wer_by_gender_8k": {
+    "female": 26.97,
+    "male": 14.9
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_8k": 18.13
+  },
+  "vaani_kannada": {
+   "available": true,
+   "utterances": 2000,
+   "subset_of": 16418,
+   "wer_pipeline_16k": 42.21,
+   "wer_pipeline_latinref_16k": 44.28,
+   "wer_raw_latinref_16k": 46.61,
+   "wer_by_gender_16k": {
+    "female": 41.22,
+    "male": 43.7
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_16k": 36.69,
+   "wer_pipeline_8k": 42.73,
+   "wer_pipeline_latinref_8k": 44.64,
+   "wer_raw_latinref_8k": 46.63,
+   "wer_by_gender_8k": {
+    "female": 41.84,
+    "male": 44.06
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_8k": 36.9
+  },
+  "vaani_english": {
+   "available": true,
+   "utterances": 1000,
+   "subset_of": 3139,
+   "wer_pipeline_16k": 11.09,
+   "wer_pipeline_latinref_16k": 11.05,
+   "wer_raw_latinref_16k": 10.18,
+   "wer_by_gender_16k": {
+    "male": 12.87,
+    "female": 10.49,
+    "prefer not to say": 7.89
+   },
+   "wer_by_speaker_16k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_16k": 10.21,
+   "wer_pipeline_8k": 12.44,
+   "wer_pipeline_latinref_8k": 12.39,
+   "wer_raw_latinref_8k": 11.42,
+   "wer_by_gender_8k": {
+    "male": 14.61,
+    "female": 11.74,
+    "prefer not to say": 6.58
+   },
+   "wer_by_speaker_8k": {
+    "speakers": 0,
+    "median": null,
+    "worst": null
+   },
+   "wer_raw_8k": 11.49
+  }
+ },
+ "B": {},
+ "C": {},
+ "R": {
+  "cases": 4,
+  "checked": 4,
+  "passed": 1,
+  "failed": [
+   "rm001",
+   "rm002",
+   "rm004"
+  ],
+  "missing": [],
+  "results": [
+   {
+    "id": "rm001",
+    "pass": false,
+    "missing": [
+     "two crores"
+    ],
+    "unwanted": [],
+    "status": "FAIL"
+   },
+   {
+    "id": "rm002",
+    "pass": false,
+    "missing": [
+     "turnover around \u0c92\u0c82\u0ca6\u0cc1 crore"
+    ],
+    "unwanted": [],
+    "status": "FAIL"
+   },
+   {
+    "id": "rm003",
+    "pass": true,
+    "missing": [],
+    "unwanted": [],
+    "status": "pass"
+   },
+   {
+    "id": "rm004",
+    "pass": false,
+    "missing": [],
+    "unwanted": [
+     "delivery"
+    ],
+    "status": "FAIL"
+   }
+  ]
+ },
+ "verdict": {
+  "pass": false,
+  "checks": [
+   {
+    "check": "target slot_amount",
+    "value": null,
+    "rule": {
+     "min": 0.98
+    },
+    "pass": false,
+    "note": "PRD: after confirmation; the gate measures STT alone (before confirmation)"
+   },
+   {
+    "check": "target slot_want",
+    "value": null,
+    "rule": {
+     "min": 0.99
+    },
+    "pass": false,
+    "note": null
+   },
+   {
+    "check": "target english_latin",
+    "value": null,
+    "rule": {
+     "min": 0.95
+    },
+    "pass": false,
+    "note": null
+   },
+   {
+    "check": "target cer_natural",
+    "value": null,
+    "rule": {
+     "max": 0.1
+    },
+    "pass": false,
+    "note": "pending: no real_speech / test_new_speakers lock yet",
+    "measured_on": null,
+    "pending": true
+   },
+   {
+    "check": "target kannada_kept",
+    "value": null,
+    "rule": {
+     "min": 0.97
+    },
+    "pass": false,
+    "note": null
+   },
+   {
+    "check": "target latency_p90_ms",
+    "value": null,
+    "rule": {
+     "max": 100
+    },
+    "pass": false,
+    "note": null
+   },
+   {
+    "check": "target hallucination_rate",
+    "value": null,
+    "rule": {
+     "max": 0.01
+    },
+    "pass": false,
+    "note": null
+   },
+   {
+    "check": "benchmark kathbath_test_known 16k pipeline vs untouched pipeline",
+    "value": 23.44,
+    "base": 23.44,
+    "pass": true
+   },
+   {
+    "check": "benchmark kathbath_test_known 8k pipeline vs untouched pipeline",
+    "value": 23.52,
+    "base": 23.52,
+    "pass": true
+   },
+   {
+    "check": "benchmark kathbath_test_unknown 16k pipeline vs untouched pipeline",
+    "value": 22.48,
+    "base": 22.48,
+    "pass": true
+   },
+   {
+    "check": "benchmark kathbath_test_unknown 8k pipeline vs untouched pipeline",
+    "value": 23.27,
+    "base": 23.27,
+    "pass": true
+   },
+   {
+    "check": "benchmark fleurs 16k pipeline vs untouched pipeline",
+    "value": 24.09,
+    "base": 24.09,
+    "pass": true
+   },
+   {
+    "check": "benchmark fleurs 8k pipeline vs untouched pipeline",
+    "value": 25.52,
+    "base": 25.52,
+    "pass": true
+   },
+   {
+    "check": "benchmark indictts_vistaar 16k pipeline vs untouched pipeline",
+    "value": 19.71,
+    "base": 19.71,
+    "pass": true
+   },
+   {
+    "check": "benchmark indictts_vistaar 8k pipeline vs untouched pipeline",
+    "value": 19.61,
+    "base": 19.61,
+    "pass": true
+   },
+   {
+    "check": "benchmark indictts_subset_1h 16k pipeline vs untouched pipeline",
+    "value": 21.21,
+    "base": 21.21,
+    "pass": true
+   },
+   {
+    "check": "benchmark indictts_subset_1h 8k pipeline vs untouched pipeline",
+    "value": 20.29,
+    "base": 20.29,
+    "pass": true
+   },
+   {
+    "check": "benchmark vaani_kannada 16k pipeline vs untouched pipeline (Latin-English ref)",
+    "value": 44.28,
+    "base": 44.28,
+    "pass": true,
+    "info_only": true,
+    "note": "not a clean benchmark: our subset is not the official Vaani test split; SraVaani-1.0 trained on Vaani (overlap not excludable)"
+   },
+   {
+    "check": "benchmark vaani_kannada 8k pipeline vs untouched pipeline (Latin-English ref)",
+    "value": 44.64,
+    "base": 44.64,
+    "pass": true,
+    "info_only": true,
+    "note": "not a clean benchmark: our subset is not the official Vaani test split; SraVaani-1.0 trained on Vaani (overlap not excludable)"
+   },
+   {
+    "check": "benchmark vaani_english 16k pipeline vs untouched pipeline (Latin-English ref)",
+    "value": 11.05,
+    "base": 11.05,
+    "pass": true,
+    "info_only": true,
+    "note": "not a clean benchmark: our subset is not the official Vaani test split; SraVaani-1.0 trained on Vaani (overlap not excludable)"
+   },
+   {
+    "check": "benchmark vaani_english 8k pipeline vs untouched pipeline (Latin-English ref)",
+    "value": 12.39,
+    "base": 12.39,
+    "pass": true,
+    "info_only": true,
+    "note": "not a clean benchmark: our subset is not the official Vaani test split; SraVaani-1.0 trained on Vaani (overlap not excludable)"
+   },
+   {
+    "check": "regression real_mistakes",
+    "value": "1/4",
+    "failed_cases": [
+     "rm001",
+     "rm002",
+     "rm004"
+    ],
+    "missing_audio": [],
+    "pass": false
+   }
+  ],
+  "failed": [
+   "target slot_amount",
+   "target slot_want",
+   "target english_latin",
+   "target kannada_kept",
+   "target latency_p90_ms",
+   "target hallucination_rate",
+   "regression real_mistakes"
+  ],
+  "info_only_failed": [],
+  "pending": [
+   "target cer_natural"
+  ]
+ },
+ "minutes": 53.1,
+ "network_attempts": 0,
+ "note": "partial run - benchmark section only, reference re-baseline (2026-11-21: NeMo fp32 copy replaces the TorchScript fp16 export; the verdict targets fail only because sections B and C were not run)"
+}

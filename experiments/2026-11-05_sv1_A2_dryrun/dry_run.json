@@ -1,0 +1,48 @@
+{
+ "data": {
+  "train": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_A2/train.jsonl",
+   "clips": 1183,
+   "dropped": 0,
+   "hours": 0.918,
+   "sources": {
+    "matched_transcript": 797,
+    "script+draft": 386,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.969
+  },
+  "dev": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_A2/dev.jsonl",
+   "clips": 156,
+   "dropped": 0,
+   "hours": 0.123,
+   "sources": {
+    "matched_transcript": 116,
+    "script+draft": 40,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.987
+  },
+  "optimizer_steps_per_epoch": 37,
+  "max_steps_estimate": 1480
+ },
+ "environment": {
+  "torch": "2.9.1+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "gpu_gib": 6.0,
+  "nemo": "3.0.0",
+  "numba_cuda": true
+ },
+ "tokenizer": {
+  "labels": 1183,
+  "not_representable": 7,
+  "share": 0.006,
+  "labels_with_unk": 7,
+  "unk_pieces": 11
+ },
+ "problems": []
+}

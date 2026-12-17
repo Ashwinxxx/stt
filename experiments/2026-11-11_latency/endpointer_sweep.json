@@ -1,0 +1,104 @@
+{
+ "endpointer": {
+  "min_rise_db": 10.0,
+  "start_frames": 3,
+  "min_silence": 0.5,
+  "min_speech": 0.25,
+  "max_utterance": 8.0,
+  "pre_roll": 0.2,
+  "end_pad": 0.2,
+  "floor_init_db": -60.0,
+  "floor_down": 0.5,
+  "floor_up": 0.002
+ },
+ "sets": {
+  "test_new_speakers": {
+   "0.25": {
+    "clips": 1051,
+    "bad_cut_pct": 7.42,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 250,
+    "end_wait_ms_p90": 250
+   },
+   "0.3": {
+    "clips": 1051,
+    "bad_cut_pct": 5.33,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 300,
+    "end_wait_ms_p90": 300
+   },
+   "0.4": {
+    "clips": 1051,
+    "bad_cut_pct": 1.9,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 400,
+    "end_wait_ms_p90": 400
+   },
+   "0.5": {
+    "clips": 1051,
+    "bad_cut_pct": 1.05,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 500,
+    "end_wait_ms_p90": 500
+   },
+   "0.6": {
+    "clips": 1051,
+    "bad_cut_pct": 0.57,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 600,
+    "end_wait_ms_p90": 600
+   },
+   "0.8": {
+    "clips": 1051,
+    "bad_cut_pct": 0.1,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 800,
+    "end_wait_ms_p90": 800
+   }
+  },
+  "dev_conversations": {
+   "0.25": {
+    "clips": 156,
+    "bad_cut_pct": 10.9,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 250,
+    "end_wait_ms_p90": 250
+   },
+   "0.3": {
+    "clips": 156,
+    "bad_cut_pct": 7.69,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 300,
+    "end_wait_ms_p90": 300
+   },
+   "0.4": {
+    "clips": 156,
+    "bad_cut_pct": 1.28,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 400,
+    "end_wait_ms_p90": 400
+   },
+   "0.5": {
+    "clips": 156,
+    "bad_cut_pct": 0.0,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 500,
+    "end_wait_ms_p90": 500
+   },
+   "0.6": {
+    "clips": 156,
+    "bad_cut_pct": 0.0,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 600,
+    "end_wait_ms_p90": 600
+   },
+   "0.8": {
+    "clips": 156,
+    "bad_cut_pct": 0.0,
+    "no_utterance_pct": 0.0,
+    "end_wait_ms_p50": 800,
+    "end_wait_ms_p90": 800
+   }
+  }
+ }
+}

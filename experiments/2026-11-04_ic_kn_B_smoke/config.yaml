@@ -1,0 +1,39 @@
+# IndicConformer fine-tune, Run B: the recipe of ic_kn_A2 (better dev val_wer of A1/A2, chosen by
+# scripts/run_ic_finetune_plan.py on 2026-11-04) + the 283 auto-agreed labels (937 + 283 = 1220 clips).
+# Same dev set (132 script-based labels) for early stopping. Everything else as ic_kn_A2.yaml.
+name: ic_kn_B
+init_from: models/indicconformer_kn
+language_id: kn
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v1_kn/train_all_tel.jsonl
+  dev_manifest: data/work/manifests/auto_v1_kn/dev_script_tel.jsonl
+  out_dir: data/work/manifests/auto_v1_kn/nemo_all
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.0
+
+train:
+  mode: top_encoder           # decoder + joint + aux CTC + the top encoder layers train
+  unfreeze_top_layers: 2      # of 17 (~13.5 M of 115 M encoder parameters)
+  batch_size: 8
+  accumulate_grad_batches: 4
+  precision: 16-mixed
+  max_epochs: 40
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 50
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.3
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0
+  early_stopping_patience: 6
+  gradient_clip_val: 1.0
+  seed: 20261104
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

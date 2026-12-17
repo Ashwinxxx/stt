@@ -1,0 +1,47 @@
+{
+ "train_manifest": "data/work/manifests/auto_v1/train_tel.jsonl",
+ "train_labels": 1220,
+ "ngram": 5,
+ "test_sets": {
+  "test_v2_meta": {
+   "A": {
+    "clips": 66,
+    "exact_in_train": 42,
+    "exact_share": 0.636,
+    "mean_5gram_coverage": 0.762
+   },
+   "C": {
+    "clips": 137,
+    "exact_in_train": 56,
+    "exact_share": 0.409,
+    "mean_5gram_coverage": 0.33
+   },
+   "all": {
+    "clips": 203,
+    "exact_in_train": 98,
+    "exact_share": 0.483,
+    "mean_5gram_coverage": 0.514
+   }
+  },
+  "test_v2_script": {
+   "A": {
+    "clips": 47,
+    "exact_in_train": 33,
+    "exact_share": 0.702,
+    "mean_5gram_coverage": 0.738
+   },
+   "C": {
+    "clips": 91,
+    "exact_in_train": 39,
+    "exact_share": 0.429,
+    "mean_5gram_coverage": 0.452
+   },
+   "all": {
+    "clips": 138,
+    "exact_in_train": 72,
+    "exact_share": 0.522,
+    "mean_5gram_coverage": 0.576
+   }
+  }
+ }
+}

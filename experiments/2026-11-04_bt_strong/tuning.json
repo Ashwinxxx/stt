@@ -1,0 +1,868 @@
+{
+ "grid": [
+  {
+   "setting": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7081,
+     "cer_names": 0.1737,
+     "converted": 2991,
+     "wrong": 259
+    },
+    "indicconformer": {
+     "english_latin": 0.803,
+     "cer_names": 0.1272,
+     "converted": 3469,
+     "wrong": 303
+    }
+   },
+   "mean_cer_names": 0.1505,
+   "wrong": 562
+  },
+  {
+   "setting": [
+    0.0,
+    0.0,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7081,
+     "cer_names": 0.1739,
+     "converted": 2910,
+     "wrong": 195
+    },
+    "indicconformer": {
+     "english_latin": 0.803,
+     "cer_names": 0.1281,
+     "converted": 3376,
+     "wrong": 234
+    }
+   },
+   "mean_cer_names": 0.151,
+   "wrong": 429
+  },
+  {
+   "setting": [
+    0.0,
+    0.0,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7081,
+     "cer_names": 0.1748,
+     "converted": 2852,
+     "wrong": 155
+    },
+    "indicconformer": {
+     "english_latin": 0.803,
+     "cer_names": 0.1312,
+     "converted": 3311,
+     "wrong": 194
+    }
+   },
+   "mean_cer_names": 0.153,
+   "wrong": 349
+  },
+  {
+   "setting": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7037,
+     "cer_names": 0.1794,
+     "converted": 2951,
+     "wrong": 256
+    },
+    "indicconformer": {
+     "english_latin": 0.7992,
+     "cer_names": 0.133,
+     "converted": 3426,
+     "wrong": 297
+    }
+   },
+   "mean_cer_names": 0.1562,
+   "wrong": 553
+  },
+  {
+   "setting": [
+    0.0,
+    0.1,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7037,
+     "cer_names": 0.1796,
+     "converted": 2870,
+     "wrong": 192
+    },
+    "indicconformer": {
+     "english_latin": 0.7992,
+     "cer_names": 0.1338,
+     "converted": 3333,
+     "wrong": 228
+    }
+   },
+   "mean_cer_names": 0.1567,
+   "wrong": 420
+  },
+  {
+   "setting": [
+    0.0,
+    0.1,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.7037,
+     "cer_names": 0.1812,
+     "converted": 2817,
+     "wrong": 153
+    },
+    "indicconformer": {
+     "english_latin": 0.7992,
+     "cer_names": 0.1374,
+     "converted": 3275,
+     "wrong": 190
+    }
+   },
+   "mean_cer_names": 0.1593,
+   "wrong": 343
+  },
+  {
+   "setting": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6331,
+     "cer_names": 0.2436,
+     "converted": 2500,
+     "wrong": 106
+    },
+    "indicconformer": {
+     "english_latin": 0.7379,
+     "cer_names": 0.1917,
+     "converted": 3002,
+     "wrong": 156
+    }
+   },
+   "mean_cer_names": 0.2177,
+   "wrong": 262
+  },
+  {
+   "setting": [
+    0.0,
+    0.2,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6331,
+     "cer_names": 0.2411,
+     "converted": 2470,
+     "wrong": 88
+    },
+    "indicconformer": {
+     "english_latin": 0.7379,
+     "cer_names": 0.1892,
+     "converted": 2972,
+     "wrong": 141
+    }
+   },
+   "mean_cer_names": 0.2152,
+   "wrong": 229
+  },
+  {
+   "setting": [
+    0.0,
+    0.2,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6331,
+     "cer_names": 0.2403,
+     "converted": 2447,
+     "wrong": 75
+    },
+    "indicconformer": {
+     "english_latin": 0.7379,
+     "cer_names": 0.1892,
+     "converted": 2949,
+     "wrong": 133
+    }
+   },
+   "mean_cer_names": 0.2147,
+   "wrong": 208
+  },
+  {
+   "setting": [
+    0.85,
+    0.0,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6918,
+     "cer_names": 0.1963,
+     "converted": 2816,
+     "wrong": 223
+    },
+    "indicconformer": {
+     "english_latin": 0.7986,
+     "cer_names": 0.1269,
+     "converted": 3394,
+     "wrong": 286
+    }
+   },
+   "mean_cer_names": 0.1616,
+   "wrong": 509
+  },
+  {
+   "setting": [
+    0.85,
+    0.0,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6918,
+     "cer_names": 0.1994,
+     "converted": 2754,
+     "wrong": 166
+    },
+    "indicconformer": {
+     "english_latin": 0.7986,
+     "cer_names": 0.1307,
+     "converted": 3311,
+     "wrong": 217
+    }
+   },
+   "mean_cer_names": 0.1651,
+   "wrong": 383
+  },
+  {
+   "setting": [
+    0.85,
+    0.0,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6918,
+     "cer_names": 0.2014,
+     "converted": 2715,
+     "wrong": 137
+    },
+    "indicconformer": {
+     "english_latin": 0.7986,
+     "cer_names": 0.1337,
+     "converted": 3264,
+     "wrong": 187
+    }
+   },
+   "mean_cer_names": 0.1676,
+   "wrong": 324
+  },
+  {
+   "setting": [
+    0.85,
+    0.1,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6873,
+     "cer_names": 0.2031,
+     "converted": 2780,
+     "wrong": 220
+    },
+    "indicconformer": {
+     "english_latin": 0.795,
+     "cer_names": 0.1332,
+     "converted": 3359,
+     "wrong": 280
+    }
+   },
+   "mean_cer_names": 0.1682,
+   "wrong": 500
+  },
+  {
+   "setting": [
+    0.85,
+    0.1,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6873,
+     "cer_names": 0.2061,
+     "converted": 2718,
+     "wrong": 163
+    },
+    "indicconformer": {
+     "english_latin": 0.795,
+     "cer_names": 0.1369,
+     "converted": 3276,
+     "wrong": 211
+    }
+   },
+   "mean_cer_names": 0.1715,
+   "wrong": 374
+  },
+  {
+   "setting": [
+    0.85,
+    0.1,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6873,
+     "cer_names": 0.2078,
+     "converted": 2680,
+     "wrong": 135
+    },
+    "indicconformer": {
+     "english_latin": 0.795,
+     "cer_names": 0.1395,
+     "converted": 3231,
+     "wrong": 183
+    }
+   },
+   "mean_cer_names": 0.1737,
+   "wrong": 318
+  },
+  {
+   "setting": [
+    0.85,
+    0.2,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.2687,
+     "converted": 2339,
+     "wrong": 87
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.1956,
+     "converted": 2923,
+     "wrong": 146
+    }
+   },
+   "mean_cer_names": 0.2321,
+   "wrong": 233
+  },
+  {
+   "setting": [
+    0.85,
+    0.2,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.269,
+     "converted": 2327,
+     "wrong": 75
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.196,
+     "converted": 2904,
+     "wrong": 131
+    }
+   },
+   "mean_cer_names": 0.2325,
+   "wrong": 206
+  },
+  {
+   "setting": [
+    0.85,
+    0.2,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.2685,
+     "converted": 2318,
+     "wrong": 72
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.1957,
+     "converted": 2886,
+     "wrong": 127
+    }
+   },
+   "mean_cer_names": 0.2321,
+   "wrong": 199
+  },
+  {
+   "setting": [
+    0.9,
+    0.0,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6462,
+     "cer_names": 0.2355,
+     "converted": 2621,
+     "wrong": 217
+    },
+    "indicconformer": {
+     "english_latin": 0.7578,
+     "cer_names": 0.1644,
+     "converted": 3206,
+     "wrong": 282
+    }
+   },
+   "mean_cer_names": 0.1999,
+   "wrong": 499
+  },
+  {
+   "setting": [
+    0.9,
+    0.0,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6462,
+     "cer_names": 0.2385,
+     "converted": 2560,
+     "wrong": 160
+    },
+    "indicconformer": {
+     "english_latin": 0.7578,
+     "cer_names": 0.1681,
+     "converted": 3124,
+     "wrong": 213
+    }
+   },
+   "mean_cer_names": 0.2033,
+   "wrong": 373
+  },
+  {
+   "setting": [
+    0.9,
+    0.0,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6462,
+     "cer_names": 0.24,
+     "converted": 2524,
+     "wrong": 134
+    },
+    "indicconformer": {
+     "english_latin": 0.7578,
+     "cer_names": 0.1706,
+     "converted": 3080,
+     "wrong": 186
+    }
+   },
+   "mean_cer_names": 0.2053,
+   "wrong": 320
+  },
+  {
+   "setting": [
+    0.9,
+    0.1,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6456,
+     "cer_names": 0.2379,
+     "converted": 2610,
+     "wrong": 216
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.1679,
+     "converted": 3191,
+     "wrong": 278
+    }
+   },
+   "mean_cer_names": 0.2029,
+   "wrong": 494
+  },
+  {
+   "setting": [
+    0.9,
+    0.1,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6456,
+     "cer_names": 0.2409,
+     "converted": 2549,
+     "wrong": 159
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.1717,
+     "converted": 3109,
+     "wrong": 209
+    }
+   },
+   "mean_cer_names": 0.2063,
+   "wrong": 368
+  },
+  {
+   "setting": [
+    0.9,
+    0.1,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6456,
+     "cer_names": 0.2421,
+     "converted": 2514,
+     "wrong": 134
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.1741,
+     "converted": 3065,
+     "wrong": 182
+    }
+   },
+   "mean_cer_names": 0.2081,
+   "wrong": 316
+  },
+  {
+   "setting": [
+    0.9,
+    0.2,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.2718,
+     "converted": 2325,
+     "wrong": 87
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2021,
+     "converted": 2894,
+     "wrong": 146
+    }
+   },
+   "mean_cer_names": 0.2369,
+   "wrong": 233
+  },
+  {
+   "setting": [
+    0.9,
+    0.2,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.2721,
+     "converted": 2313,
+     "wrong": 75
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2025,
+     "converted": 2875,
+     "wrong": 131
+    }
+   },
+   "mean_cer_names": 0.2373,
+   "wrong": 206
+  },
+  {
+   "setting": [
+    0.9,
+    0.2,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6168,
+     "cer_names": 0.2716,
+     "converted": 2304,
+     "wrong": 72
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2022,
+     "converted": 2857,
+     "wrong": 127
+    }
+   },
+   "mean_cer_names": 0.2369,
+   "wrong": 199
+  },
+  {
+   "setting": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6453,
+     "cer_names": 0.2376,
+     "converted": 2608,
+     "wrong": 216
+    },
+    "indicconformer": {
+     "english_latin": 0.7575,
+     "cer_names": 0.1659,
+     "converted": 3195,
+     "wrong": 280
+    }
+   },
+   "mean_cer_names": 0.2017,
+   "wrong": 496
+  },
+  {
+   "setting": [
+    1.0,
+    0.0,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6453,
+     "cer_names": 0.2405,
+     "converted": 2547,
+     "wrong": 159
+    },
+    "indicconformer": {
+     "english_latin": 0.7575,
+     "cer_names": 0.1697,
+     "converted": 3113,
+     "wrong": 211
+    }
+   },
+   "mean_cer_names": 0.2051,
+   "wrong": 370
+  },
+  {
+   "setting": [
+    1.0,
+    0.0,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6453,
+     "cer_names": 0.2417,
+     "converted": 2512,
+     "wrong": 134
+    },
+    "indicconformer": {
+     "english_latin": 0.7575,
+     "cer_names": 0.1721,
+     "converted": 3069,
+     "wrong": 184
+    }
+   },
+   "mean_cer_names": 0.2069,
+   "wrong": 318
+  },
+  {
+   "setting": [
+    1.0,
+    0.1,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.645,
+     "cer_names": 0.2386,
+     "converted": 2603,
+     "wrong": 216
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.1682,
+     "converted": 3186,
+     "wrong": 278
+    }
+   },
+   "mean_cer_names": 0.2034,
+   "wrong": 494
+  },
+  {
+   "setting": [
+    1.0,
+    0.1,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.645,
+     "cer_names": 0.2416,
+     "converted": 2542,
+     "wrong": 159
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.172,
+     "converted": 3104,
+     "wrong": 209
+    }
+   },
+   "mean_cer_names": 0.2068,
+   "wrong": 368
+  },
+  {
+   "setting": [
+    1.0,
+    0.1,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.645,
+     "cer_names": 0.2428,
+     "converted": 2507,
+     "wrong": 134
+    },
+    "indicconformer": {
+     "english_latin": 0.7563,
+     "cer_names": 0.1744,
+     "converted": 3060,
+     "wrong": 182
+    }
+   },
+   "mean_cer_names": 0.2086,
+   "wrong": 316
+  },
+  {
+   "setting": [
+    1.0,
+    0.2,
+    0.0
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6162,
+     "cer_names": 0.2725,
+     "converted": 2318,
+     "wrong": 87
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2024,
+     "converted": 2889,
+     "wrong": 146
+    }
+   },
+   "mean_cer_names": 0.2374,
+   "wrong": 233
+  },
+  {
+   "setting": [
+    1.0,
+    0.2,
+    3.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6162,
+     "cer_names": 0.2728,
+     "converted": 2306,
+     "wrong": 75
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2028,
+     "converted": 2870,
+     "wrong": 131
+    }
+   },
+   "mean_cer_names": 0.2378,
+   "wrong": 206
+  },
+  {
+   "setting": [
+    1.0,
+    0.2,
+    4.5
+   ],
+   "train": {
+    "sravaani1": {
+     "english_latin": 0.6162,
+     "cer_names": 0.2723,
+     "converted": 2297,
+     "wrong": 72
+    },
+    "indicconformer": {
+     "english_latin": 0.7337,
+     "cer_names": 0.2026,
+     "converted": 2852,
+     "wrong": 127
+    }
+   },
+   "mean_cer_names": 0.2374,
+   "wrong": 199
+  }
+ ],
+ "chosen": [
+  0.0,
+  0.1,
+  4.5
+ ],
+ "dev": {
+  "chosen": {
+   "sravaani1": {
+    "english_latin": 0.7095,
+    "cer_names": 0.1659,
+    "converted": 387,
+    "wrong": 20
+   },
+   "indicconformer": {
+    "english_latin": 0.7874,
+    "cer_names": 0.1329,
+    "converted": 455,
+    "wrong": 29
+   }
+  },
+  "strong_off": {
+   "sravaani1": {
+    "english_latin": 0.7116,
+    "cer_names": 0.1607,
+    "converted": 410,
+    "wrong": 32
+   },
+   "indicconformer": {
+    "english_latin": 0.7895,
+    "cer_names": 0.1335,
+    "converted": 474,
+    "wrong": 36
+   }
+  }
+ },
+ "rule": "fewest wrong conversions on train with mean CER-names <= strong-off + 0.01"
+}

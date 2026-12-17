@@ -1,0 +1,69 @@
+{
+ "config": "configs/finetune/sv1_B.yaml",
+ "mode": "top_encoder",
+ "parameters": {
+  "trainable_m": 61.17,
+  "frozen_m": 382.45
+ },
+ "data": {
+  "train": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_B/train.jsonl",
+   "clips": 1425,
+   "dropped": 0,
+   "hours": 1.148,
+   "sources": {
+    "matched_transcript": 797,
+    "script+draft": 386,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.948
+  },
+  "dev": {
+   "manifest": "data/work/manifests/auto_v2/nemo_sv1_B/dev.jsonl",
+   "clips": 156,
+   "dropped": 0,
+   "hours": 0.123,
+   "sources": {
+    "matched_transcript": 116,
+    "script+draft": 40,
+    "auto-agreed": 0,
+    "human": 0
+   },
+   "latin_share": 0.987
+  },
+  "optimizer_steps_per_epoch": 45,
+  "max_steps_estimate": 1800
+ },
+ "environment": {
+  "torch": "2.9.1+cu128",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "gpu_gib": 6.0,
+  "nemo": "3.0.0",
+  "numba_cuda": true
+ },
+ "tokenizer": {
+  "labels": 1425,
+  "not_representable": 7,
+  "share": 0.005,
+  "labels_with_unk": 7,
+  "unk_pieces": 11
+ },
+ "init_from": "models/sravaani1_nemo/sravaani1_fp32.nemo",
+ "init_sha256": "d271e858cc3f1033d3495d64d9092c41e735a1f595acd85916985714c98cfa3d",
+ "init_untouched_after_run": true,
+ "minutes": 60.5,
+ "peak_gpu_mib": 4984,
+ "network_attempts": 0,
+ "model": "models/finetuned/sv1_B.nemo",
+ "model_sha256": "95b8d1e631b4b8477d96feaadf94441950a2a866c1d3caa7c7fd2d44771393ea",
+ "best_checkpoint": "experiments/2026-11-05_sv1_B/checkpoints/epoch=9-step=450.ckpt",
+ "best_val_wer": 0.03579175844788551,
+ "val_before": {
+  "global_step": 0.0,
+  "val_loss": 129.0968017578125,
+  "val_wer": 0.7819956541061401
+ },
+ "epochs_run": 17
+}

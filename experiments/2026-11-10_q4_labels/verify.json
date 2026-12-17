@@ -1,0 +1,62 @@
+{
+ "rule": {
+  "threshold": {
+   "C": 0.65,
+   "A": 0.7
+  },
+  "margin": 0.05,
+  "model": "sv1_A fp32"
+ },
+ "per_speaker": {
+  "spk01": {
+   "kept_h": 0.0,
+   "dropped_h": 0.56,
+   "kept_clips": 0,
+   "dropped_clips": 721,
+   "kept_share": 0.0
+  },
+  "spk02": {
+   "kept_h": 1.09,
+   "dropped_h": 2.4,
+   "kept_clips": 1039,
+   "dropped_clips": 1961,
+   "kept_share": 0.346
+  },
+  "spk03": {
+   "kept_h": 0.04,
+   "dropped_h": 1.77,
+   "kept_clips": 50,
+   "dropped_clips": 1830,
+   "kept_share": 0.027
+  },
+  "spk04": {
+   "kept_h": 1.09,
+   "dropped_h": 0.75,
+   "kept_clips": 1090,
+   "dropped_clips": 554,
+   "kept_share": 0.663
+  },
+  "spk05": {
+   "kept_h": 0.93,
+   "dropped_h": 0.38,
+   "kept_clips": 1385,
+   "dropped_clips": 473,
+   "kept_share": 0.745
+  },
+  "spk07": {
+   "kept_h": 0.0,
+   "dropped_h": 0.01,
+   "kept_clips": 0,
+   "dropped_clips": 8,
+   "kept_share": 0.0
+  }
+ },
+ "dropped_why": {
+  "below_threshold": 4136,
+  "margin": 1411
+ },
+ "total": {
+  "kept_h": 3.15,
+  "dropped_h": 5.85
+ }
+}

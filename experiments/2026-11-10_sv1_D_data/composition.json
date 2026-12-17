@@ -1,0 +1,50 @@
+{
+ "rule": {
+  "aug_share": 0.3,
+  "iv_share": 0.25,
+  "empty_share": 0.025,
+  "max_s": 8.0,
+  "cap_per_sentence": 3,
+  "seed": 20261110
+ },
+ "hours": {
+  "q4_verified": 0.958,
+  "script_labels": 0.432,
+  "indicvoices_kn": 0.482,
+  "noise_empty": 0.049,
+  "total": 1.921
+ },
+ "clips": {
+  "kanglish": 1505,
+  "indicvoices_kn": 580,
+  "noise_empty": 33
+ },
+ "q4_hours_by_speaker": {
+  "spk02": 0.426,
+  "spk05": 0.533
+ },
+ "augmented": {
+  "clips": 451,
+  "by_kind": {
+   "babble": 226,
+   "pink": 225
+  },
+  "snr_db": [
+   5,
+   15
+  ]
+ },
+ "empty_by_kind": {
+  "hold_music": 10,
+  "brown_noise": 5,
+  "white_noise": 5,
+  "hum_hiss": 5,
+  "line_tones": 4,
+  "clicks": 4
+ },
+ "iv_speakers": 580,
+ "q4_digit_labels": {
+  "recovered": 97,
+  "dropped_unresolved": 29
+ }
+}

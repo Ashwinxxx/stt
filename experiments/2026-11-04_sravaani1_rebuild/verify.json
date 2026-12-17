@@ -1,0 +1,61 @@
+{
+ "nemo": "models\\sravaani1_nemo\\sravaani1_fp32.nemo",
+ "clips": 60,
+ "by_precision": {
+  "fp32": {
+   "dev": {
+    "clips": 50,
+    "text_equal": 50,
+    "lengths_equal": 50,
+    "feat_max_diff": 0.0,
+    "enc_max_diff": 0.06417226791381836,
+    "enc_rel_err_max": 0.000865492969751358
+   },
+   "golden/clean": {
+    "clips": 5,
+    "text_equal": 5,
+    "lengths_equal": 5,
+    "feat_max_diff": 0.0,
+    "enc_max_diff": 0.017683029174804688,
+    "enc_rel_err_max": 0.0002776241453830153
+   },
+   "golden/tel": {
+    "clips": 5,
+    "text_equal": 5,
+    "lengths_equal": 5,
+    "feat_max_diff": 0.0,
+    "enc_max_diff": 0.014926671981811523,
+    "enc_rel_err_max": 0.00033641335903666914
+   },
+   "all_text_equal": true
+  },
+  "fp16": {
+   "dev": {
+    "clips": 50,
+    "text_equal": 47,
+    "lengths_equal": 50,
+    "feat_max_diff": 4.157290458679199,
+    "enc_max_diff": 6.025390625,
+    "enc_rel_err_max": 0.08797106891870499
+   },
+   "golden/clean": {
+    "clips": 5,
+    "text_equal": 5,
+    "lengths_equal": 5,
+    "feat_max_diff": 0.1483607292175293,
+    "enc_max_diff": 0.09375,
+    "enc_rel_err_max": 0.001962045207619667
+   },
+   "golden/tel": {
+    "clips": 5,
+    "text_equal": 5,
+    "lengths_equal": 5,
+    "feat_max_diff": 2.692617416381836,
+    "enc_max_diff": 0.4296875,
+    "enc_rel_err_max": 0.009467820636928082
+   },
+   "all_text_equal": false
+  }
+ },
+ "verified": true
+}

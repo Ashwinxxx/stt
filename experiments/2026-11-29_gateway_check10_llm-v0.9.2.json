@@ -1,0 +1,154 @@
+{
+ "clips": 10,
+ "clips_with_a_turn": 9,
+ "calls": 3,
+ "calls_restarted": 0,
+ "health": {
+  "brain": "dialog",
+  "ack_clips": {
+   "placeholder": true,
+   "kn": 12,
+   "en": 12
+  }
+ },
+ "vram_mib_max": 5733,
+ "stages_ms_all": {
+  "candidate": {
+   "n": 9,
+   "p50": 79.9,
+   "p90": 177.2
+  },
+  "ack_ok": {
+   "n": 9,
+   "p50": 91.2,
+   "p90": 184.1
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 232.4,
+   "p90": 310.4
+  },
+  "first_sound": {
+   "n": 9,
+   "p50": 272.1,
+   "p90": 375.9
+  },
+  "reply_ready": {
+   "n": 9,
+   "p50": 182.0,
+   "p90": 585.5
+  },
+  "final": {
+   "n": 9,
+   "p50": 517.1,
+   "p90": 784.0
+  },
+  "commit": {
+   "n": 9,
+   "p50": 547.2,
+   "p90": 900.1
+  },
+  "reply_audio": {
+   "n": 9,
+   "p50": 565.5,
+   "p90": 908.1
+  }
+ },
+ "stages_ms_early_commit": {
+  "candidate": {
+   "n": 0
+  },
+  "reply_ready": {
+   "n": 0
+  },
+  "commit": {
+   "n": 0
+  },
+  "reply_audio": {
+   "n": 0
+  }
+ },
+ "stages_ms_normal": {
+  "candidate": {
+   "n": 9,
+   "p50": 79.9,
+   "p90": 177.2
+  },
+  "clip_audio": {
+   "n": 7,
+   "p50": 232.4,
+   "p90": 310.4
+  },
+  "reply_ready": {
+   "n": 9,
+   "p50": 182.0,
+   "p90": 585.5
+  },
+  "final": {
+   "n": 9,
+   "p50": 517.1,
+   "p90": 784.0
+  },
+  "reply_audio": {
+   "n": 9,
+   "p50": 565.5,
+   "p90": 908.1
+  }
+ },
+ "brain_turn_ms": {
+  "n": 9,
+  "p50": 8.4,
+  "p90": 456.5
+ },
+ "brain_ack_check_ms": {
+  "n": 9,
+  "p50": 2.4,
+  "p90": 12.1
+ },
+ "brain_commit_ms": {
+  "n": 9,
+  "p50": 0.3,
+  "p90": 1.1
+ },
+ "turn_wait_ms": {
+  "n": 9,
+  "p50": 0.0,
+  "p90": 0.0
+ },
+ "acks": {
+  "played": 7,
+  "cancelled": 3,
+  "not_allowed": 4
+ },
+ "early": {},
+ "speculative": {
+  "replies": 13,
+  "cancelled": 5,
+  "used": 8,
+  "replaced": 1,
+  "ignored": 1
+ },
+ "spoken": {
+  "all": 12
+ },
+ "aborts": 1,
+ "refusal_timeouts": 0,
+ "barge_ins": 0,
+ "ack_reasons": {
+  "office": 1,
+  "rate": 1
+ },
+ "ack_ok_yes": 7,
+ "clips_cut": 0,
+ "clip_words": {
+  "ಹ್ಞೂ": 4,
+  "Okay sir": 1,
+  "ಸರಿ madam": 1,
+  "ಸರಿ": 1
+ },
+ "clips_with_a_wrong_honorific": 0,
+ "clip_although_ack_ok_said_no": 0,
+ "actions": {},
+ "turns": 9,
+ "turns_with_a_reply": 9
+}

@@ -1,0 +1,65 @@
+{
+ "source": {
+  "dataset": "ai4bharat/IndicVoices",
+  "licence": "CC BY 4.0",
+  "url": "https://huggingface.co/datasets/ai4bharat/IndicVoices"
+ },
+ "rule": "no English [tag] in unsanitized_normalized; no Latin letters or digits in verbatim; back-transliteration (with the natural-Kannada guard) finds no English word; 0.3-20 s; verification decision excellent; label = verbatim",
+ "splits": {
+  "train": {
+   "clips": 313221,
+   "hours": 616.18,
+   "speakers": 2131,
+   "kept_clips": 107855,
+   "kept_hours": 147.24,
+   "kept_speakers": 2099,
+   "not_kept_reasons": {
+    "english_tag": 195032,
+    "latin_letters": 9621,
+    "duration": 5974,
+    "english_by_back_translit": 5632
+   },
+   "hours_by_scenario": {
+    "Extempore": 495.11,
+    "Conversation": 79.62,
+    "Read": 41.45
+   },
+   "kept_hours_by_scenario": {
+    "Extempore": 122.99,
+    "Conversation": 15.16,
+    "Read": 9.09
+   }
+  },
+  "valid": {
+   "clips": 4126,
+   "hours": 7.03,
+   "speakers": 220,
+   "kept_clips": 1367,
+   "kept_hours": 1.41,
+   "kept_speakers": 164,
+   "not_kept_reasons": {
+    "english_tag": 2573,
+    "latin_letters": 152,
+    "english_by_back_translit": 110,
+    "duration": 93
+   },
+   "hours_by_scenario": {
+    "Read": 0.16,
+    "Conversation": 1.79,
+    "Extempore": 5.08
+   },
+   "kept_hours_by_scenario": {
+    "Conversation": 0.35,
+    "Extempore": 1.03,
+    "Read": 0.03
+   }
+  }
+ },
+ "dev_natural_kn": {
+  "clips": 584,
+  "hours": 0.61,
+  "speakers": 164,
+  "max_per_speaker": 5
+ },
+ "network_attempts": 0
+}

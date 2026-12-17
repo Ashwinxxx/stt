@@ -1,0 +1,58 @@
+# SraVaani-1.0 fine-tune, run E2 (2026-11-12): sv1_E's recipe and data with two changes.
+# 1. Shorter training: max 4 epochs (about 1,100 optimizer steps; sv1_E's best was at 1,911, sv1_D's at 832). sv1_E
+#    lost general English (Vaani English WER 18.8 -> 45.0, English written in Kannada script). The labels were checked
+#    (scripts/count_kn_english.py) and are not the cause: IndicVoices has 0 strict-rule English-in-Kannada words, and
+#    62% of sv1_E's Kannada-script outputs on Vaani English never occur in any label. Likely cause: more steps away
+#    from the base model (forgetting).
+# 2. auto_v6 = auto_v5 with 41 English words moved from Kannada script to Latin (down, fees, job ...), same clips.
+# Every epoch's weights are kept (checkpoints/every_epoch/) for a Vaani English check per epoch (diagnostic only;
+# selection is still the mean WER of the scripted dev and dev_natural_kn).
+#   .venv\Scripts\python.exe scripts/run_sv1_E2_chain.py   (detached)
+# Not promoted automatically.
+
+name: sv1_E2
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v6/train_tel.jsonl
+  extra_train_manifests: []
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl       # same scripted dev as every sv1 run
+  dev2_manifest: data/work/manifests/external/dev_natural_kn_tel.jsonl # natural Kannada, unseen speakers (selection too)
+  out_dir: data/work/manifests/auto_v6/nemo_sv1_E2
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  max_copies_per_text: 25         # = the manifest's per-sentence cap (10 per speaker applied in build_sv1_E_data.py)
+  train_max_duration: 8.0         # 8 s clip cap
+  label_sources: null
+
+train:
+  mode: top_encoder               # top 2 encoder layers + decoder + joint
+  unfreeze_top_layers: 2
+  batch_size: 2
+  accumulate_grad_batches: 16     # effective batch 32
+  max_peak_gpu_mib: 5632
+  gpu_memory_fraction: 0.88       # PyTorch limited to 88% of the 6 GB card
+  precision: 32-true              # fp32 (owner, 2026-11-12)
+  max_epochs: 4                   # about sv1_D's step budget (sv1_D best at 832 steps; 4 x 273 = 1092)
+  save_every_epoch: true          # Vaani English per epoch (diagnostic only)
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 100
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0         # once per epoch (~8 h of audio per epoch)
+  early_stopping_patience: 4      # epochs without improvement on the two-dev mean WER; best checkpoint kept
+  gradient_clip_val: 1.0
+  seed: 20261112
+  no_cuda_graph_decoder: true     # training-time validation only (batched decoding crashed); inference forces it on
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

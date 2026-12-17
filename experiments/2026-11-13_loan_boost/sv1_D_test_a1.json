@@ -1,0 +1,210 @@
+{
+ "model": "sv1_D",
+ "version": "4813b92da686-fp32",
+ "boost_sets": [
+  "numbers",
+  "loan_words",
+  "loan_vocab"
+ ],
+ "phrases": 66,
+ "alphas": [
+  0.0,
+  1.0
+ ],
+ "dev": {
+  "0.0": {
+   "dev_script": {
+    "clips": 156,
+    "mer": 0.0384,
+    "slot_amount": 0.9,
+    "slot_amount_n": 10,
+    "english_latin": 0.981,
+    "kannada_word_accuracy": 0.9386,
+    "cer_names_either": 0.0264,
+    "false_insertions": 2,
+    "phrases_in_refs": 56,
+    "phrase_recall": 0.9821,
+    "ms_p50": 51.1,
+    "ms_p90": 59.9
+   },
+   "dev_natural_kn": {
+    "clips": 584,
+    "mer": 0.4928,
+    "slot_amount": 1.0,
+    "slot_amount_n": 2,
+    "english_latin": null,
+    "kannada_word_accuracy": 0.5445,
+    "cer_names_either": 0.1542,
+    "false_insertions": 0,
+    "phrases_in_refs": 0,
+    "phrase_recall": null,
+    "ms_p50": 46.9,
+    "ms_p90": 124.4
+   }
+  },
+  "1.0": {
+   "dev_script": {
+    "clips": 156,
+    "mer": 0.0384,
+    "slot_amount": 0.9,
+    "slot_amount_n": 10,
+    "english_latin": 0.981,
+    "kannada_word_accuracy": 0.9386,
+    "cer_names_either": 0.0262,
+    "false_insertions": 2,
+    "phrases_in_refs": 56,
+    "phrase_recall": 1.0,
+    "ms_p50": 108.3,
+    "ms_p90": 152.5
+   },
+   "dev_natural_kn": {
+    "clips": 584,
+    "mer": 0.4938,
+    "slot_amount": 1.0,
+    "slot_amount_n": 2,
+    "english_latin": null,
+    "kannada_word_accuracy": 0.5443,
+    "cer_names_either": 0.1548,
+    "false_insertions": 0,
+    "phrases_in_refs": 0,
+    "phrase_recall": null,
+    "ms_p50": 81.7,
+    "ms_p90": 263.5
+   }
+  }
+ },
+ "test": {
+  "0.0": {
+   "test_v2_meta": {
+    "with_safety_net": {
+     "clips": 203,
+     "mer": 0.1376,
+     "slot_amount": 0.8846,
+     "slot_amount_n": 26,
+     "english_latin": 0.9798,
+     "kannada_word_accuracy": 0.8425,
+     "cer_names_either": 0.0397,
+     "false_insertions": 4,
+     "phrases_in_refs": 144,
+     "phrase_recall": 0.8333
+    },
+    "without_safety_net": {
+     "clips": 203,
+     "mer": 0.1376,
+     "slot_amount": 0.8846,
+     "slot_amount_n": 26,
+     "english_latin": 0.9798,
+     "kannada_word_accuracy": 0.8425,
+     "cer_names_either": 0.0397,
+     "false_insertions": 4,
+     "phrases_in_refs": 144,
+     "phrase_recall": 0.8333
+    },
+    "ms_p50": 51.0,
+    "ms_p90": 65.1,
+    "safety_net_changed_clips": 0
+   },
+   "test_new_speakers": {
+    "with_safety_net": {
+     "clips": 1051,
+     "mer": 0.0853,
+     "slot_amount": 0.9189,
+     "slot_amount_n": 74,
+     "english_latin": 0.9699,
+     "kannada_word_accuracy": 0.8893,
+     "cer_names_either": 0.0404,
+     "false_insertions": 44,
+     "phrases_in_refs": 474,
+     "phrase_recall": 0.9536
+    },
+    "without_safety_net": {
+     "clips": 1051,
+     "mer": 0.0853,
+     "slot_amount": 0.9189,
+     "slot_amount_n": 74,
+     "english_latin": 0.9699,
+     "kannada_word_accuracy": 0.8893,
+     "cer_names_either": 0.0404,
+     "false_insertions": 44,
+     "phrases_in_refs": 474,
+     "phrase_recall": 0.9536
+    },
+    "ms_p50": 51.8,
+    "ms_p90": 67.1,
+    "safety_net_changed_clips": 0
+   },
+   "vaani_english_model_only": {
+    "clips": 150,
+    "wer": 15.83,
+    "false_insertions": 0
+   }
+  },
+  "1.0": {
+   "test_v2_meta": {
+    "with_safety_net": {
+     "clips": 203,
+     "mer": 0.1383,
+     "slot_amount": 0.8846,
+     "slot_amount_n": 26,
+     "english_latin": 0.9798,
+     "kannada_word_accuracy": 0.8405,
+     "cer_names_either": 0.0403,
+     "false_insertions": 5,
+     "phrases_in_refs": 144,
+     "phrase_recall": 0.8333
+    },
+    "without_safety_net": {
+     "clips": 203,
+     "mer": 0.1383,
+     "slot_amount": 0.8846,
+     "slot_amount_n": 26,
+     "english_latin": 0.9798,
+     "kannada_word_accuracy": 0.8405,
+     "cer_names_either": 0.0403,
+     "false_insertions": 5,
+     "phrases_in_refs": 144,
+     "phrase_recall": 0.8333
+    },
+    "ms_p50": 116.6,
+    "ms_p90": 174.3,
+    "safety_net_changed_clips": 0
+   },
+   "test_new_speakers": {
+    "with_safety_net": {
+     "clips": 1051,
+     "mer": 0.0914,
+     "slot_amount": 0.9459,
+     "slot_amount_n": 74,
+     "english_latin": 0.9649,
+     "kannada_word_accuracy": 0.8857,
+     "cer_names_either": 0.0435,
+     "false_insertions": 69,
+     "phrases_in_refs": 474,
+     "phrase_recall": 0.9662
+    },
+    "without_safety_net": {
+     "clips": 1051,
+     "mer": 0.0914,
+     "slot_amount": 0.9459,
+     "slot_amount_n": 74,
+     "english_latin": 0.9649,
+     "kannada_word_accuracy": 0.8857,
+     "cer_names_either": 0.0435,
+     "false_insertions": 69,
+     "phrases_in_refs": 474,
+     "phrase_recall": 0.9662
+    },
+    "ms_p50": 116.9,
+    "ms_p90": 172.3,
+    "safety_net_changed_clips": 0
+   },
+   "vaani_english_model_only": {
+    "clips": 150,
+    "wer": 17.22,
+    "false_insertions": 10
+   }
+  }
+ },
+ "chosen_alpha": 0.0,
+ "rule": "no new dev false insertions; lowest mean dev MER; ties -> smaller"
+}

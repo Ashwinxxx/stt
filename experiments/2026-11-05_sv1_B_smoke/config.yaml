@@ -1,0 +1,43 @@
+# SraVaani-1.0 fine-tune, run B: same recipe as sv1_A (configs/finetune/sv1_A.yaml), from the same verified
+# rebuild; only the data differs: sv1_A2's script labels + 242 sv1_pseudo labels. Dev: script labels incl. the re-matched ones (156 clips).
+# Labels: scripts/build_labels_sv1.py -> data/work/manifests/auto_v2/.
+#   .venv\Scripts\python.exe scripts\finetune_nemo.py --config configs/finetune/sv1_B.yaml --smoke-steps 50
+
+name: sv1_B
+init_from: models/sravaani1_nemo
+unmasked_subsampling: true               # the export's subsampling (no masks between convs): kanglish_stt/models/sravaani1_nemo.py
+language_id: null
+requires_numba_cuda: true
+
+data:
+  train_manifest: data/work/manifests/auto_v2/train_script_pseudo_tel.jsonl
+  dev_manifest: data/work/manifests/auto_v2/dev_script_tel.jsonl
+  out_dir: data/work/manifests/auto_v2/nemo_sv1_B
+  sample_rate: 16000
+  min_duration: 0.3
+  max_duration: 20.0
+  num_workers: 0
+  max_unrepresentable_share: 0.02
+  label_sources: null                  # every row of the manifest (built by build_labels_sv1.py)
+
+train:
+  mode: top_encoder
+  unfreeze_top_layers: 2      # of 17 (~50 M of 430 M encoder parameters)
+  batch_size: 4
+  accumulate_grad_batches: 8  # effective batch 32
+  precision: 16-mixed
+  max_epochs: 40
+  lr: 5.0e-5
+  weight_decay: 1.0e-3
+  warmup_steps: 50
+  min_lr: 1.0e-6
+  ctc_loss_weight: 0.0        # no CTC head in the export
+  spec_augment: {freq_masks: 2, freq_width: 27, time_masks: 2, time_width: 0.05}
+  val_check_interval: 1.0
+  early_stopping_patience: 6
+  gradient_clip_val: 1.0
+  seed: 20261104
+
+output:
+  experiment_dir: experiments
+  model_dir: models/finetuned

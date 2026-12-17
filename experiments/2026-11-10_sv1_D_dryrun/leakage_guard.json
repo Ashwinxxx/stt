@@ -1,0 +1,28 @@
+{
+ "train_entries": 2858,
+ "locks": {
+  "test_v2": {
+   "test_clips": 803,
+   "checked": "manifest, audio list, conversation, id, source_file, audio content"
+  },
+  "test_v2_core": {
+   "test_clips": 100,
+   "checked": "manifest, audio list, conversation, id, source_file, audio content"
+  },
+  "test_v2_script": {
+   "test_clips": 138,
+   "checked": "manifest, audio list, conversation, id, source_file, audio content"
+  },
+  "test_v2_meta": {
+   "test_clips": 203,
+   "checked": "manifest, audio list, conversation, id, source_file, audio content"
+  },
+  "test_new_speakers": {
+   "test_clips": 1051,
+   "checked": "manifest, audio list, conversation, id, source_file, audio content, speaker"
+  }
+ },
+ "benchmarks_audio_hashes": 24501,
+ "heldout_speakers_audio_hashes": 9307,
+ "benchmark_audio_hashes": 24501
+}
