@@ -1,0 +1,230 @@
+% Works this repository builds on, with how we use them and their licence.
+% "used" = in the running system; "trained" = in sv1_D's training data; "eval" = evaluation only;
+% "tried" = evaluated and not used. Licences and flags: THIRD_PARTY_LICENSES.md.
+
+% ---------------------------------------------------------------- this repository
+
+@misc{runamarga_sv1d_2026,
+  title        = {sv1\_D: a Kannada-English telephone speech recognition fine-tune of SraVaani-1.0},
+  author       = {{Runamarga STT team}},
+  year         = {2026},
+  note         = {Model card MODEL\_CARD\_sv1\_D.md, git tag stt-v1.0. Proprietary.}
+}
+
+% ---------------------------------------------------------------- models
+
+@misc{sravaani1_2026,
+  title        = {{SraVaani-1.0}},
+  author       = {{ARTPARK and Indian Institute of Science, Bengaluru}},
+  year         = {2026},
+  eprint       = {2608.08235},
+  archivePrefix= {arXiv},
+  howpublished = {\url{https://huggingface.co/ARTPARK-IISc/SraVaani-1.0}},
+  note         = {Base model of sv1\_D, revision a7254684. MIT licence. Used. See the arXiv record for the author list.}
+}
+
+@misc{qwen3_2025,
+  title        = {{Qwen3} Technical Report},
+  author       = {{Qwen Team}},
+  year         = {2025},
+  eprint       = {2505.09388},
+  archivePrefix= {arXiv},
+  note         = {Qwen3-4B-Instruct-2507 in the dialogue component (Runamarga-LLM). Apache-2.0. Used.}
+}
+
+@misc{silero_vad,
+  title        = {Silero {VAD}: pre-trained enterprise-grade Voice Activity Detector},
+  author       = {{Silero Team}},
+  year         = {2021},
+  howpublished = {\url{https://github.com/snakers4/silero-vad}},
+  note         = {End-of-speech confirmation in the endpointer. MIT. Used.}
+}
+
+@inproceedings{titanet_2022,
+  title        = {{TitaNet}: Neural Model for Speaker Representation with {1D} Depth-wise Separable Convolutions and Global Context},
+  author       = {Koluguri, Nithin Rao and Park, Taejin and Ginsburg, Boris},
+  booktitle    = {Proc. ICASSP},
+  year         = {2022},
+  eprint       = {2110.04410},
+  archivePrefix= {arXiv},
+  note         = {Voice lock experiment. CC BY 4.0 (model). Tried, removed 2026-11-21.}
+}
+
+% ---------------------------------------------------------------- methods
+
+@inproceedings{conformer_2020,
+  title        = {Conformer: Convolution-augmented Transformer for Speech Recognition},
+  author       = {Gulati, Anmol and Qin, James and Chiu, Chung-Cheng and Parmar, Niki and Zhang, Yu and Yu, Jiahui and Han, Wei and Wang, Shibo and Zhang, Zhengdong and Wu, Yonghui and Pang, Ruoming},
+  booktitle    = {Proc. Interspeech},
+  year         = {2020},
+  eprint       = {2005.08100},
+  archivePrefix= {arXiv},
+  note         = {Encoder architecture of SraVaani-1.0. Used.}
+}
+
+@inproceedings{fastconformer_2023,
+  title        = {Fast Conformer with Linearly Scalable Attention for Efficient Speech Recognition},
+  author       = {Rekesh, Dima and Koluguri, Nithin Rao and Kriman, Samuel and Majumdar, Somshubra and Noroozi, Vahid and Huang, He and Hrinchuk, Oleksii and Puvvada, Krishna and Kumar, Ankur and Balam, Jagadeesh and Ginsburg, Boris},
+  booktitle    = {Proc. ASRU},
+  year         = {2023},
+  eprint       = {2305.05084},
+  archivePrefix= {arXiv},
+  note         = {Depthwise-striding x8 subsampling of the encoder. Used.}
+}
+
+@misc{rnnt_2012,
+  title        = {Sequence Transduction with Recurrent Neural Networks},
+  author       = {Graves, Alex},
+  year         = {2012},
+  eprint       = {1211.3711},
+  archivePrefix= {arXiv},
+  note         = {RNN-T prediction network and loss. Used.}
+}
+
+@inproceedings{tdt_2023,
+  title        = {Efficient Sequence Transduction by Jointly Predicting Tokens and Durations},
+  author       = {Xu, Hainan and Jia, Fei and Majumdar, Somshubra and Huang, He and Watanabe, Shinji and Ginsburg, Boris},
+  booktitle    = {Proc. ICML},
+  year         = {2023},
+  eprint       = {2304.06795},
+  archivePrefix= {arXiv},
+  note         = {Token-and-duration transducer (TDT) joint, durations 0-4. Used.}
+}
+
+@inproceedings{specaugment_2019,
+  title        = {{SpecAugment}: A Simple Data Augmentation Method for Automatic Speech Recognition},
+  author       = {Park, Daniel S. and Chan, William and Zhang, Yu and Chiu, Chung-Cheng and Zoph, Barret and Cubuk, Ekin D. and Le, Quoc V.},
+  booktitle    = {Proc. Interspeech},
+  year         = {2019},
+  eprint       = {1904.08779},
+  archivePrefix= {arXiv},
+  note         = {Training augmentation. Used.}
+}
+
+@misc{nemo_2019,
+  title        = {{NeMo}: a toolkit for building {AI} applications using Neural Modules},
+  author       = {Kuchaiev, Oleksii and Li, Jason and Nguyen, Huyen and Hrinchuk, Oleksii and Leary, Ryan and Ginsburg, Boris and Kriman, Samuel and Beliaev, Stanislav and Lavrukhin, Vitaly and Cook, Jack and Castonguay, Patrice and Popova, Mariya and Huang, Jocelyn and Cohen, Jonathan M.},
+  year         = {2019},
+  eprint       = {1909.09577},
+  archivePrefix= {arXiv},
+  note         = {NVIDIA NeMo 3.0.0, training and inference. Apache-2.0. Used.}
+}
+
+@misc{webrtc_apm,
+  title        = {{WebRTC} Audio Processing Module ({AEC3})},
+  author       = {{The WebRTC project authors}},
+  howpublished = {\url{https://webrtc.googlesource.com/src}},
+  note         = {Echo cancellation in the AEC worker (through the LiveKit Python SDK). BSD-3-Clause. Built, off by default.}
+}
+
+@inproceedings{rnnoise_2018,
+  title        = {A Hybrid {DSP}/Deep Learning Approach to Real-Time Full-Band Speech Enhancement},
+  author       = {Valin, Jean-Marc},
+  booktitle    = {Proc. MMSP},
+  year         = {2018},
+  eprint       = {1709.08243},
+  archivePrefix= {arXiv},
+  note         = {RNNoise. BSD-3-Clause. Tried, removed 2026-11-21.}
+}
+
+@inproceedings{deepfilternet_2022,
+  title        = {{DeepFilterNet}: A Low Complexity Speech Enhancement Framework for Full-Band Audio based on Deep Filtering},
+  author       = {Schr{\"o}ter, Hendrik and Escalante-B., Alberto N. and Rosenkranz, Tobias and Maier, Andreas},
+  booktitle    = {Proc. ICASSP},
+  year         = {2022},
+  eprint       = {2110.05588},
+  archivePrefix= {arXiv},
+  note         = {DeepFilterNet3 was tried. MIT / Apache-2.0. Removed 2026-11-21.}
+}
+
+@inproceedings{dtln_2020,
+  title        = {Dual-Signal Transformation {LSTM} Network for Real-Time Noise Suppression},
+  author       = {Westhausen, Nils L. and Meyer, Bernd T.},
+  booktitle    = {Proc. Interspeech},
+  year         = {2020},
+  eprint       = {2005.07551},
+  archivePrefix= {arXiv},
+  note         = {MIT. Tried, removed 2026-11-21.}
+}
+
+% ---------------------------------------------------------------- datasets
+
+@inproceedings{indicvoices_2024,
+  title        = {{IndicVoices}: Towards building an Inclusive Multilingual Speech Dataset for {Indian} Languages},
+  author       = {Javed, Tahir and others},
+  booktitle    = {Findings of ACL},
+  year         = {2024},
+  eprint       = {2403.01926},
+  archivePrefix= {arXiv},
+  note         = {Kannada subset: 0.47 h in sv1\_D training, dev\_natural\_kn. CC BY 4.0 (credit required). Trained.}
+}
+
+@inproceedings{indicsuperb_2023,
+  title        = {{IndicSUPERB}: A Speech Processing Universal Performance Benchmark for {Indian} Languages},
+  author       = {Javed, Tahir and others},
+  booktitle    = {Proc. AAAI},
+  year         = {2023},
+  eprint       = {2208.11761},
+  archivePrefix= {arXiv},
+  note         = {Kathbath Kannada test sets. Eval only. Licence under legal review.}
+}
+
+@inproceedings{fleurs_2022,
+  title        = {{FLEURS}: Few-shot Learning Evaluation of Universal Representations of Speech},
+  author       = {Conneau, Alexis and Ma, Min and Khanuja, Simran and Zhang, Yu and Axelrod, Vera and Dalmia, Siddharth and Riesa, Jason and Rivera, Clara and Bapna, Ankur},
+  booktitle    = {Proc. IEEE SLT},
+  year         = {2022},
+  eprint       = {2205.12446},
+  archivePrefix= {arXiv},
+  note         = {Kannada test set. CC BY 4.0. Eval only.}
+}
+
+@inproceedings{vistaar_2023,
+  title        = {Vistaar: Diverse Benchmarks and Training Sets for {Indian} Language {ASR}},
+  author       = {Bhogale, K. S. and others},
+  booktitle    = {Proc. Interspeech},
+  year         = {2023},
+  eprint       = {2305.15386},
+  archivePrefix= {arXiv},
+  note         = {Benchmark split of IndicTTS Kannada. Eval only. Licence under legal review.}
+}
+
+@misc{vaani_dataset,
+  title        = {Project Vaani},
+  author       = {{ARTPARK and Indian Institute of Science, Bengaluru}},
+  howpublished = {\url{https://huggingface.co/datasets/ARTPARK-IISc/Vaani-transcription-part}},
+  note         = {Kannada and English test clips; the 150-clip English forgetting check. CC BY 4.0. Eval only.}
+}
+
+@misc{demand_2013,
+  title        = {{DEMAND}: a collection of multi-channel recordings of acoustic noise in diverse environments},
+  author       = {Thiemann, Joachim and Ito, Nobutaka and Vincent, Emmanuel},
+  year         = {2013},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.1227121},
+  note         = {Benchmark noise scenes. CC BY 4.0. Eval only (training noise only for sv1\_F, not released).}
+}
+
+% ---------------------------------------------------------------- documentation frameworks
+
+@inproceedings{modelcards_2019,
+  title        = {Model Cards for Model Reporting},
+  author       = {Mitchell, Margaret and Wu, Simone and Zaldivar, Andrew and Barnes, Parker and Vasserman, Lucy and Hutchinson, Ben and Spitzer, Elena and Raji, Inioluwa Deborah and Gebru, Timnit},
+  booktitle    = {Proc. FAT*},
+  year         = {2019},
+  eprint       = {1810.03993},
+  archivePrefix= {arXiv},
+  note         = {Structure of MODEL\_CARD\_sv1\_D.md.}
+}
+
+@article{datasheets_2021,
+  title        = {Datasheets for Datasets},
+  author       = {Gebru, Timnit and Morgenstern, Jamie and Vecchione, Briana and Vaughan, Jennifer Wortman and Wallach, Hanna and Daum{\'e} III, Hal and Crawford, Kate},
+  journal      = {Communications of the ACM},
+  volume       = {64},
+  number       = {12},
+  year         = {2021},
+  eprint       = {1803.09010},
+  archivePrefix= {arXiv},
+  note         = {Structure of DATASET\_CARD.md.}
+}
