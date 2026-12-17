@@ -1,0 +1,12 @@
+# Audio, models and results are mounted at runtime, never baked into the image.
+data/
+models/
+experiments/
+outputs/
+*.wav
+*.flac
+*.mp3
+*.nemo
+.env
+.git/
+__pycache__/
