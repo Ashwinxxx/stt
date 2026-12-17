@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+message: >-
+  If you refer to this work, cite it as below, and cite the base model SraVaani-1.0 and the datasets it uses
+  (full BibTeX list with licence flags: CITATIONS.bib).
+title: "Runamarga Kanglish STT and call gateway"
+type: software
+authors:
+  - name: "Runamarga STT team"
+version: "stt-v1.0"
+date-released: "2026-11-13"
+keywords:
+  - speech recognition
+  - Kannada
+  - code-switching
+  - telephony
+  - NeMo
+references:
+  - type: software
+    title: "SraVaani-1.0"
+    authors:
+      - name: "ARTPARK and Indian Institute of Science, Bengaluru"
+    identifiers:
+      - type: other
+        value: "arXiv:2608.08235"
+    url: "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0"
+    license: MIT
+    notes: "Base model of sv1_D."
+  - type: dataset
+    title: "IndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages"
+    authors:
+      - family-names: Javed
+        given-names: Tahir
+      - name: "and others"
+    year: 2024
+    identifiers:
+      - type: other
+        value: "arXiv:2403.01926"
+    license: CC-BY-4.0
+    notes: "Kannada subset in sv1_D training (0.47 h); credit required."
+  - type: software
+    title: "NeMo: a toolkit for building AI applications using Neural Modules"
+    authors:
+      - family-names: Kuchaiev
+        given-names: Oleksii
+      - name: "and others"
+    year: 2019
+    identifiers:
+      - type: other
+        value: "arXiv:1909.09577"
+    license: Apache-2.0
+  - type: article
+    title: "Efficient Sequence Transduction by Jointly Predicting Tokens and Durations"
+    authors:
+      - family-names: Xu
+        given-names: Hainan
+      - name: "and others"
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2304.06795"
+  - type: article
+    title: "Fast Conformer with Linearly Scalable Attention for Efficient Speech Recognition"
+    authors:
+      - family-names: Rekesh
+        given-names: Dima
+      - name: "and others"
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2305.05084"
+  - type: software
+    title: "Silero VAD"
+    authors:
+      - name: "Silero Team"
+    url: "https://github.com/snakers4/silero-vad"
+    license: MIT
