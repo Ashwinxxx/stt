@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runamarga Live STT</title>
+<link rel="icon" type="image/png" href="/static/brand/runamarga-logo.png">
+<link rel="stylesheet" href="/static/styles.css">
+<script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="logo" src="/static/brand/runamarga-logo.png" alt="Runamarga" width="40" height="40">
+    <div>
+      <h1>Runamarga Live STT</h1>
+      <p class="sub">Live Kanglish speech-to-text for loan calls · runs only on this computer</p>
+    </div>
+  </div>
+  <div class="chips" id="chips">
+    <span class="chip" id="chip-model" data-tip="The speech-to-text model answering this page (STT v1).">Model …</span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="col-main">
+    <div class="card control">
+      <button id="mic" class="mic" aria-label="Start live session" data-tip="Start or stop a live session (uses your microphone).">
+        <svg class="ico ico-mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0" fill="none"/><path d="M12 17.5V21M8.5 21h7" fill="none"/></svg><svg class="ico ico-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/></svg>
+      </button>
+      <div class="control-text">
+        <div class="status" id="status">Ready. Press the microphone to start.</div>
+        <div class="device">
+          <label for="device-select" class="label">Microphone</label>
+          <select id="device-select" data-tip="Your choice is remembered on this computer. Bluetooth earbuds: use their Headset / Hands-Free input.">
+            <option value="">Default microphone</option>
+          </select>
+          <span id="device" class="muted small"></span>
+        </div>
+        <div class="meter-row">
+          <div class="meter" data-tip="Live input level. It should move when you speak."><div id="meter-bar"></div></div>
+          <span id="meter-db" class="mono muted">– dB</span>
+        </div>
+        <div class="hint" id="hint" hidden></div>
+      </div>
+      <div class="control-side">
+        <label class="switch" data-tip="Send the audio at 8 kHz, like a phone line (the quality of real calls).">
+          <input type="checkbox" id="phone" checked>
+          <span class="track"><span class="thumb"></span></span>
+          <span>Phone quality (8 kHz)</span>
+        </label>
+        <div class="last" data-tip="Last turn: end of your speech to usable text (STT). Green at or under the 150 ms target.">
+          <span class="last-num mono" id="last-lat">–</span>
+          <span class="last-label">last turn · STT</span>
+        </div>
+        <div class="clock mono small" id="clock" data-tip="Session length">00:00</div>
+      </div>
+    </div>
+
+    <div class="card pipeline" aria-label="Pipeline">
+      <ol id="pipeline">
+        <li data-stage="mic" data-tip="Your microphone audio, streamed in small frames."><span class="dot"></span>Mic</li>
+        <li data-stage="vad" data-tip="Voice activity: finds where a turn starts and ends."><span class="dot"></span>VAD</li>
+        <li data-stage="stt" data-tip="Speech-to-text model (STT v1)."><span class="dot"></span>STT</li>
+        <li data-stage="cleanup" data-tip="Place names, amount units and English words back to Latin script."><span class="dot"></span>Clean-up</li>
+        <li data-stage="slots" data-tip="Loan type, amount, want / don't want, place, phone."><span class="dot"></span>Slots</li>
+        <li data-stage="llm" class="next" data-tip="The voice agent's reasoning step. Not connected yet."><span class="dot"></span>LLM <em>coming next</em></li>
+        <li data-stage="tts" class="next" data-tip="The voice agent's reply. Not connected yet."><span class="dot"></span>TTS <em>coming next</em></li>
+      </ol>
+    </div>
+
+    <div class="card transcript">
+      <div class="card-head">
+        <h2>Live transcript</h2>
+        <div class="legend">
+          <span><span class="sw en">Aa</span> English</span>
+          <span><span class="sw kn">ಅ</span> Kannada</span>
+          <span><span class="sw low">abc</span> low confidence</span>
+        </div>
+      </div>
+      <div id="turns" class="turns" aria-live="polite">
+        <div class="placeholder" id="empty">Your words appear here as you speak. Each finished turn becomes a bubble.</div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="col-side">
+    <div class="card">
+      <div class="card-head"><h2>Slots</h2><span class="muted small" data-tip="Filled from what was said; confidence is the model's confidence for that turn.">live</span></div>
+      <div id="slots" class="slots"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>Session</h2></div>
+      <dl class="stats" id="stats">
+        <div data-tip="Finished turns in this session"><dt>Turns</dt><dd id="s-turns">0</dd></div>
+        <div data-tip="End of your speech to usable text (the candidate when the stream sends one), average"><dt>STT avg</dt><dd id="s-avg">–</dd></div>
+        <div data-tip="9 in 10 turns had usable text at least this fast"><dt>STT p90</dt><dd id="s-p90">–</dd></div>
+        <div data-tip="End of your speech to the end of the turn being confirmed, p90"><dt>End of turn p90</dt><dd id="s-eot">–</dd></div>
+        <div data-tip="Slots with a value"><dt>Slots captured</dt><dd id="s-slots">0 / 5</dd></div>
+        <div data-tip="Candidates withdrawn because you went on speaking (merged into the next final)"><dt>Cancelled</dt><dd id="s-cancel">0</dd></div>
+      </dl>
+      <div class="targets">
+        <div data-tip="End of speech to usable text, p90"><span class="tdot ok"></span>STT target <strong>≤ 150 ms</strong> · <span id="s-within">–</span></div>
+        <div data-tip="End of speech to the agent starting to answer: STT + LLM + TTS (LLM and TTS are coming next)"><span class="tdot"></span>Full agent target <strong>≤ 600 ms</strong> · <span class="muted">LLM and TTS coming next</span></div>
+      </div>
+      <label class="field">
+        <span>Session title (optional)</span>
+        <input id="title" type="text" maxlength="200" placeholder="e.g. Home loan demo, 5 lakh">
+      </label>
+      <div class="actions">
+        <button id="export" class="btn" disabled data-tip="Download this session as a JSON file (stays on this computer).">Export JSON</button>
+        <button id="save" class="btn primary" disabled data-tip="Store this session in the local database. Nothing is stored until you click.">Save session</button>
+      </div>
+      <div id="toast" class="toast" role="status" hidden></div>
+    </div>
+  </aside>
+</main>
+<footer class="foot muted small">127.0.0.1 only · no internet · audio is never saved · <a href="/static/tests.html">client tests</a></footer>
+</body>
+</html>

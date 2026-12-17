@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STT Benchmark</title>
+<link rel="icon" type="image/png" href="/static/brand/runamarga-logo.png">
+<link rel="stylesheet" href="/static/styles.css">
+<script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img class="logo" src="/static/brand/runamarga-logo.png" alt="Runamarga" width="40" height="40">
+    <div>
+      <h1>STT Benchmark</h1>
+      <p class="sub">Kanglish speech-to-text · every number computed from single responses · runs only on this computer</p>
+    </div>
+  </div>
+  <div class="chips">
+    <span class="chip" id="chip-disk" title="Disk used by benchmark files (data/bench) and database tables">Disk …</span>
+    <span class="chip" id="chip-engine" title="Model loaded by this dashboard for 'One response'">No model loaded</span>
+  </div>
+</header>
+
+<div class="toolbar no-print">
+  <label class="field">Run
+    <select id="run-select" title="The run every tab shows (Compare picks its own runs)"></select>
+  </label>
+  <div class="field">Models shown together
+    <div id="run-checks" class="checks" title="Up to 4 full runs drawn side by side in the charts (one colour each)"></div>
+  </div>
+  <div class="spacer"></div>
+  <label class="field">Export CSV
+    <select id="csv-kind">
+      <option value="responses">responses</option><option value="timings">timings</option>
+      <option value="events">events</option><option value="resources">resources</option>
+    </select>
+  </label>
+  <button id="csv-btn" class="btn">Download CSV</button>
+  <button id="pdf-btn" class="btn" title="Print this tab; choose 'Save as PDF'">Export PDF</button>
+</div>
+
+<nav class="tabs no-print" id="tabs" role="tablist">
+  <button role="tab" data-tab="accuracy" aria-selected="true">1 · Accuracy</button>
+  <button role="tab" data-tab="latency">2 · Latency</button>
+  <button role="tab" data-tab="resources">3 · Resources</button>
+  <button role="tab" data-tab="robustness">4 · Audio robustness</button>
+  <button role="tab" data-tab="reliability">5 · Reliability</button>
+  <button role="tab" data-tab="compare">6 · Compare</button>
+  <button role="tab" data-tab="single">Benchmark one response</button>
+</nav>
+
+<main id="main" class="main"></main>
+
+<aside id="drawer" class="drawer" hidden aria-label="Details">
+  <div class="drawer-head">
+    <nav id="crumbs" class="crumbs"></nav>
+    <button id="drawer-close" class="icon-btn" aria-label="Close">×</button>
+  </div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+<div id="tooltip" class="tooltip" hidden></div>
+<footer class="foot muted small">Runs are append-only: nothing here edits or deletes a result. Data: PostgreSQL bench_* tables and data/bench/ on D:.</footer>
+</body>
+</html>
