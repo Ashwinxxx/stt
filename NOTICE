@@ -1,0 +1,52 @@
+Runamarga Kanglish STT and call gateway
+Copyright (c) 2026 Runamarga. All rights reserved. See LICENSE.
+
+This product includes or uses the following third-party work. Their licences are listed in THIRD_PARTY_LICENSES.md;
+the papers to cite are in CITATIONS.bib.
+
+MODELS
+- SraVaani-1.0, Copyright (c) ARTPARK and the Indian Institute of Science (IISc), Bengaluru. MIT License.
+  https://huggingface.co/ARTPARK-IISc/SraVaani-1.0
+  The STT model sv1_D is a fine-tuned version of SraVaani-1.0.
+- Silero VAD, Copyright (c) 2020-present Silero Team. MIT License. https://github.com/snakers4/silero-vad
+- Qwen3-4B-Instruct-2507 (used by the dialogue component), Copyright (c) Alibaba Cloud. Apache License 2.0.
+  https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+
+DATA (training)
+- IndicVoices (Kannada subset), AI4Bharat, IIT Madras. Creative Commons Attribution 4.0 (CC BY 4.0).
+  Javed, T. et al., "IndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages", 2024.
+  https://huggingface.co/datasets/ai4bharat/IndicVoices
+
+DATA (evaluation only; not redistributed)
+- FLEURS, Google. CC BY 4.0. Conneau, A. et al., "FLEURS: Few-shot Learning Evaluation of Universal Representations of
+  Speech", IEEE SLT 2022.
+- Kathbath / IndicSUPERB, AI4Bharat. Javed, T. et al., "IndicSUPERB: A Speech Processing Universal Performance Benchmark
+  for Indian Languages", AAAI 2023. (Licence under legal review.)
+- IndicTTS Kannada, IIT Madras; Vistaar benchmark split, AI4Bharat. (Licence under legal review.)
+- Vaani, ARTPARK and IISc Bengaluru (Project Vaani, funded by Google). CC BY 4.0.
+
+NOISE SOURCES (benchmark; training noises only for a model that is not released)
+- DEMAND: J. Thiemann, N. Ito, E. Vincent, "DEMAND: a collection of multi-channel recordings of acoustic noise in diverse
+  environments", 2013. CC BY 4.0. https://doi.org/10.5281/zenodo.1227121
+- Sound files from Wikimedia Commons under CC0, public domain, CC BY 3.0 and CC BY-SA 3.0 / 4.0; the author and licence
+  of each file are kept with the files (sources.json) and listed in docs/TRAINING_SOURCES.md.
+
+SOFTWARE
+- NVIDIA NeMo, Copyright (c) NVIDIA Corporation. Apache License 2.0.
+- PyTorch, Copyright (c) Meta Platforms, Inc. and affiliates and contributors. BSD-3-Clause.
+- NVIDIA CUDA libraries, Copyright (c) NVIDIA Corporation. NVIDIA CUDA Toolkit End User License Agreement.
+- ONNX Runtime, Copyright (c) Microsoft Corporation. MIT License.
+- WebRTC audio processing (in the LiveKit Python SDK), Copyright (c) The WebRTC project authors. BSD-3-Clause;
+  LiveKit SDK, Copyright (c) LiveKit, Inc. Apache License 2.0.
+- FFmpeg (bundled with PyAV), Copyright (c) the FFmpeg developers. LGPL 2.1 or later. https://ffmpeg.org
+- libsoxr (in soxr), Copyright (c) Rob Sykes and contributors. LGPL 2.1 or later.
+- psycopg 3, Copyright (c) the Psycopg team. LGPL 3.0; libpq, PostgreSQL License.
+- PostgreSQL, Copyright (c) The PostgreSQL Global Development Group. PostgreSQL License.
+- llama.cpp, Copyright (c) the ggml authors. MIT License.
+- FastAPI, Starlette, Uvicorn, websockets, NumPy, SciPy, soundfile, librosa, PyYAML, wordfreq and the other Python
+  packages listed in THIRD_PARTY_LICENSES.md, each under its own licence (MIT, BSD, Apache 2.0, ISC, PSF, MPL 2.0).
+- wordfreq, Copyright (c) Robyn Speer. Apache License 2.0; its word lists include data under CC BY-SA 4.0.
+
+FONTS
+- Inter, Copyright (c) 2016 The Inter Project Authors. SIL Open Font License 1.1.
+- Noto Sans Kannada, Copyright 2022 The Noto Project Authors. SIL Open Font License 1.1.
